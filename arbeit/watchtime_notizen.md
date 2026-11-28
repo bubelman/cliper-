@@ -26,4 +26,4 @@
 
 - 28.11.2026 (Pause bis Montag, Levin: „verbessere das Schneiden“): (1) Mindestlänge 7 s – wird ein Clip durch das Rausschneiden der Pausen kürzer, bleiben die Pausen drin bzw. er wird auf 8 s verlängert. (2) Facecam nur noch, wenn sich das Gesicht zwischen den Proben bewegt (Test: Comic-Kopf chess.com 2,0–2,7, Kanal-Banner 0,1, echte Gesichter 20–48; Grenze 5). (3) Seit 27.11.: Facecam obere Hälfte, Gesicht mittig, Zoom 10 % auf den lautesten Moment, Lautstärke auf -14 LUFS. Hook-Text: nicht eingebaut (Levin hat nicht zugestimmt).
 
-- 28.11.2026: Unscharfe Facecam bei sehr kleinen Kameras: Ausschnitt wird höchstens 2,2-fach hochskaliert (vorher bis ~5-fach).
+- 28.11.2026: Unscharfe Facecam bei sehr kleinen Kameras: Ausschnitt wird höchstens 3-fach hochskaliert (vorher bis ~5-fach), normale Facecams bleiben so groß wie vorher.

@@ -210,8 +210,8 @@ def bearbeite_clips(wc, irl=False):
             mx, my, mw, mh = bild["facecam"]
             # Bereich um das Gesicht, im Seitenverhältnis des oberen Streifens
             h_oben = 1920 * FACECAM_ANTEIL
-            # 28.11.: nicht mehr als 2,2-fach hochskalieren, sonst wird das Gesicht unscharf
-            min_h = min(qh, h_oben / 2.2)
+            # 28.11.: nicht mehr als 3-fach hochskalieren, sonst wird das Gesicht unscharf
+            min_h = min(qh, h_oben / 3.0)
             h_px = min(qh, max(mh * qh * FACECAM_ZOOM, min_h))
             b_px = min(qb, h_px * 1080 / h_oben)
             h_px = b_px * h_oben / 1080
