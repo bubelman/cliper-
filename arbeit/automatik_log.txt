@@ -740,3 +740,42 @@
 2026-11-28 23:57  10 Clips fertig. Lade für TikTok hoch ...
 2026-11-28 23:58  Fertig. Claude plant die Clips am Abend ein.
 2026-11-29 13:20  Neues Video: https://www.twitch.tv/videos/2944253931
+2026-11-29 21:18  Neues Video: https://www.twitch.tv/videos/2944253931
+2026-11-29 23:15  Bearbeite Clips (Facecam, Untertitel) ...
+2026-11-29 23:15    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:15    Clip 2: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:16    Gesicht bei 0.63/0.23 bewegt sich nicht (0.9) -> kein echtes Gesicht
+2026-11-29 23:16    Gesicht bei 0.56/0.41 bewegt sich nicht (0.9) -> kein echtes Gesicht
+2026-11-29 23:16    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-11-29 23:16    Clip 4: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:17    Clip 5: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:17    Clip 6: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:17    Clip 7: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:18    Clip 8: kein Gesicht -> wird aussortiert
+2026-11-29 23:18    Clip 9: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:19    Clip 10: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:19    Clip 11: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:20    Clip 12: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:20    Clip 13: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:20    Clip 14: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:21    Clip 15: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:21    Clip 16: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:22    Clip 17: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:22    Clip 18: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:23    Clip 19: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:23    Clip 20: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-29 23:24    1 Clip(s) mit heiklem Inhalt aussortiert
+2026-11-29 23:24    2026-11-29_ohnepixel_01_10s0.mp4: Variante 10s, 0s vor Höhepunkt, Schnitt 3.9-13.9 s, 0 Pausen raus, 10.0 s
+2026-11-29 23:25    2026-11-29_ohnepixel_02_15s0.mp4: Variante 15s, 0s vor Höhepunkt, Schnitt 3.9-19.6 s, 1 Pausen raus, 15.1 s
+2026-11-29 23:25    2026-11-29_ohnepixel_03.mp4: leiser Anfang -> startet 1.1 s später beim lauten Moment
+2026-11-29 23:25    2026-11-29_ohnepixel_03_8s0.mp4: Variante 8s, 0s vor Höhepunkt, Schnitt 5.0-13.0 s, 0 Pausen raus, 7.8 s
+2026-11-29 23:26    2026-11-29_ohnepixel_04_12s0.mp4: Variante 12s, 0s vor Höhepunkt, Schnitt 4.2-16.2 s, 0 Pausen raus, 12.0 s
+2026-11-29 23:26    2026-11-29_ohnepixel_05_15s1.mp4: Variante 15s, 1s vor Höhepunkt, Schnitt 2.9-17.9 s, 0 Pausen raus, 15.0 s
+2026-11-29 23:27    2026-11-29_ohnepixel_07_10s0.mp4: Variante 10s, 0s vor Höhepunkt, Schnitt 3.9-13.9 s, 0 Pausen raus, 10.0 s
+2026-11-29 23:27    2026-11-29_ohnepixel_09.mp4: leiser Anfang -> startet 2.2 s später beim lauten Moment
+2026-11-29 23:27    2026-11-29_ohnepixel_09_15s0.mp4: Variante 15s, 0s vor Höhepunkt, Schnitt 6.1-18.9 s, 0 Pausen raus, 12.8 s
+2026-11-29 23:28    2026-11-29_ohnepixel_10_8s0.mp4: Variante 8s, 0s vor Höhepunkt, Schnitt 3.9-11.9 s, 0 Pausen raus, 8.0 s
+2026-11-29 23:28    2026-11-29_ohnepixel_11_12s0.mp4: Variante 12s, 0s vor Höhepunkt, Schnitt 3.9-15.9 s, 0 Pausen raus, 12.0 s
+2026-11-29 23:28  Beste Clips: 2026-11-29_ohnepixel_01_10s0.mp4 (0 P.), 2026-11-29_ohnepixel_02_15s0.mp4 (0 P.), 2026-11-29_ohnepixel_03_8s0.mp4 (0 P.), 2026-11-29_ohnepixel_04_12s0.mp4 (0 P.), 2026-11-29_ohnepixel_05_15s1.mp4 (0 P.), 2026-11-29_ohnepixel_06.mp4 (0 P.), 2026-11-29_ohnepixel_07_10s0.mp4 (0 P.), 2026-11-29_ohnepixel_09_15s0.mp4 (0 P.), 2026-11-29_ohnepixel_10_8s0.mp4 (0 P.), 2026-11-29_ohnepixel_11_12s0.mp4 (0 P.)
+2026-11-29 23:28  10 Clips fertig. Lade für TikTok hoch ...
+2026-11-29 23:28  Fertig. Claude plant die Clips am Abend ein.
