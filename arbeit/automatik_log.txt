@@ -779,3 +779,57 @@
 2026-11-29 23:28  Beste Clips: 2026-11-29_ohnepixel_01_10s0.mp4 (0 P.), 2026-11-29_ohnepixel_02_15s0.mp4 (0 P.), 2026-11-29_ohnepixel_03_8s0.mp4 (0 P.), 2026-11-29_ohnepixel_04_12s0.mp4 (0 P.), 2026-11-29_ohnepixel_05_15s1.mp4 (0 P.), 2026-11-29_ohnepixel_06.mp4 (0 P.), 2026-11-29_ohnepixel_07_10s0.mp4 (0 P.), 2026-11-29_ohnepixel_09_15s0.mp4 (0 P.), 2026-11-29_ohnepixel_10_8s0.mp4 (0 P.), 2026-11-29_ohnepixel_11_12s0.mp4 (0 P.)
 2026-11-29 23:28  10 Clips fertig. Lade für TikTok hoch ...
 2026-11-29 23:28  Fertig. Claude plant die Clips am Abend ein.
+2026-11-30 15:21  Neues Video: https://www.twitch.tv/videos/2944698037
+2026-11-30 16:17  Bearbeite Clips (Facecam, Untertitel) ...
+2026-11-30 16:17    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:18    Gesicht bei 0.40/0.48 bewegt sich nicht (1.3) -> kein echtes Gesicht
+2026-11-30 16:18    Gesicht bei 0.71/0.69 bewegt sich nicht (1.3) -> kein echtes Gesicht
+2026-11-30 16:18    Gesicht bei 0.34/0.57 bewegt sich nicht (1.5) -> kein echtes Gesicht
+2026-11-30 16:18    Gesicht bei 0.55/0.59 bewegt sich nicht (1.5) -> kein echtes Gesicht
+2026-11-30 16:18    Gesicht bei 0.71/0.50 bewegt sich nicht (1.4) -> kein echtes Gesicht
+2026-11-30 16:18    Gesicht bei 0.34/0.68 bewegt sich nicht (1.2) -> kein echtes Gesicht
+2026-11-30 16:18    Gesicht bei 0.29/0.68 bewegt sich nicht (1.3) -> kein echtes Gesicht
+2026-11-30 16:18    Gesicht bei 0.66/0.48 bewegt sich nicht (1.5) -> kein echtes Gesicht
+2026-11-30 16:18    Clip 2: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:18    Gesicht bei 0.71/0.69 bewegt sich nicht (1.3) -> kein echtes Gesicht
+2026-11-30 16:18    Gesicht bei 0.40/0.48 bewegt sich nicht (1.3) -> kein echtes Gesicht
+2026-11-30 16:18    Gesicht bei 0.34/0.57 bewegt sich nicht (1.5) -> kein echtes Gesicht
+2026-11-30 16:18    Gesicht bei 0.55/0.59 bewegt sich nicht (1.6) -> kein echtes Gesicht
+2026-11-30 16:18    Gesicht bei 0.71/0.50 bewegt sich nicht (1.3) -> kein echtes Gesicht
+2026-11-30 16:18    Gesicht bei 0.29/0.68 bewegt sich nicht (1.3) -> kein echtes Gesicht
+2026-11-30 16:18    Gesicht bei 0.34/0.68 bewegt sich nicht (1.2) -> kein echtes Gesicht
+2026-11-30 16:18    Gesicht bei 0.66/0.48 bewegt sich nicht (1.4) -> kein echtes Gesicht
+2026-11-30 16:18    Clip 3: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:18    Clip 4: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:19    Clip 5: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:19    Clip 6: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:20    Clip 7: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:20    Gesicht bei 0.67/0.43 bewegt sich nicht (1.0) -> kein echtes Gesicht
+2026-11-30 16:20    Gesicht bei 0.50/0.45 bewegt sich nicht (0.8) -> kein echtes Gesicht
+2026-11-30 16:20    Gesicht bei 0.26/0.37 bewegt sich nicht (2.7) -> kein echtes Gesicht
+2026-11-30 16:20    Clip 8: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:21    Clip 9: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:21    Clip 10: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:21    Clip 11: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:22    Clip 12: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:22    Clip 13: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:23    Clip 14: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:23    Clip 15: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:24    Clip 16: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:24    Clip 17: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:25    Clip 18: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:25    Clip 19: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:25    Clip 20: Facecam erkannt -> Facecam oben, Spiel unten
+2026-11-30 16:26    2026-11-30_stableronaldo_07_10s0.mp4: Variante 10s, 0s vor Höhepunkt, Schnitt 4.0-14.8 s, 0 Pausen raus, 10.8 s
+2026-11-30 16:27    2026-11-30_stableronaldo_03_15s0.mp4: Variante 15s, 0s vor Höhepunkt, Schnitt 2.9-21.4 s, 1 Pausen raus, 17.8 s
+2026-11-30 16:27    2026-11-30_stableronaldo_02_8s0.mp4: Variante 8s, 0s vor Höhepunkt, Schnitt 5.6-13.2 s, 0 Pausen raus, 7.6 s
+2026-11-30 16:27    2026-11-30_stableronaldo_13_12s0.mp4: Variante 12s, 0s vor Höhepunkt, Schnitt 2.0-14.1 s, 0 Pausen raus, 12.1 s
+2026-11-30 16:28    2026-11-30_stableronaldo_04_15s1.mp4: Variante 15s, 1s vor Höhepunkt, Schnitt 2.0-17.1 s, 3 Pausen raus, 13.5 s
+2026-11-30 16:28    2026-11-30_stableronaldo_11_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 4.0-24.8 s, 0 Pausen raus, 20.8 s
+2026-11-30 16:28    2026-11-30_stableronaldo_05_10s0.mp4: Variante 10s, 0s vor Höhepunkt, Schnitt 3.9-14.2 s, 0 Pausen raus, 10.3 s
+2026-11-30 16:29    2026-11-30_stableronaldo_01_15s0.mp4: Variante 15s, 0s vor Höhepunkt, Schnitt 3.8-18.8 s, 0 Pausen raus, 15.0 s
+2026-11-30 16:29    2026-11-30_stableronaldo_12_8s0.mp4: Variante 8s, 0s vor Höhepunkt, Schnitt 10.0-17.6 s, 0 Pausen raus, 7.6 s
+2026-11-30 16:30    2026-11-30_stableronaldo_06_12s0.mp4: Variante 12s, 0s vor Höhepunkt, Schnitt 1.5-12.3 s, 0 Pausen raus, 10.8 s
+2026-11-30 16:30  Beste Clips: 2026-11-30_stableronaldo_07_10s0.mp4 (100 P.), 2026-11-30_stableronaldo_03_15s0.mp4 (99 P.), 2026-11-30_stableronaldo_02_8s0.mp4 (89 P.), 2026-11-30_stableronaldo_13_12s0.mp4 (82 P.), 2026-11-30_stableronaldo_04_15s1.mp4 (79 P.), 2026-11-30_stableronaldo_11_20s0.mp4 (78 P.), 2026-11-30_stableronaldo_05_10s0.mp4 (75 P.), 2026-11-30_stableronaldo_01_15s0.mp4 (74 P.), 2026-11-30_stableronaldo_12_8s0.mp4 (74 P.), 2026-11-30_stableronaldo_06_12s0.mp4 (73 P.)
+2026-11-30 16:30  10 Clips fertig. Lade für TikTok hoch ...
+2026-11-30 16:30  Fertig. Claude plant die Clips am Abend ein.
