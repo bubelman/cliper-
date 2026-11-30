@@ -436,5 +436,86 @@
   "due": "2026-11-29T21:23:00+01:00",
   "status": "geplant",
   "buffer_id": "6b09bc20d5bf252ef53bcc6e"
+ },
+ {
+  "id": "2026-11-25_stableronaldo_15_10s0",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261125-2119/2026-11-25_stableronaldo_15_10s0.mp4",
+  "text": "StableRonaldo sees an old photo of himself: \"Look how ugly I was\" 😂 #stableronaldo #twitch #clips",
+  "title": "StableRonaldo sees an old photo of himself: \"Look how ugly I was\"",
+  "network": "tiktok",
+  "due": "2026-11-30T20:37:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-11-25_ohnepixel_10_15s0",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261125-0031/2026-11-25_ohnepixel_10_15s0.mp4",
+  "text": "ohnePixel in GTA 6: \"What are we even stealing?\" 🏍️ #ohnepixel #gta6 #gtavi #twitch #clips",
+  "title": "ohnePixel in GTA 6: \"What are we even stealing?\"",
+  "network": "tiktok",
+  "due": "2026-12-01T12:47:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-11-28_jynxzi_01_8s0",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261128-1408/2026-11-28_jynxzi_01_8s0.mp4",
+  "text": "Jynxzi: \"Is it unlimited or is it limited?\" 🤨 #jynxzi #streamer #twitch #clips",
+  "title": "Jynxzi: \"Is it unlimited or is it limited?\"",
+  "network": "tiktok",
+  "due": "2026-12-01T17:17:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-11-26_jynxzi_16_8s0",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261126-1555/2026-11-26_jynxzi_16_8s0.mp4",
+  "text": "Hikaru shows Jynxzi a mate in one ♟️ #jynxzi #hikaru #chess #twitch #clips",
+  "title": "Hikaru shows Jynxzi a mate in one",
+  "network": "tiktok",
+  "due": "2026-12-01T20:37:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-11-26_jynxzi_16_8s0_yt",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261126-1555/2026-11-26_jynxzi_16_8s0.mp4",
+  "text": "Hikaru shows Jynxzi a mate in one ♟️ #jynxzi #hikaru #chess #shorts #twitch #clips",
+  "title": "Hikaru shows Jynxzi a mate in one",
+  "network": "youtube",
+  "due": "2026-12-01T12:00:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-11-28_jynxzi_01_8s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261128-1408/2026-11-28_jynxzi_01_8s0.mp4",
+  "text": "Jynxzi: \"Is it unlimited or is it limited?\" 🤨 #jynxzi #streamer #twitch #clips #reels",
+  "title": "Jynxzi: \"Is it unlimited or is it limited?\"",
+  "network": "instagram",
+  "due": "2026-11-30T21:23:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-11-30_stableronaldo_06_12s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261130-1630/2026-11-30_stableronaldo_06_12s0.mp4",
+  "text": "StableRonaldo watches an old Prod clip: \"Three years ago. Oh, brother\" 😂 #stableronaldo #valorant #twitch #clips #reels",
+  "title": "StableRonaldo watches an old Prod clip: \"Three years ago. Oh, brother\"",
+  "network": "instagram",
+  "due": "2026-12-01T13:23:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-11-25_stableronaldo_10_12s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261125-1523/2026-11-25_stableronaldo_10_12s0.mp4",
+  "text": "StableRonaldo sees himself in a video: \"I look f***ing stupid\" 😂 #stableronaldo #twitch #clips #reels",
+  "title": "StableRonaldo sees himself in a video: \"I look f***ing stupid\"",
+  "network": "instagram",
+  "due": "2026-12-01T18:13:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-11-30_stableronaldo_04_15s1_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261130-1630/2026-11-30_stableronaldo_04_15s1.mp4",
+  "text": "StableRonaldo finds his own Valorant highlights on YouTube 😂 #stableronaldo #valorant #twitch #clips #reels",
+  "title": "StableRonaldo finds his own Valorant highlights on YouTube",
+  "network": "instagram",
+  "due": "2026-12-01T21:23:00+01:00",
+  "status": "offen"
  }
 ]
