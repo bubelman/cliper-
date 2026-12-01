@@ -29,3 +29,7 @@
 - 28.11.2026: Unscharfe Facecam bei sehr kleinen Kameras: Ausschnitt wird höchstens 3-fach hochskaliert (vorher bis ~5-fach), normale Facecams bleiben so groß wie vorher.
 
 - 30.11.2026, 19:50 (Routine): Zu wenig Daten, nichts an VARIANTEN geändert. TikTok: seit 25.11. kein neuer Clip mehr in Windsor (alle späteren gelöscht/fehlen) – mit Views nur 30s/4s (7) und 40s/12s (5), beide nicht mehr in VARIANTEN. Instagram (mind. 24 h online): 10s/0s 3 Clips (Ø 156 Views, Ø 7,2 s angeschaut), 8s/0s 2 Clips (Ø 202 Views, Ø 10,5 s), 15s/0s 2 Clips (Ø 150 Views, Ø 12,1 s), 15s/1s 1 (167, 10,2 s), 20s/0s 1 (137, 7,2 s), 30s/4s 1 (194, 14,9 s). Keine Variante hat 5 Clips. Auffällig: Clips „sieht sich selbst / altes Foto“ laufen gut (YouTube 525 Views, Instagram 225).
+
+## 01.12.2026 – Levin: „du musst die clips ein bisschen länger machen“
+- VARIANTEN jetzt 15–30 s (20/25/15/20+1/30/25+1), Mindestlänge 12 s.
+- Bei Watchtime-Anpassungen NICHT wieder unter 15 s gehen (Levins Wunsch).
