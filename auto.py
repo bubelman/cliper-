@@ -123,10 +123,21 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
         if master.exists():
             master.unlink()
         r = subprocess.run([sys.executable, "-m", "yt_dlp", "-q", "--no-warnings",
-                            "-f", "best[height<=1080]/best", "--merge-output-format", "mp4",
+                            "-f", "best[aspect_ratio>1][height<=1080]/best[height<=1080]/best",
+                            "--merge-output-format", "mp4",
                             "-o", str(master), eintrag["url"]], timeout=300)
         if r.returncode != 0 or not master.exists() or master.stat().st_size < 100000:
             log(f"  Top-Clip nicht ladbar: {eintrag['url']}")
+            continue
+        try:
+            qb, qh = wc.masse_von(master)
+        except Exception:
+            qb, qh = 16, 9
+        if qh > qb:
+            # 01.12.: Hochkant-Clips von Twitch haben oft eingebrannte Untertitel und eigenes
+            # Layout - Facecam oben/Spiel unten geht damit nicht
+            log(f"  Top-Clip übersprungen (schon hochkant): {eintrag['titel'][:50]}")
+            master.unlink(missing_ok=True)
             continue
         try:
             gesamt = float(wc.dauer_von(master))
@@ -352,7 +363,7 @@ def bearbeite_clips(wc, irl=False):
         bild = analysiere_bild(wc, master)
         einst = {"untertitel": UNTERTITEL}
         qb, qh = wc.masse_von(master)
-        if bild["facecam"] and not irl:
+        if bild["facecam"]:     # 01.12.: auch bei „irl“-Kanälen, wenn sie mit Facecam spielen
             mx, my, mw, mh = bild["facecam"]
             # Bereich um das Gesicht, im Seitenverhältnis des oberen Streifens
             h_oben = 1920 * FACECAM_ANTEIL
