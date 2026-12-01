@@ -258,7 +258,7 @@ def bearbeite_clips(wc, irl=False):
 # fertigen 30-s-Clip, dessen Höhepunkt bei VORLAUF_SEKUNDEN liegt.
 # 24.11.2026: TikTok-Zuschauerbindung (11 Clips): nach 1 s nur noch 60 %, nach 3 s 26 %.
 # Deshalb kein langer Vorlauf mehr - der Höhepunkt kommt sofort.
-VARIANTEN = [(10, 0), (15, 0), (8, 0), (12, 0), (15, 1), (20, 0)]   # Levin 24.11.: kürzer
+VARIANTEN = [(20, 0), (25, 0), (15, 0), (20, 1), (30, 0), (25, 1)]   # Levin 01.12.: etwas länger
 LANG_PUNKTE = 85    # ab so vielen Punkten darf ein Clip länger laufen, wenn es weitergeht
 LANG_MAX = 30       # höchstens so lang (Sekunden)
 LANG_PLUS = 8       # und höchstens so viel länger als die Variante
@@ -442,11 +442,11 @@ def teste_varianten(wc):
         if not teile:
             teile = [(start, ende)]
         dauer = sum(b - a for a, b in teile)
-        if dauer < 7 and len(teile) > 1:
+        if dauer < 12 and len(teile) > 1:
             # 28.11.: zu kurz geworden (z. B. 4,7 s) -> Pausen drinlassen
             teile, dauer = [(start, ende)], ende - start
-        if dauer < 7 and gesamt - start >= 7:
-            ende = min(gesamt, start + 8.0)
+        if dauer < 12 and gesamt - start >= 12:
+            ende = min(gesamt, start + 14.0)   # Levin 01.12.: mindestens ~12 s
             teile, dauer = [(start, ende)], ende - start
         try:
             QB, QH = (int(x) for x in subprocess.run(
