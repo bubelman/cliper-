@@ -540,5 +540,59 @@
   "due": "2026-12-01T21:23:00+01:00",
   "status": "geplant",
   "buffer_id": "6b0dc0e8e95f5aeeb39b35f2"
+ },
+ {
+  "id": "2026-11-25_stableronaldo_09_8s0_yt",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261125-2119/2026-11-25_stableronaldo_09_8s0.mp4",
+  "title": "StableRonaldo: \"I look so dumb, bro\"",
+  "text": "StableRonaldo: \"I look so dumb, bro\" 😂 #stableronaldo #shorts #twitch #clips",
+  "network": "youtube",
+  "due": "2026-12-02T12:00:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-11-25_stableronaldo_09_8s0",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261125-2119/2026-11-25_stableronaldo_09_8s0.mp4",
+  "title": "StableRonaldo: \"I look so dumb, bro\"",
+  "text": "StableRonaldo: \"I look so dumb, bro\" 😂 #stableronaldo #streamer #twitch #clips",
+  "network": "tiktok",
+  "due": "2026-12-02T12:47:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-12-01_kaicenat_20_20s0",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261201-1807/2026-12-01_kaicenat_20_20s0.mp4",
+  "title": "Kai Cenat loses it during a GTA 6 car chase: \"You have to run!\"",
+  "text": "Kai Cenat loses it during a GTA 6 car chase: \"You have to run!\" 😂 #kaicenat #gta6 #gtavi #twitch #clips",
+  "network": "tiktok",
+  "due": "2026-12-02T20:37:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-11-30_stableronaldo_12_8s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261130-1630/2026-11-30_stableronaldo_12_8s0.mp4",
+  "title": "StableRonaldo looks at old photos of himself",
+  "text": "StableRonaldo looks at old photos of himself 😂 #stableronaldo #streamer #twitch #clips #reels",
+  "network": "instagram",
+  "due": "2026-12-02T13:23:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-12-01_kaicenat_21_25s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261201-1807/2026-12-01_kaicenat_21_25s0.mp4",
+  "title": "Kai Cenat and Speed watch a GTA 6 crash: \"Who did that?\"",
+  "text": "Kai Cenat and Speed watch a GTA 6 crash: \"Who did that?\" 😂 #kaicenat #ishowspeed #gta6 #twitch #clips #reels",
+  "network": "instagram",
+  "due": "2026-12-02T18:13:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-11-30_stableronaldo_05_10s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261130-1630/2026-11-30_stableronaldo_05_10s0.mp4",
+  "title": "StableRonaldo on his old Valorant video: \"Everyone is just so mean now\"",
+  "text": "StableRonaldo on his old Valorant video: \"Everyone is just so mean now\" #stableronaldo #valorant #twitch #clips #reels",
+  "network": "instagram",
+  "due": "2026-12-02T21:23:00+01:00",
+  "status": "offen"
  }
 ]
