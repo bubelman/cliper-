@@ -1621,12 +1621,24 @@ def baue_filter(einst, srt=None, quelle=None):
         anteil = max(0.15, min(0.5, float(face.get("anteil", 0.3))))
         h_oben = gerade(H * anteil)
         h_unten = H - h_oben
-        kette = (
-            "split[q1][q2];"
-            f"[q1]{bild_bereich(face.get('face', {}), W, h_oben)}[oben];"
-            f"[q2]{bild_bereich(face.get('haupt', {}), W, h_unten)}[unten];"
-            "[oben][unten]vstack=inputs=2"
-        )
+        if face.get("face2"):
+            # zwei Facecams (Duo-Stream): beide oben übereinander, je halbe Höhe
+            h1 = gerade(h_oben / 2)
+            h2 = h_oben - h1
+            kette = (
+                "split=3[q1][q2][q3];"
+                f"[q1]{bild_bereich(face.get('face', {}), W, h1)}[o1];"
+                f"[q3]{bild_bereich(face.get('face2', {}), W, h2)}[o2];"
+                f"[q2]{bild_bereich(face.get('haupt', {}), W, h_unten)}[unten];"
+                "[o1][o2][unten]vstack=inputs=3"
+            )
+        else:
+            kette = (
+                "split[q1][q2];"
+                f"[q1]{bild_bereich(face.get('face', {}), W, h_oben)}[oben];"
+                f"[q2]{bild_bereich(face.get('haupt', {}), W, h_unten)}[unten];"
+                "[oben][unten]vstack=inputs=2"
+            )
     else:
         zoom = max(0.25, min(3.0, float(einst.get("zoom", 1.0))))
         vx   = max(-1.0, min(1.0, float(einst.get("versatz_x", 0.0))))

@@ -344,12 +344,37 @@ def analysiere_bild(wc, video, proben=14):
             box = tuple(st.median(b[k] for b in beste) for k in range(4))
             bewegung = bewegt_sich(graue, box)
             if bewegung >= 5.0:
-                ergebnis["facecam"] = box
-                break
+                if ergebnis["facecam"] is None:
+                    ergebnis["facecam"] = box
+                    continue
+                # 01.12. Levin: „wenn da zwei sind, dann auch zwei“ - zweite Facecam (Duo-Stream)
+                a = ergebnis["facecam"]
+                if abs(box[0] - a[0]) > 0.15 or abs(box[1] - a[1]) > 0.15:
+                    ergebnis["facecam2"] = box
+                    break
+                continue
             log(f"  Gesicht bei {box[0]:.2f}/{box[1]:.2f} bewegt sich nicht ({bewegung:.1f}) -> kein echtes Gesicht")
     if len(gross) >= gelesen * 0.3:
         ergebnis["gesicht_x"] = st.median(g[0] for g in gross)
     return ergebnis
+
+
+def ausschnitt(box, qb, qh, h_ziel):
+    """Bereich um ein Gesicht im Seitenverhältnis 1080 x h_ziel, Gesicht möglichst mittig."""
+    mx, my, mw, mh = box
+    min_h = min(qh, h_ziel / 3.0)                 # höchstens 3-fach hochskalieren
+    h_px = min(qh, max(mh * qh * FACECAM_ZOOM, min_h))
+    b_px = min(qb, h_px * 1080 / h_ziel)
+    h_px = b_px * h_ziel / 1080
+    b, h = b_px / qb, h_px / qh
+    platz = min(mx, 1 - mx) * 2
+    platz_h = min(my, 1 - my) * 2
+    faktor = min(1.0, platz / b if b else 1.0, platz_h / h if h else 1.0)
+    if faktor >= 0.6 and h * faktor * qh >= min_h:
+        b, h = b * faktor, h * faktor
+    x = min(max(0.0, mx - b / 2), 1 - b)
+    y = min(max(0.0, my - h / 2), 1 - h)
+    return {"x": x, "y": y, "b": b, "h": h}
 
 
 def bearbeite_clips(wc, irl=False):
@@ -389,7 +414,13 @@ def bearbeite_clips(wc, irl=False):
                 "face": {"x": x, "y": y, "b": b, "h": h},
                 "haupt": {"x": (1 - breite_spiel) / 2, "y": 0, "b": breite_spiel, "h": 1},
             }
-            log(f"  Clip {nr}: Facecam erkannt -> Facecam oben, Spiel unten")
+            if bild.get("facecam2"):
+                links, rechts = sorted([bild["facecam"], bild["facecam2"]], key=lambda b_: b_[0])
+                einst["facecam"]["face"] = ausschnitt(links, qb, qh, h_oben / 2)
+                einst["facecam"]["face2"] = ausschnitt(rechts, qb, qh, h_oben / 2)
+                log(f"  Clip {nr}: zwei Facecams -> beide oben übereinander, Spiel unten")
+            else:
+                log(f"  Clip {nr}: Facecam erkannt -> Facecam oben, Spiel unten")
         elif bild["gesicht_x"] is not None:
             wert = bild["gesicht_x"]
             # fester Ausschnitt mittig aufs Gesicht
