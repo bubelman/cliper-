@@ -33,3 +33,5 @@
 ## 01.12.2026 – Levin: „du musst die clips ein bisschen länger machen“
 - VARIANTEN jetzt 15–30 s (20/25/15/20+1/30/25+1), Mindestlänge 12 s.
 - Bei Watchtime-Anpassungen NICHT wieder unter 15 s gehen (Levins Wunsch).
+
+- 01.12.2026, 19:50 (Routine): Zu wenig Daten, nichts an VARIANTEN geändert. Instagram (mind. 24 h online): 8s/0s 4 Clips (Ø 195 Views, Ø 8,2 s), 10s/0s 3 (Ø 156, Ø 7,2 s), 15s/0s 2 (Ø 150, Ø 12,0 s), 30s/4s 1 (194, 14,8 s), 15s/1s 1 (167, 10,1 s), 20s/0s 1 (137, 7,2 s). TikTok: ohnepixel 10 (15s/0s, seit 12:47) 225 Views, Ø 5,3 s – erster TikTok mit Views seit 25.11.; noch keine 24 h. Die neuen Varianten (20/25/15/20+1/30/25+1) haben noch keinen geposteten Clip – erste am 02.12. (kaicenat 20 = 20s/0s, kaicenat 21 = 25s/0s). Achtung: einige Kai-Top-Clips haben eingebrannte Untertitel aus dem Original (kaicenat 23/24/25) → aussortiert.
