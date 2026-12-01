@@ -185,7 +185,7 @@ def hook_text(titel):
     t = re.sub(r"https?://\S+|[@#]\w+", "", t)
     t = re.sub(r"\s+", " ", t).strip(" -|:")
     buchst = [z for z in t if z.isalpha()]
-    if len(t) < 4 or len(t) > 60 or len(buchst) < 3:
+    if len(t) < 4 or len(t) > 60 or len(buchst) < 3 or len(t.split()) < 3:   # „funny“, „bruh“: kein Hook
         return ""
     if sum(z.isascii() for z in buchst) / len(buchst) < 0.9:      # nur Englisch
         return ""
