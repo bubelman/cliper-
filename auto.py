@@ -113,6 +113,8 @@ def top_clips(kanal, wie_viele=40):
 def clips_aus_top_clips(wc, kanal, liste, anzahl):
     """Lädt Top-Clips als Master, tippt sie mit Whisper ab und legt sie wie Clipper-Clips an."""
     clips, hoechste = [], max(1, liste[0]["views"])
+    wc.LAUF["nummer"] += 1
+    wc.LOKAL.lauf = wc.LAUF["nummer"]    # sonst bricht webclipper Whisper sofort ab (Abbruch)
     for eintrag in liste:
         if len(clips) >= anzahl:
             break
