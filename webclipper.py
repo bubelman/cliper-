@@ -1622,15 +1622,16 @@ def baue_filter(einst, srt=None, quelle=None):
         h_oben = gerade(H * anteil)
         h_unten = H - h_oben
         if face.get("face2"):
-            # zwei Facecams (Duo-Stream): beide oben übereinander, je halbe Höhe
-            h1 = gerade(h_oben / 2)
-            h2 = h_oben - h1
+            # zwei Facecams (Duo-Stream): beide oben nebeneinander, je halbe Breite
+            b1 = gerade(W / 2)
+            b2 = W - b1
             kette = (
                 "split=3[q1][q2][q3];"
-                f"[q1]{bild_bereich(face.get('face', {}), W, h1)}[o1];"
-                f"[q3]{bild_bereich(face.get('face2', {}), W, h2)}[o2];"
+                f"[q1]{bild_bereich(face.get('face', {}), b1, h_oben)}[o1];"
+                f"[q3]{bild_bereich(face.get('face2', {}), b2, h_oben)}[o2];"
+                "[o1][o2]hstack=inputs=2[oben];"
                 f"[q2]{bild_bereich(face.get('haupt', {}), W, h_unten)}[unten];"
-                "[o1][o2][unten]vstack=inputs=3"
+                "[oben][unten]vstack=inputs=2"
             )
         else:
             kette = (

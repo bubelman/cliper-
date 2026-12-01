@@ -359,13 +359,13 @@ def analysiere_bild(wc, video, proben=14):
     return ergebnis
 
 
-def ausschnitt(box, qb, qh, h_ziel):
-    """Bereich um ein Gesicht im Seitenverhältnis 1080 x h_ziel, Gesicht möglichst mittig."""
+def ausschnitt(box, qb, qh, h_ziel, b_ziel=1080):
+    """Bereich um ein Gesicht im Seitenverhältnis b_ziel x h_ziel, Gesicht möglichst mittig."""
     mx, my, mw, mh = box
     min_h = min(qh, h_ziel / 3.0)                 # höchstens 3-fach hochskalieren
     h_px = min(qh, max(mh * qh * FACECAM_ZOOM, min_h))
-    b_px = min(qb, h_px * 1080 / h_ziel)
-    h_px = b_px * h_ziel / 1080
+    b_px = min(qb, h_px * b_ziel / h_ziel)
+    h_px = b_px * h_ziel / b_ziel
     b, h = b_px / qb, h_px / qh
     platz = min(mx, 1 - mx) * 2
     platz_h = min(my, 1 - my) * 2
@@ -416,9 +416,10 @@ def bearbeite_clips(wc, irl=False):
             }
             if bild.get("facecam2"):
                 links, rechts = sorted([bild["facecam"], bild["facecam2"]], key=lambda b_: b_[0])
-                einst["facecam"]["face"] = ausschnitt(links, qb, qh, h_oben / 2)
-                einst["facecam"]["face2"] = ausschnitt(rechts, qb, qh, h_oben / 2)
-                log(f"  Clip {nr}: zwei Facecams -> beide oben übereinander, Spiel unten")
+                # Levin 01.12.: „bitte nebeneinander“
+                einst["facecam"]["face"] = ausschnitt(links, qb, qh, h_oben, 540)
+                einst["facecam"]["face2"] = ausschnitt(rechts, qb, qh, h_oben, 540)
+                log(f"  Clip {nr}: zwei Facecams -> beide oben nebeneinander, Spiel unten")
             else:
                 log(f"  Clip {nr}: Facecam erkannt -> Facecam oben, Spiel unten")
         elif bild["gesicht_x"] is not None:
