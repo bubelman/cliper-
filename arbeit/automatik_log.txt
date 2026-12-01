@@ -1021,3 +1021,60 @@
 2026-12-01 17:34  Beste Clips: 2026-12-01_kaicenat_01_20s0.mp4 (100 P.), 2026-12-01_kaicenat_02_25s0.mp4 (94 P.), 2026-12-01_kaicenat_03_15s0.mp4 (92 P.), 2026-12-01_kaicenat_04_20s1.mp4 (91 P.), 2026-12-01_kaicenat_05_30s0.mp4 (90 P.), 2026-12-01_kaicenat_06_25s1.mp4 (90 P.), 2026-12-01_kaicenat_07_20s0.mp4 (88 P.), 2026-12-01_kaicenat_08_25s0.mp4 (88 P.), 2026-12-01_kaicenat_09_15s0.mp4 (85 P.), 2026-12-01_kaicenat_11_20s1.mp4 (84 P.)
 2026-12-01 17:34  10 Clips fertig. Lade für TikTok hoch ...
 2026-12-01 17:34  Fertig. Claude plant die Clips am Abend ein.
+2026-12-01 17:39  Sonderauftrag: {'kanal': 'kaicenat'}
+2026-12-01 17:39  kaicenat: 20 neue Top-Clips (7d)
+2026-12-01 17:41    Top-Clip 1: 208 Aufrufe – Kai Reacts to the Wildest GTA 6 Crash 😂
+2026-12-01 17:41    Top-Clip 2: 178 Aufrufe – KAI HIT THE WALL😂😂
+2026-12-01 17:42    Top-Clip 3: 173 Aufrufe – What is Kai doing???
+2026-12-01 17:42    Top-Clip 4: 166 Aufrufe – GGs
+2026-12-01 17:43    Top-Clip 5: 157 Aufrufe – kai vs ishowspeed
+2026-12-01 17:43    Top-Clip 6: 154 Aufrufe – SPEED WANTS TO QUIT 😂
+2026-12-01 17:45    Top-Clip 7: 145 Aufrufe – bruh
+2026-12-01 17:46    Top-Clip 8: 144 Aufrufe – Speed rages
+2026-12-01 17:46    Top-Clip 9: 130 Aufrufe – iron man 25k
+2026-12-01 17:47    Top-Clip 10: 128 Aufrufe – What!!!!
+2026-12-01 17:48    Top-Clip 11: 127 Aufrufe – funny
+2026-12-01 17:48    Top-Clip 12: 123 Aufrufe – Bro car inspired  KiaCenat
+2026-12-01 17:49    Top-Clip 13: 119 Aufrufe – w
+2026-12-01 17:49    Top-Clip 14: 100 Aufrufe – lmaooooooooo
+2026-12-01 17:49    Top-Clip 15: 99 Aufrufe – gta6
+2026-12-01 17:50    Top-Clip 16: 97 Aufrufe – Kai Cenat reacts to Nick Eh 30
+2026-12-01 17:50    Top-Clip 17: 96 Aufrufe – bro..
+2026-12-01 17:51    Top-Clip 18: 93 Aufrufe – Kai's GTA 6 Crew Is About to Hit an Armored Truck 😂
+2026-12-01 17:51    Top-Clip 19: 93 Aufrufe – kai cenet and ishowspeed clips part 1
+2026-12-01 17:51    Top-Clip 20: 93 Aufrufe – He Really Thought It Was a Tunnel 💀
+2026-12-01 17:51  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-01 17:51    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-01 17:52    Clip 2: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-01 17:53    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 17:53    Clip 4: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-01 17:54    Clip 5: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-01 17:55    Clip 6: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-01 17:55    Clip 7: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-01 17:55    Clip 8: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-01 17:56    Clip 9: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-01 17:57    Clip 10: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-01 17:57    Clip 11: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 17:57    Clip 12: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 17:58    Clip 13: kein Gesicht -> wird aussortiert
+2026-12-01 17:58    Clip 14: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 17:59    Clip 15: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-01 17:59    Clip 16: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-01 17:59    Clip 17: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-01 18:00    Clip 18: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-01 18:01    Clip 19: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-01 18:01    Clip 20: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-01 18:01    3 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-01 18:02    2026-12-01_kaicenat_20_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 9.6-29.9 s, 0 Pausen raus, 20.3 s
+2026-12-01 18:03    2026-12-01_kaicenat_21_25s0.mp4: Variante 25s, 0s vor Höhepunkt, Schnitt 39.9-57.4 s, 0 Pausen raus, 17.5 s
+2026-12-01 18:03    2026-12-01_kaicenat_22_15s0.mp4: Variante 15s, 0s vor Höhepunkt, Schnitt 1.4-16.2 s, 0 Pausen raus, 14.8 s
+2026-12-01 18:04    2026-12-01_kaicenat_23_20s1.mp4: Variante 20s, 1s vor Höhepunkt, Schnitt 18.6-39.8 s, 4 Pausen raus, 17.5 s
+2026-12-01 18:05    2026-12-01_kaicenat_24_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 37.3-60.0 s, 0 Pausen raus, 22.7 s
+2026-12-01 18:05    2026-12-01_kaicenat_25_25s1.mp4: Variante 25s, 1s vor Höhepunkt, Schnitt 5.7-30.0 s, 0 Pausen raus, 24.3 s
+2026-12-01 18:06    2026-12-01_kaicenat_26_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 3.9-25.3 s, 2 Pausen raus, 19.7 s
+2026-12-01 18:06    2026-12-01_kaicenat_27_25s0.mp4: Variante 25s, 0s vor Höhepunkt, Schnitt 3.9-28.6 s, 0 Pausen raus, 24.6 s
+2026-12-01 18:07    2026-12-01_kaicenat_28_15s0.mp4: Variante 15s, 0s vor Höhepunkt, Schnitt 39.9-58.4 s, 3 Pausen raus, 15.2 s
+2026-12-01 18:07    2026-12-01_kaicenat_30_20s1.mp4: Variante 20s, 1s vor Höhepunkt, Schnitt 3.0-24.2 s, 2 Pausen raus, 19.7 s
+2026-12-01 18:07  Beste Clips: 2026-12-01_kaicenat_20_20s0.mp4 (100 P.), 2026-12-01_kaicenat_21_25s0.mp4 (94 P.), 2026-12-01_kaicenat_22_15s0.mp4 (93 P.), 2026-12-01_kaicenat_23_20s1.mp4 (92 P.), 2026-12-01_kaicenat_24_30s0.mp4 (90 P.), 2026-12-01_kaicenat_25_25s1.mp4 (90 P.), 2026-12-01_kaicenat_26_20s0.mp4 (88 P.), 2026-12-01_kaicenat_27_25s0.mp4 (88 P.), 2026-12-01_kaicenat_28_15s0.mp4 (85 P.), 2026-12-01_kaicenat_30_20s1.mp4 (84 P.)
+2026-12-01 18:07  10 Clips fertig. Lade für TikTok hoch ...
+2026-12-01 18:07  Fertig. Claude plant die Clips am Abend ein.
