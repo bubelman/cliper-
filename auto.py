@@ -211,7 +211,7 @@ def setze_hooks(clips):
 
 
 def hook_filter(text):
-    """Zwei Zeilen höchstens, weiß mit schwarzem Rand, mittig an der Grenze Facecam/Spiel."""
+    """Zwei Zeilen höchstens, weiß mit schwarzem Rand, oben im Bild (Levin 01.12.: A, weiter oben)."""
     import webclipper as wc
     schrift = wc.finde_schrift()
     if not schrift or not text:
@@ -227,10 +227,10 @@ def hook_filter(text):
     if len(zeilen) > 2:
         return ""
     groesse = 70 if max(len(x) for x in zeilen) <= 16 else 58
-    mitte = int(1920 * FACECAM_ANTEIL)
+    oben = 250    # Levin 01.12.: „weiter oben“ - oben im Bild, unter der TikTok-Leiste
     teile = []
     for i, zeile in enumerate(zeilen):
-        y = mitte - (len(zeilen) * (groesse + 14)) // 2 + i * (groesse + 14)
+        y = oben + i * (groesse + 14)
         teile.append(f"drawtext=fontfile='{schrift}':text='{wc.fuer_drawtext(zeile)}':"
                      f"fontsize={groesse}:fontcolor=white:borderw=7:bordercolor=black:"
                      f"x=(w-text_w)/2:y={y}:enable='lt(t,{HOOK_SEKUNDEN})'")
