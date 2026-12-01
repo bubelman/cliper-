@@ -3,7 +3,7 @@ Automatik: Holt das neueste Video (VOD) eines Kanals aus kanaele.txt,
 lässt den Clipper daraus Clips schneiden und lädt sie für TikTok hoch.
 Läuft einmal am Tag über die Windows-Aufgabenplanung.
 """
-import json, os, subprocess, sys, time
+import json, os, shutil, subprocess, sys, time
 from pathlib import Path
 
 HIER = Path(__file__).resolve().parent
@@ -28,6 +28,14 @@ LOG = HIER / "arbeit" / "automatik_log.txt"
 # {"kanal": "jynxzi", "suche": "chess", "vorschau": true} - wird nach dem Lauf gelöscht.
 AUFTRAG = HIER / "arbeit" / "auftrag.json"
 VORSCHAU = HIER / "clips" / "vorschau.json"
+# 01.12. (Levin: „guck dir andere Clipper an, das muss besser werden“): Erfolgreiche Clip-Kanäle
+# nehmen die Momente, die Zuschauer auf Twitch schon selbst geclippt haben (meiste Aufrufe =
+# bewiesen gut), statt selbst im VOD zu raten. Deshalb zuerst die Top-Clips des Kanals,
+# nur wenn es zu wenige gibt, wie bisher aus dem VOD.
+TOPCLIPS = True
+TOPCLIPS_ZEITRAUM = "7d"     # 24hr, 7d, 30d
+TOPCLIPS_MIN = 5             # so viele neue Top-Clips braucht ein Kanal, sonst VOD
+TOPCLIPS_MAX_SEK = 70        # längere Clips überspringen
 
 
 def log(text):
@@ -78,6 +86,77 @@ def neueste_videos(kanal, wie_viele=3, suche=None):
         if url:
             urls.append(url)
     return urls
+
+
+def top_clips(kanal, wie_viele=40):
+    """Meistgesehene Twitch-Clips des Kanals (von Zuschauern gemacht), höchste Aufrufe zuerst."""
+    if kanal.startswith("@") or kanal.startswith("http"):
+        return []
+    seite = f"https://www.twitch.tv/{kanal}/clips?filter=clips&range={TOPCLIPS_ZEITRAUM}"
+    befehl = [sys.executable, "-m", "yt_dlp", "--flat-playlist", "-J",
+              "--playlist-end", str(wie_viele), seite]
+    ergebnis = subprocess.run(befehl, capture_output=True, text=True, encoding="utf-8",
+                              errors="replace", timeout=180)
+    if ergebnis.returncode != 0:
+        raise RuntimeError(ergebnis.stderr.strip()[-300:])
+    liste = []
+    for e in json.loads(ergebnis.stdout).get("entries") or []:
+        url = e.get("url") or e.get("webpage_url")
+        dauer = e.get("duration") or 0
+        if not url or (dauer and dauer > TOPCLIPS_MAX_SEK):
+            continue
+        liste.append({"url": url, "titel": e.get("title") or "", "views": e.get("view_count") or 0})
+    liste.sort(key=lambda x: x["views"], reverse=True)
+    return liste
+
+
+def clips_aus_top_clips(wc, kanal, liste, anzahl):
+    """Lädt Top-Clips als Master, tippt sie mit Whisper ab und legt sie wie Clipper-Clips an."""
+    clips, hoechste = [], max(1, liste[0]["views"])
+    for eintrag in liste:
+        if len(clips) >= anzahl:
+            break
+        nr = len(clips) + 1
+        master = wc.master_pfad(nr)
+        if master.exists():
+            master.unlink()
+        r = subprocess.run([sys.executable, "-m", "yt_dlp", "-q", "--no-warnings",
+                            "-f", "best[height<=1080]/best", "--merge-output-format", "mp4",
+                            "-o", str(master), eintrag["url"]], timeout=300)
+        if r.returncode != 0 or not master.exists() or master.stat().st_size < 100000:
+            log(f"  Top-Clip nicht ladbar: {eintrag['url']}")
+            continue
+        try:
+            gesamt = float(wc.dauer_von(master))
+        except Exception:
+            gesamt = 30.0
+        woerter = []
+        try:
+            wav = wc.ARBEITSORDNER / f"top_{nr:02d}.wav"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(master), "-vn",
+                            "-ac", "1", "-ar", "16000", str(wav)], check=True)
+            woerter = [[round(a, 2), round(b, 2), w.strip()] for a, b, w in wc.whisper_woerter(wav)]
+            wav.unlink(missing_ok=True)
+        except Exception as fehler:
+            log(f"  Whisper übersprungen ({fehler})")
+        # Höhepunkt = lautester Moment; der Clip beginnt ein paar Sekunden davor,
+        # damit man versteht, was passiert
+        try:
+            laut = max(lautstaerke(master), key=lambda x: x[1])[0]
+        except Exception:
+            laut = 0.0
+        hoch = max(0.0, min(laut - 8.0, gesamt - 20.0))
+        ziel = wc.AUSGABEORDNER / f"clip_{nr:02d}.mp4"
+        shutil.copy(master, ziel)
+        clips.append({"nummer": nr, "datei": ziel.name, "start": 0, "start_text": "0:00",
+                      "dauer": round(gesamt, 1),
+                      "punkte": round(60 + 40 * eintrag["views"] / hoechste),
+                      "views_twitch": eintrag["views"], "twitch_titel": eintrag["titel"],
+                      "quelle": eintrag["url"],
+                      "text": " ".join(w[2] for w in woerter)[:500],
+                      "hoehepunkt": round(hoch, 2), "woerter": woerter})
+        log(f"  Top-Clip {nr}: {eintrag['views']} Aufrufe – {eintrag['titel'][:60]}")
+    return clips
 
 
 YUNET = HIER / "modelle" / "face_detection_yunet_2023mar.onnx"
@@ -531,10 +610,31 @@ def main():
     wc.AUSGABEORDNER.mkdir(exist_ok=True)
     wc.waehle_encoder()
 
-    # Kandidaten der Reihe nach probieren: klappt ein Video nicht, nimm das nächste
     versuche = 0
     ziel, irl = None, False
-    for zeile in liste:
+    if TOPCLIPS and not auftrag:
+        for zeile in liste:
+            teile = zeile.split()
+            kanal = teile[0]
+            try:
+                kandidaten = [k for k in top_clips(kanal) if k["url"] not in erledigt]
+            except Exception as fehler:
+                log(f"{kanal}: Top-Clips nicht abrufbar ({fehler})")
+                continue
+            log(f"{kanal}: {len(kandidaten)} neue Top-Clips ({TOPCLIPS_ZEITRAUM})")
+            if len(kandidaten) < TOPCLIPS_MIN:
+                continue
+            irl = len(teile) > 1 and teile[1].lower() == "irl"
+            clips = clips_aus_top_clips(wc, kanal, kandidaten, ANZAHL)
+            if len(clips) >= TOPCLIPS_MIN:
+                wc.STATE["clips"] = clips
+                wc.STATE["titel"] = f"Top-Clips {kanal} ({TOPCLIPS_ZEITRAUM})"
+                ziel = "topclips:" + kanal
+                erledigt.extend(c["quelle"] for c in clips)
+                break
+
+    # Kandidaten der Reihe nach probieren: klappt ein Video nicht, nimm das nächste
+    for zeile in ([] if ziel else liste):
         teile = zeile.split()
         kanal = teile[0]
         try:
@@ -615,7 +715,7 @@ def main():
     wc.stand_sichern()          # Titel und Clips für Claude in arbeit/stand.json
     if ziel not in erledigt:
         erledigt.append(ziel)
-    ERLEDIGT.write_text(json.dumps(erledigt[-200:], indent=1), encoding="utf-8")
+    ERLEDIGT.write_text(json.dumps(erledigt[-1000:], indent=1), encoding="utf-8")
     log(f"{len(wc.STATE['clips'])} Clips fertig. Lade für TikTok hoch ...")
 
     import tiktok_links
