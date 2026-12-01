@@ -728,7 +728,7 @@ def main():
 
     versuche = 0
     ziel, irl = None, False
-    if TOPCLIPS and not auftrag:
+    if TOPCLIPS and not (auftrag and (auftrag.get("suche") or auftrag.get("vod"))):
         for zeile in liste:
             teile = zeile.split()
             kanal = teile[0]
@@ -817,9 +817,20 @@ def main():
 
     # Eindeutige Namen: Datum_Kanal_Nummer.mp4 (sonst gibt es jeden Tag wieder clip_01 ...)
     vorne = time.strftime("%Y-%m-%d") + "_" + "".join(z for z in kanal.lstrip("@") if z.isalnum())
+    # 01.12.: zweiter Lauf am selben Tag mit demselben Kanal -> gleiche Namen -> nicht hochgeladen.
+    # Deshalb Nummern nach den schon vergebenen weiterzählen.
+    try:
+        import tiktok_links as _tl
+        vergeben = json.loads(_tl.LINKS.read_text(encoding="utf-8")) if _tl.LINKS.exists() else {}
+    except Exception:
+        vergeben = {}
+    schon = [int(k[len(vorne) + 1:len(vorne) + 3]) for k in vergeben
+             if k.startswith(vorne + "_") and k[len(vorne) + 1:len(vorne) + 3].isdigit()]
+    plus = max(schon) if schon else 0
     for c in wc.STATE["clips"]:
+        c["nummer_name"] = int(c.get("nummer", 0)) + plus
         alt = wc.AUSGABEORDNER / c.get("datei", "")
-        neu = wc.AUSGABEORDNER / f"{vorne}_{int(c.get('nummer', 0)):02d}.mp4"
+        neu = wc.AUSGABEORDNER / f"{vorne}_{c['nummer_name']:02d}.mp4"
         if alt.is_file():
             alt.rename(neu)
             c["datei"] = neu.name
