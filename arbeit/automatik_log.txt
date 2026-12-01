@@ -833,3 +833,42 @@
 2026-11-30 16:30  Beste Clips: 2026-11-30_stableronaldo_07_10s0.mp4 (100 P.), 2026-11-30_stableronaldo_03_15s0.mp4 (99 P.), 2026-11-30_stableronaldo_02_8s0.mp4 (89 P.), 2026-11-30_stableronaldo_13_12s0.mp4 (82 P.), 2026-11-30_stableronaldo_04_15s1.mp4 (79 P.), 2026-11-30_stableronaldo_11_20s0.mp4 (78 P.), 2026-11-30_stableronaldo_05_10s0.mp4 (75 P.), 2026-11-30_stableronaldo_01_15s0.mp4 (74 P.), 2026-11-30_stableronaldo_12_8s0.mp4 (74 P.), 2026-11-30_stableronaldo_06_12s0.mp4 (73 P.)
 2026-11-30 16:30  10 Clips fertig. Lade für TikTok hoch ...
 2026-11-30 16:30  Fertig. Claude plant die Clips am Abend ein.
+2026-12-01 03:52  Neues Video: https://www.twitch.tv/videos/2945762113
+2026-12-01 06:35  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-01 06:35    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:36    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:36    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:37    Clip 4: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:37    Clip 5: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:38    Clip 6: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:38    Clip 7: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:39    Clip 8: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:39    Clip 9: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:39    Clip 10: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:40    Clip 11: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:40    Clip 12: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:41    Clip 13: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:41    Gesicht bei 0.69/0.82 bewegt sich nicht (4.4) -> kein echtes Gesicht
+2026-12-01 06:41    Clip 14: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:41    Clip 15: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:42    Clip 16: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:42    Clip 17: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:43    Clip 18: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:43    Clip 19: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:44    Clip 20: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-01 06:44    2 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-01 06:45    2026-12-01_kaicenat_05_10s0.mp4: Variante 10s, 0s vor Höhepunkt, Schnitt 2.7-13.4 s, 1 Pausen raus, 10.0 s
+2026-12-01 06:45    2026-12-01_kaicenat_01_15s0.mp4: Variante 15s, 0s vor Höhepunkt, Schnitt 4.0-19.8 s, 5 Pausen raus, 11.4 s
+2026-12-01 06:45    2026-12-01_kaicenat_11.mp4: leiser Anfang -> startet 1.1 s später beim lauten Moment
+2026-12-01 06:46    2026-12-01_kaicenat_11_8s0.mp4: Variante 8s, 0s vor Höhepunkt, Schnitt 2.6-10.6 s, 0 Pausen raus, 8.0 s
+2026-12-01 06:46    2026-12-01_kaicenat_03_12s0.mp4: Variante 12s, 0s vor Höhepunkt, Schnitt 4.2-14.7 s, 0 Pausen raus, 10.4 s
+2026-12-01 06:47    2026-12-01_kaicenat_19_15s1.mp4: Variante 15s, 1s vor Höhepunkt, Schnitt 2.1-17.9 s, 2 Pausen raus, 13.7 s
+2026-12-01 06:47    2026-12-01_kaicenat_13_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 7.0-27.5 s, 6 Pausen raus, 8.2 s
+2026-12-01 06:47    2026-12-01_kaicenat_17.mp4: leiser Anfang -> startet 0.8 s später beim lauten Moment
+2026-12-01 06:48    2026-12-01_kaicenat_17_10s0.mp4: Variante 10s, 0s vor Höhepunkt, Schnitt 9.5-18.9 s, 0 Pausen raus, 9.4 s
+2026-12-01 06:48    2026-12-01_kaicenat_08_15s0.mp4: Variante 15s, 0s vor Höhepunkt, Schnitt 6.0-18.9 s, 3 Pausen raus, 8.0 s
+2026-12-01 06:49    2026-12-01_kaicenat_12_8s0.mp4: Variante 8s, 0s vor Höhepunkt, Schnitt 5.2-13.2 s, 0 Pausen raus, 8.0 s
+2026-12-01 06:49    2026-12-01_kaicenat_15_12s0.mp4: Variante 12s, 0s vor Höhepunkt, Schnitt 3.9-15.7 s, 3 Pausen raus, 8.6 s
+2026-12-01 06:49  Beste Clips: 2026-12-01_kaicenat_05_10s0.mp4 (100 P.), 2026-12-01_kaicenat_01_15s0.mp4 (75 P.), 2026-12-01_kaicenat_11_8s0.mp4 (75 P.), 2026-12-01_kaicenat_03_12s0.mp4 (74 P.), 2026-12-01_kaicenat_19_15s1.mp4 (72 P.), 2026-12-01_kaicenat_13_20s0.mp4 (65 P.), 2026-12-01_kaicenat_17_10s0.mp4 (63 P.), 2026-12-01_kaicenat_08_15s0.mp4 (61 P.), 2026-12-01_kaicenat_12_8s0.mp4 (60 P.), 2026-12-01_kaicenat_15_12s0.mp4 (59 P.)
+2026-12-01 06:49  10 Clips fertig. Lade für TikTok hoch ...
+2026-12-01 06:49  Fertig. Claude plant die Clips am Abend ein.
