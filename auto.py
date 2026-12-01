@@ -156,7 +156,72 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
                       "text": " ".join(w[2] for w in woerter)[:500],
                       "hoehepunkt": round(hoch, 2), "woerter": woerter})
         log(f"  Top-Clip {nr}: {eintrag['views']} Aufrufe – {eintrag['titel'][:60]}")
+    setze_hooks(clips)
     return clips
+
+
+HOOK_SEKUNDEN = 2.5   # 01.12. Levin „ja“ zum Hook-Text: kurze Zeile groß im Bild, nur am Anfang
+
+
+def hook_text(titel):
+    """Twitch-Clip-Titel (vom Zuschauer, der den Moment geclippt hat) als Hook-Zeile.
+    Nichts dazuerfinden: nur gekürzt und von Emojis befreit; unpassend -> kein Hook."""
+    import re, unicodedata
+    t = "".join(z for z in unicodedata.normalize("NFKC", titel or "")
+                if ord(z) < 0x2000 and unicodedata.category(z)[0] != "C")
+    t = re.sub(r"https?://\S+|[@#]\w+", "", t)
+    t = re.sub(r"\s+", " ", t).strip(" -|:")
+    buchst = [z for z in t if z.isalpha()]
+    if len(t) < 4 or len(t) > 60 or len(buchst) < 3:
+        return ""
+    if sum(z.isascii() for z in buchst) / len(buchst) < 0.9:      # nur Englisch
+        return ""
+    if heikel(t):
+        return ""
+    # typische Stream-Titel („LIVE | !discord …“) sind keine Hooks
+    if re.search(r"\|| !\w|^!\w|\blive\b|\bday \d+\b|\bstream\b", t.lower()):
+        return ""
+    return t
+
+
+def setze_hooks(clips):
+    # Clips ohne eigenen Titel tragen den Stream-Titel - der ist kein Hook
+    zaehler = {}
+    for c in clips:
+        k = (c.get("twitch_titel") or "").strip().lower()
+        zaehler[k] = zaehler.get(k, 0) + 1
+    for c in clips:
+        k = (c.get("twitch_titel") or "").strip().lower()
+        h = hook_text(c.get("twitch_titel")) if zaehler.get(k, 0) < 3 else ""
+        if h:
+            c["hook"] = h
+
+
+def hook_filter(text):
+    """Zwei Zeilen höchstens, weiß mit schwarzem Rand, mittig an der Grenze Facecam/Spiel."""
+    import webclipper as wc
+    schrift = wc.finde_schrift()
+    if not schrift or not text:
+        return ""
+    woerter, zeilen, z = text.upper().split(), [], ""
+    for w in woerter:
+        if z and len(z) + 1 + len(w) > 22:
+            zeilen.append(z)
+            z = w
+        else:
+            z = (z + " " + w).strip()
+    zeilen.append(z)
+    if len(zeilen) > 2:
+        return ""
+    groesse = 70 if max(len(x) for x in zeilen) <= 16 else 58
+    mitte = int(1920 * FACECAM_ANTEIL)
+    teile = []
+    for i, zeile in enumerate(zeilen):
+        y = mitte - (len(zeilen) * (groesse + 14)) // 2 + i * (groesse + 14)
+        teile.append(f"drawtext=fontfile='{schrift}':text='{wc.fuer_drawtext(zeile)}':"
+                     f"fontsize={groesse}:fontcolor=white:borderw=7:bordercolor=black:"
+                     f"x=(w-text_w)/2:y={y}:enable='lt(t,{HOOK_SEKUNDEN})'")
+    return ",".join(teile) + ","
 
 
 YUNET = HIER / "modelle" / "face_detection_yunet_2023mar.onnx"
@@ -558,7 +623,13 @@ def teste_varianten(wc):
                         f"crop={QB}:{QH}:(in_w-{QB})/2:(in_h-{QH})/2,")
         except Exception as fehler:
             log(f"  Zoom übersprungen ({fehler})")
-        kette.append(f"[vc]{zoom}null[v];[ac]loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        hook = ""
+        if c.get("hook") and QH >= 1800:          # nur im fertigen Hochformat
+            try:
+                hook = hook_filter(c["hook"])
+            except Exception as fehler:
+                log(f"  Hook-Text übersprungen ({fehler})")
+        kette.append(f"[vc]{zoom}{hook}null[v];[ac]loudnorm=I=-14:TP=-1.5:LRA=11[a]")
         befehl = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(quelle),
                   "-filter_complex", "".join(kette), "-map", "[v]", "-map", "[a]",
                   "-c:v", "libx264", "-preset", "veryfast",
