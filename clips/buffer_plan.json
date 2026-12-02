@@ -495,7 +495,9 @@
   "network": "tiktok",
   "due": "2026-12-01T20:37:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b0dc0e4c1a4aa878773a870"
+  "buffer_id": "6b0dc0e4c1a4aa878773a870",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@clips01340993/video/7714421981155773735"
  },
  {
   "id": "2026-11-26_jynxzi_16_8s0_yt",
@@ -553,7 +555,9 @@
   "network": "instagram",
   "due": "2026-12-01T21:23:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b0dc0e8e95f5aeeb39b35f2"
+  "buffer_id": "6b0dc0e8e95f5aeeb39b35f2",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dga1C-ZThvd/"
  },
  {
   "id": "2026-11-25_stableronaldo_09_8s0_yt",
@@ -563,7 +567,9 @@
   "network": "youtube",
   "due": "2026-12-02T12:00:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b0f1231beceb189cf83cd3f"
+  "buffer_id": "6b0f1231beceb189cf83cd3f",
+  "buffer_status": "sent",
+  "link": "https://www.youtube.com/watch?v=C_KVZLAio4Q"
  },
  {
   "id": "2026-11-25_stableronaldo_09_8s0",
@@ -573,7 +579,9 @@
   "network": "tiktok",
   "due": "2026-12-02T12:47:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b0f1232beceb189cf83cfea"
+  "buffer_id": "6b0f1232beceb189cf83cfea",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@clips01340993/video/7714671945366703399"
  },
  {
   "id": "2026-12-01_kaicenat_20_20s0",
@@ -593,7 +601,9 @@
   "network": "instagram",
   "due": "2026-12-02T13:23:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b0f123b50976ccd50814132"
+  "buffer_id": "6b0f123b50976ccd50814132",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dgci6RfTzuw/"
  },
  {
   "id": "2026-12-01_kaicenat_21_25s0_ig",
@@ -612,7 +622,7 @@
   "text": "StableRonaldo on his old Valorant video: \"Everyone is just so mean now\" #stableronaldo #valorant #twitch #clips #reels",
   "network": "instagram",
   "due": "2026-12-02T21:23:00+01:00",
-  "status": "loeschen",
+  "status": "geloescht",
   "buffer_id": "6b0f123c50976ccd5081454f"
  },
  {
@@ -622,6 +632,7 @@
   "title": "IShowSpeed: \"Oh hell no, bro almost died\"",
   "network": "instagram",
   "due": "2026-12-02T21:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b104b90c7377e0401972ec2"
  }
 ]
