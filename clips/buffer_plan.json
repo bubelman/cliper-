@@ -613,7 +613,9 @@
   "network": "instagram",
   "due": "2026-12-02T18:13:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b0f123b50976ccd5081418c"
+  "buffer_id": "6b0f123b50976ccd5081418c",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DgdEm-CvWlW/"
  },
  {
   "id": "2026-11-30_stableronaldo_05_10s0_ig",
@@ -660,7 +662,8 @@
   "title": "IShowSpeed accidentally deletes his GTA 6 game",
   "network": "tiktok",
   "due": "2026-12-03T12:47:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b10642fbf816da5070af729"
  },
  {
   "id": "2026-12-01_kaicenat_31_20s0",
@@ -669,7 +672,8 @@
   "title": "Kai Cenat & Speed race to make a million dollars in GTA 6",
   "network": "tiktok",
   "due": "2026-12-03T17:17:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b106430d500e15f1367c335"
  },
  {
   "id": "2026-12-02_ishowspeed_02_25s0",
@@ -678,7 +682,8 @@
   "title": "IShowSpeed: \"Bro almost died to an alligator\"",
   "network": "tiktok",
   "due": "2026-12-03T20:37:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b106431bf816da5070af865"
  },
  {
   "id": "2026-12-01_kaicenat_27_25s0_ig",
@@ -687,7 +692,8 @@
   "title": "Speed rages during a GTA 6 race with Kai Cenat",
   "network": "instagram",
   "due": "2026-12-03T13:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b1064329413c837ec03a36b"
  },
  {
   "id": "2026-12-02_ishowspeed_03_15s0_ig",
@@ -696,7 +702,8 @@
   "title": "IShowSpeed fights 2 gang members in GTA 6",
   "network": "instagram",
   "due": "2026-12-03T18:13:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b10643331ffad8380fbf866"
  },
  {
   "id": "2026-12-01_kaicenat_20_20s0_ig",
@@ -705,7 +712,8 @@
   "title": "Kai Cenat loses it during a GTA 6 car chase: \"You have to run!\"",
   "network": "instagram",
   "due": "2026-12-03T21:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b106433ed0bd03a811cb633"
  },
  {
   "id": "2026-12-02_ishowspeed_02_25s0_yt",
@@ -714,6 +722,7 @@
   "title": "IShowSpeed: \"Bro almost died to an alligator\"",
   "network": "youtube",
   "due": "2026-12-03T12:00:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b1064347a7c298e2e5fef85"
  }
 ]
