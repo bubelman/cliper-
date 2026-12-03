@@ -591,7 +591,9 @@
   "network": "tiktok",
   "due": "2026-12-02T20:37:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b0f12399c02625c885628ce"
+  "buffer_id": "6b0f12399c02625c885628ce",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@clips01340993/video/7714793064748846375"
  },
  {
   "id": "2026-11-30_stableronaldo_12_8s0_ig",
@@ -635,7 +637,9 @@
   "network": "instagram",
   "due": "2026-12-02T21:23:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b104b90c7377e0401972ec2"
+  "buffer_id": "6b104b90c7377e0401972ec2",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DgdZ16PhcrB/"
  },
  {
   "id": "2026-12-02_ishowspeed_03_15s0",
@@ -663,7 +667,9 @@
   "network": "tiktok",
   "due": "2026-12-03T12:47:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b10642fbf816da5070af729"
+  "buffer_id": "6b10642fbf816da5070af729",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@clips01340993/video/7715043026195844391"
  },
  {
   "id": "2026-12-01_kaicenat_31_20s0",
@@ -673,7 +679,9 @@
   "network": "tiktok",
   "due": "2026-12-03T17:17:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b106430d500e15f1367c335"
+  "buffer_id": "6b106430d500e15f1367c335",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@clips01340993/video/7715112650794863905"
  },
  {
   "id": "2026-12-02_ishowspeed_02_25s0",
@@ -693,7 +701,9 @@
   "network": "instagram",
   "due": "2026-12-03T13:23:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b1064329413c837ec03a36b"
+  "buffer_id": "6b1064329413c837ec03a36b",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DgfHtC4uiN-/"
  },
  {
   "id": "2026-12-02_ishowspeed_03_15s0_ig",
@@ -703,7 +713,9 @@
   "network": "instagram",
   "due": "2026-12-03T18:13:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b10643331ffad8380fbf866"
+  "buffer_id": "6b10643331ffad8380fbf866",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DgfpGibBo6f/"
  },
  {
   "id": "2026-12-01_kaicenat_20_20s0_ig",
@@ -723,7 +735,9 @@
   "network": "youtube",
   "due": "2026-12-03T12:00:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b1064347a7c298e2e5fef85"
+  "buffer_id": "6b1064347a7c298e2e5fef85",
+  "buffer_status": "sent",
+  "link": "https://www.youtube.com/shorts/cc9Ct4oU80Y"
  },
  {
   "id": "2026-12-02_ishowspeed_03_15s0_yt",
@@ -741,7 +755,8 @@
   "title": "Jynxzi hits his first ever One in a Krillion: \"I'm about to cry\"",
   "network": "youtube",
   "due": "2026-12-04T12:00:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b11b4dc33abba2c8beb8447"
  },
  {
   "id": "2026-12-03_jynxzi_03_15s0",
@@ -750,7 +765,8 @@
   "title": "Jynxzi on a handball call: \"That's going to take an expert\"",
   "network": "tiktok",
   "due": "2026-12-04T12:47:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b11b4dd4ac754663d91b4c5"
  },
  {
   "id": "2026-12-01_kaicenat_37_25s1",
@@ -759,7 +775,8 @@
   "title": "Kai Cenat & Speed race to make a million in GTA 6, part 2: \"If I die, my money restarts\"",
   "network": "tiktok",
   "due": "2026-12-04T17:17:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b11b4de33abba2c8beb8512"
  },
  {
   "id": "2026-12-03_jynxzi_06_30s0",
@@ -768,7 +785,8 @@
   "title": "Jynxzi hits his first ever One in a Krillion: \"I'm about to cry\"",
   "network": "tiktok",
   "due": "2026-12-04T20:37:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b11b4de33abba2c8beb8571"
  },
  {
   "id": "2026-12-03_jynxzi_19_25s1_ig",
@@ -777,7 +795,8 @@
   "title": "Jynxzi finds a GTA 6 Easter egg: \"I was joking!\"",
   "network": "instagram",
   "due": "2026-12-04T13:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b11b4df560270c855f29cae"
  },
  {
   "id": "2026-12-01_kaicenat_31_20s0_ig",
@@ -786,7 +805,8 @@
   "title": "Kai Cenat & Speed race to make a million dollars in GTA 6",
   "network": "instagram",
   "due": "2026-12-04T18:13:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b11b4e04ac754663d91b5d9"
  },
  {
   "id": "2026-12-01_kaicenat_36_30s0_ig",
@@ -795,6 +815,7 @@
   "title": "Kai Cenat in GTA 6: \"Don't call the police!\"",
   "network": "instagram",
   "due": "2026-12-04T21:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b11b4e14ac754663d91b638"
  }
 ]
