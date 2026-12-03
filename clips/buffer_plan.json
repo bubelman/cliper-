@@ -724,5 +724,77 @@
   "due": "2026-12-03T12:00:00+01:00",
   "status": "geplant",
   "buffer_id": "6b1064347a7c298e2e5fef85"
+ },
+ {
+  "id": "2026-12-02_ishowspeed_03_15s0_yt",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261202-1211/2026-12-02_ishowspeed_03_15s0.mp4",
+  "text": "IShowSpeed fights 2 gang members in GTA 6",
+  "title": "IShowSpeed fights 2 gang members in GTA 6",
+  "network": "youtube",
+  "due": "2026-12-03T16:32:00+01:00",
+  "status": "manuell"
+ },
+ {
+  "id": "2026-12-03_jynxzi_06_30s0_yt",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261203-0412/2026-12-03_jynxzi_06_30s0.mp4",
+  "text": "Jynxzi hits his first ever One in a Krillion: \"I'm about to cry\" #jynxzi #quiz #shorts #twitch #clips",
+  "title": "Jynxzi hits his first ever One in a Krillion: \"I'm about to cry\"",
+  "network": "youtube",
+  "due": "2026-12-04T12:00:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-12-03_jynxzi_03_15s0",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261203-0412/2026-12-03_jynxzi_03_15s0.mp4",
+  "text": "Jynxzi on a handball call: \"That's going to take an expert\" #jynxzi #football #soccer #twitch #clips",
+  "title": "Jynxzi on a handball call: \"That's going to take an expert\"",
+  "network": "tiktok",
+  "due": "2026-12-04T12:47:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-12-01_kaicenat_37_25s1",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261201-2308/2026-12-01_kaicenat_37_25s1.mp4",
+  "text": "Kai Cenat & Speed race to make a million in GTA 6, part 2: \"If I die, my money restarts\" #kaicenat #ishowspeed #gta6 #gtavi #twitch #clips",
+  "title": "Kai Cenat & Speed race to make a million in GTA 6, part 2: \"If I die, my money restarts\"",
+  "network": "tiktok",
+  "due": "2026-12-04T17:17:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-12-03_jynxzi_06_30s0",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261203-0412/2026-12-03_jynxzi_06_30s0.mp4",
+  "text": "Jynxzi hits his first ever One in a Krillion: \"I'm about to cry\" #jynxzi #quiz #twitch #clips",
+  "title": "Jynxzi hits his first ever One in a Krillion: \"I'm about to cry\"",
+  "network": "tiktok",
+  "due": "2026-12-04T20:37:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-12-03_jynxzi_19_25s1_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261203-1607/2026-12-03_jynxzi_19_25s1.mp4",
+  "text": "Jynxzi finds a GTA 6 Easter egg: \"I was joking!\" #jynxzi #gta6 #gtavi #easteregg #twitch #clips #reels",
+  "title": "Jynxzi finds a GTA 6 Easter egg: \"I was joking!\"",
+  "network": "instagram",
+  "due": "2026-12-04T13:23:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-12-01_kaicenat_31_20s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261201-2308/2026-12-01_kaicenat_31_20s0.mp4",
+  "text": "Kai Cenat & Speed race to make a million dollars in GTA 6 #kaicenat #ishowspeed #gta6 #gtavi #twitch #clips #reels",
+  "title": "Kai Cenat & Speed race to make a million dollars in GTA 6",
+  "network": "instagram",
+  "due": "2026-12-04T18:13:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-12-01_kaicenat_36_30s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261201-2308/2026-12-01_kaicenat_36_30s0.mp4",
+  "text": "Kai Cenat in GTA 6: \"Don't call the police!\" #kaicenat #gta6 #gtavi #twitch #clips #reels",
+  "title": "Kai Cenat in GTA 6: \"Don't call the police!\"",
+  "network": "instagram",
+  "due": "2026-12-04T21:23:00+01:00",
+  "status": "offen"
  }
 ]
