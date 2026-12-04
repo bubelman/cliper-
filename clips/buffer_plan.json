@@ -771,10 +771,11 @@
   "title": "Jynxzi on a handball call: \"That's going to take an expert\"",
   "network": "tiktok",
   "due": "2026-12-04T12:47:00+01:00",
-  "status": "geplant",
+  "status": "fehler",
   "buffer_id": "6b11b4dd4ac754663d91b4c5",
   "buffer_status": "error",
-  "buffer_fehler": "{'message': 'It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.'}"
+  "buffer_fehler": "{'message': 'It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.'}",
+  "fehler": "Buffer hat die TikTok-Berechtigung verloren (nicht gepostet)"
  },
  {
   "id": "2026-12-01_kaicenat_37_25s1",
@@ -783,10 +784,11 @@
   "title": "Kai Cenat & Speed race to make a million in GTA 6, part 2: \"If I die, my money restarts\"",
   "network": "tiktok",
   "due": "2026-12-04T17:17:00+01:00",
-  "status": "geplant",
+  "status": "fehler",
   "buffer_id": "6b11b4de33abba2c8beb8512",
   "buffer_status": "error",
-  "buffer_fehler": "{'message': 'It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.'}"
+  "buffer_fehler": "{'message': 'It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.'}",
+  "fehler": "Buffer hat die TikTok-Berechtigung verloren (nicht gepostet)"
  },
  {
   "id": "2026-12-03_jynxzi_06_30s0",
@@ -819,8 +821,10 @@
   "due": "2026-12-04T18:13:00+01:00",
   "status": "geplant",
   "buffer_id": "6b11b4e04ac754663d91b5d9",
-  "buffer_status": "error",
-  "buffer_fehler": "{'message': 'An unknown error has occurred. Please retry the post again, and get in touch if this persists.'}"
+  "buffer_status": "sent",
+  "buffer_fehler": "{'message': 'An unknown error has occurred. Please retry the post again, and get in touch if this persists.'}",
+  "link": "https://www.instagram.com/reel/DgiOLqpCh_d/",
+  "fehler": "Buffer meldete unbekannten Fehler, Reel ist aber online (Windsor 18:18)"
  },
  {
   "id": "2026-12-01_kaicenat_36_30s0_ig",
