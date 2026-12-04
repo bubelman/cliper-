@@ -691,7 +691,9 @@
   "network": "tiktok",
   "due": "2026-12-03T20:37:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b106431bf816da5070af865"
+  "buffer_id": "6b106431bf816da5070af865",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@clips01340993/video/7715164180726238497"
  },
  {
   "id": "2026-12-01_kaicenat_27_25s0_ig",
@@ -725,7 +727,9 @@
   "network": "instagram",
   "due": "2026-12-03T21:23:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b106433ed0bd03a811cb633"
+  "buffer_id": "6b106433ed0bd03a811cb633",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dgf-tC9BzZN/"
  },
  {
   "id": "2026-12-02_ishowspeed_02_25s0_yt",
@@ -756,7 +760,9 @@
   "network": "youtube",
   "due": "2026-12-04T12:00:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b11b4dc33abba2c8beb8447"
+  "buffer_id": "6b11b4dc33abba2c8beb8447",
+  "buffer_status": "sent",
+  "link": "https://www.youtube.com/shorts/GeJm8BBQVbk"
  },
  {
   "id": "2026-12-03_jynxzi_03_15s0",
@@ -766,7 +772,9 @@
   "network": "tiktok",
   "due": "2026-12-04T12:47:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b11b4dd4ac754663d91b4c5"
+  "buffer_id": "6b11b4dd4ac754663d91b4c5",
+  "buffer_status": "error",
+  "buffer_fehler": "{'message': 'It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.'}"
  },
  {
   "id": "2026-12-01_kaicenat_37_25s1",
@@ -776,7 +784,9 @@
   "network": "tiktok",
   "due": "2026-12-04T17:17:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b11b4de33abba2c8beb8512"
+  "buffer_id": "6b11b4de33abba2c8beb8512",
+  "buffer_status": "error",
+  "buffer_fehler": "{'message': 'It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.'}"
  },
  {
   "id": "2026-12-03_jynxzi_06_30s0",
@@ -796,7 +806,9 @@
   "network": "instagram",
   "due": "2026-12-04T13:23:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b11b4df560270c855f29cae"
+  "buffer_id": "6b11b4df560270c855f29cae",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DghsgZcyA0u/"
  },
  {
   "id": "2026-12-01_kaicenat_31_20s0_ig",
@@ -806,7 +818,9 @@
   "network": "instagram",
   "due": "2026-12-04T18:13:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b11b4e04ac754663d91b5d9"
+  "buffer_id": "6b11b4e04ac754663d91b5d9",
+  "buffer_status": "error",
+  "buffer_fehler": "{'message': 'An unknown error has occurred. Please retry the post again, and get in touch if this persists.'}"
  },
  {
   "id": "2026-12-01_kaicenat_36_30s0_ig",
@@ -825,9 +839,8 @@
   "title": "Kai Cenat and Speed watch a GTA 6 crash: \"Who did that?\"",
   "network": "tiktok",
   "due": "2026-12-05T20:37:00+01:00",
-  "status": "offen",
-  "buffer_id": null,
-  "fehler": null,
+  "status": "geplant",
+  "buffer_id": "6b130637e6d8f4e4b9991881",
   "buffer_status": null,
   "link": null
  },
@@ -838,9 +851,8 @@
   "title": "Kai Cenat and Speed watch a GTA 6 crash: \"Who did that?\"",
   "network": "youtube",
   "due": "2026-12-05T12:00:00+01:00",
-  "status": "offen",
-  "buffer_id": null,
-  "fehler": null,
+  "status": "geplant",
+  "buffer_id": "6b130638d295acd3382a0ef3",
   "buffer_status": null,
   "link": null
  },
@@ -851,9 +863,8 @@
   "title": "Jynxzi and Nick Eh 30 wreck a Thanksgiving beach in GTA 6",
   "network": "instagram",
   "due": "2026-12-05T13:23:00+01:00",
-  "status": "offen",
-  "buffer_id": null,
-  "fehler": null,
+  "status": "geplant",
+  "buffer_id": "6b1306386a4ff8487fa3f9f2",
   "buffer_status": null,
   "link": null
  },
@@ -864,9 +875,8 @@
   "title": "StableRonaldo tries to convince an AI she's a real person",
   "network": "instagram",
   "due": "2026-12-05T18:13:00+01:00",
-  "status": "offen",
-  "buffer_id": null,
-  "fehler": null,
+  "status": "geplant",
+  "buffer_id": "6b130639d295acd3382a1059",
   "buffer_status": null,
   "link": null
  },
@@ -877,9 +887,8 @@
   "title": "Jynxzi gets his third One in a Krillion in two days",
   "network": "instagram",
   "due": "2026-12-05T21:23:00+01:00",
-  "status": "offen",
-  "buffer_id": null,
-  "fehler": null,
+  "status": "geplant",
+  "buffer_id": "6b13063a1925655da3b1ed64",
   "buffer_status": null,
   "link": null
  }
