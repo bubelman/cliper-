@@ -797,10 +797,11 @@
   "title": "Jynxzi hits his first ever One in a Krillion: \"I'm about to cry\"",
   "network": "tiktok",
   "due": "2026-12-04T20:37:00+01:00",
-  "status": "geplant",
+  "status": "fehler",
   "buffer_id": "6b11b4de33abba2c8beb8571",
   "buffer_status": "error",
-  "buffer_fehler": "{'message': 'It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.'}"
+  "buffer_fehler": "{'message': 'It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.'}",
+  "fehler": "Buffer hat die TikTok-Berechtigung verloren (nicht gepostet)"
  },
  {
   "id": "2026-12-03_jynxzi_19_25s1_ig",
