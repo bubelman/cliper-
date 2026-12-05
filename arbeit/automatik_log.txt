@@ -1431,3 +1431,75 @@
 2026-12-04 21:51  Beste Clips: 2026-12-04_ohnepixel_01_20s0.mp4 (100 P.), 2026-12-04_ohnepixel_02_25s0.mp4 (83 P.), 2026-12-04_ohnepixel_03_15s0.mp4 (70 P.), 2026-12-04_ohnepixel_04_20s1.mp4 (68 P.), 2026-12-04_ohnepixel_06_30s0.mp4 (65 P.), 2026-12-04_ohnepixel_07_25s1.mp4 (64 P.), 2026-12-04_ohnepixel_08_20s0.mp4 (63 P.), 2026-12-04_ohnepixel_10_25s0.mp4 (62 P.), 2026-12-04_ohnepixel_12_15s0.mp4 (62 P.), 2026-12-04_ohnepixel_14_20s1.mp4 (62 P.)
 2026-12-04 21:51  10 Clips fertig. Lade für TikTok hoch ...
 2026-12-04 21:51  Fertig. Claude plant die Clips am Abend ein.
+2026-12-05 13:17  stableronaldo: 27 neue Top-Clips (7d)
+2026-12-05 13:17    Top-Clip 1: 1325 Aufrufe – JOE BART AURA TIP
+2026-12-05 13:17    Top-Clip 2: 1051 Aufrufe – LMAOOOO
+2026-12-05 13:18    Top-Clip 3: 793 Aufrufe – junko 🤮🤮
+2026-12-05 13:19    Top-Clip 4: 636 Aufrufe – LOLLLL
+2026-12-05 13:19    Top-Clip 5: 509 Aufrufe – son got caught
+2026-12-05 13:19    Top-Clip 6: 382 Aufrufe – ENDING STREAM
+2026-12-05 13:22    Top-Clip 7: 376 Aufrufe – LMAO WHAT THE HAHA
+2026-12-05 13:23    Top-Clip 8: 372 Aufrufe – l
+2026-12-05 13:23    Top-Clip 9: 344 Aufrufe – Rons pasword 😂
+2026-12-05 13:23    Top-Clip 10: 329 Aufrufe – GG
+2026-12-05 13:24    Top-Clip 11: 318 Aufrufe – BAHAHAHA
+2026-12-05 13:24    Top-Clip 12: 316 Aufrufe – yea??????????
+2026-12-05 13:25    Top-Clip 13: 284 Aufrufe – jinxzy
+2026-12-05 13:25    Top-Clip 14: 278 Aufrufe – IM GONNA FA-
+2026-12-05 13:26    Top-Clip 15: 270 Aufrufe – RIP🤣😭
+2026-12-05 13:26    Top-Clip 16: 242 Aufrufe – LOL
+2026-12-05 13:26    Top-Clip 17: 237 Aufrufe – ngl that looks fricking crazy
+2026-12-05 13:27    Top-Clip 18: 211 Aufrufe – Ron reveals Las vegas stream w/ LosPollosTV, Joe Bartollozi 
+2026-12-05 13:27    Top-Clip 19: 187 Aufrufe – what?!?
+2026-12-05 13:28    Top-Clip 20: 187 Aufrufe – geeg
+2026-12-05 13:28  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-05 13:28    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 13:28    Gesicht bei 0.02/0.03 bewegt sich nicht (0.3) -> kein echtes Gesicht
+2026-12-05 13:28    Gesicht bei 0.02/0.10 bewegt sich nicht (0.2) -> kein echtes Gesicht
+2026-12-05 13:28    Gesicht bei 0.02/0.17 bewegt sich nicht (0.2) -> kein echtes Gesicht
+2026-12-05 13:28    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 13:28    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 13:28    Clip 4: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 13:29    Clip 5: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 13:29    Gesicht bei 0.79/0.48 bewegt sich nicht (2.0) -> kein echtes Gesicht
+2026-12-05 13:29    Clip 6: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-05 13:29    Clip 7: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-05 13:30    Clip 8: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 13:30    Gesicht bei 0.02/0.03 bewegt sich nicht (0.0) -> kein echtes Gesicht
+2026-12-05 13:30    Gesicht bei 0.02/0.09 bewegt sich nicht (0.0) -> kein echtes Gesicht
+2026-12-05 13:30    Gesicht bei 0.02/0.17 bewegt sich nicht (0.0) -> kein echtes Gesicht
+2026-12-05 13:30    Clip 9: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 13:30    Clip 10: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-05 13:30    Gesicht bei 0.39/0.39 bewegt sich nicht (1.7) -> kein echtes Gesicht
+2026-12-05 13:30    Clip 11: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-05 13:31    Clip 12: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-05 13:31    Clip 13: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 13:32    Clip 14: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-05 13:32    Clip 15: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-05 13:32    Gesicht bei 0.02/0.03 bewegt sich nicht (0.5) -> kein echtes Gesicht
+2026-12-05 13:32    Gesicht bei 0.02/0.09 bewegt sich nicht (0.2) -> kein echtes Gesicht
+2026-12-05 13:32    Gesicht bei 0.02/0.17 bewegt sich nicht (0.3) -> kein echtes Gesicht
+2026-12-05 13:32    Clip 16: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 13:32    Clip 17: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 13:33    Clip 18: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 13:33    Gesicht bei 0.02/0.03 bewegt sich nicht (2.2) -> kein echtes Gesicht
+2026-12-05 13:33    Gesicht bei 0.02/0.17 bewegt sich nicht (1.7) -> kein echtes Gesicht
+2026-12-05 13:33    Gesicht bei 0.02/0.11 bewegt sich nicht (1.9) -> kein echtes Gesicht
+2026-12-05 13:33    Clip 19: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 13:34    Clip 20: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 13:34    1 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-05 13:34    2026-12-05_stableronaldo_02.mp4: leiser Anfang -> startet 0.7 s später beim lauten Moment
+2026-12-05 13:34    2026-12-05_stableronaldo_02_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 4.8-12.8 s, 0 Pausen raus, 7.9 s
+2026-12-05 13:35    2026-12-05_stableronaldo_03_25s0.mp4: Variante 25s, 0s vor Höhepunkt, Schnitt 4.0-28.6 s, 0 Pausen raus, 24.6 s
+2026-12-05 13:35    2026-12-05_stableronaldo_04_15s0.mp4: Variante 15s, 0s vor Höhepunkt, Schnitt 15.7-28.4 s, 1 Pausen raus, 12.2 s
+2026-12-05 13:36    2026-12-05_stableronaldo_05_20s1.mp4: Variante 20s, 1s vor Höhepunkt, Schnitt 2.9-22.2 s, 0 Pausen raus, 19.4 s
+2026-12-05 13:36    2026-12-05_stableronaldo_07_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 4.2-29.7 s, 0 Pausen raus, 25.6 s
+2026-12-05 13:36    2026-12-05_stableronaldo_08.mp4: leiser Anfang -> startet 0.6 s später beim lauten Moment
+2026-12-05 13:36    2026-12-05_stableronaldo_08_25s1.mp4: Variante 25s, 1s vor Höhepunkt, Schnitt 5.3-26.4 s, 2 Pausen raus, 19.6 s
+2026-12-05 13:37    2026-12-05_stableronaldo_10_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 4.8-24.5 s, 1 Pausen raus, 19.1 s
+2026-12-05 13:37    2026-12-05_stableronaldo_11_25s0.mp4: Variante 25s, 0s vor Höhepunkt, Schnitt 10.1-28.5 s, 3 Pausen raus, 16.0 s
+2026-12-05 13:37    2026-12-05_stableronaldo_12_15s0.mp4: Variante 15s, 0s vor Höhepunkt, Schnitt 4.1-5.0 s, 0 Pausen raus, 0.9 s
+2026-12-05 13:38    2026-12-05_stableronaldo_13_20s1.mp4: Variante 20s, 1s vor Höhepunkt, Schnitt 5.3-24.3 s, 0 Pausen raus, 19.0 s
+2026-12-05 13:38  Beste Clips: 2026-12-05_stableronaldo_02_20s0.mp4 (92 P.), 2026-12-05_stableronaldo_03_25s0.mp4 (84 P.), 2026-12-05_stableronaldo_04_15s0.mp4 (79 P.), 2026-12-05_stableronaldo_05_20s1.mp4 (75 P.), 2026-12-05_stableronaldo_07_30s0.mp4 (71 P.), 2026-12-05_stableronaldo_08_25s1.mp4 (71 P.), 2026-12-05_stableronaldo_10_20s0.mp4 (70 P.), 2026-12-05_stableronaldo_11_25s0.mp4 (70 P.), 2026-12-05_stableronaldo_12_15s0.mp4 (70 P.), 2026-12-05_stableronaldo_13_20s1.mp4 (69 P.)
+2026-12-05 13:38  10 Clips fertig. Lade für TikTok hoch ...
+2026-12-05 13:38  Fertig. Claude plant die Clips am Abend ein.
