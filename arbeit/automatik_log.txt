@@ -1503,3 +1503,35 @@
 2026-12-05 13:38  Beste Clips: 2026-12-05_stableronaldo_02_20s0.mp4 (92 P.), 2026-12-05_stableronaldo_03_25s0.mp4 (84 P.), 2026-12-05_stableronaldo_04_15s0.mp4 (79 P.), 2026-12-05_stableronaldo_05_20s1.mp4 (75 P.), 2026-12-05_stableronaldo_07_30s0.mp4 (71 P.), 2026-12-05_stableronaldo_08_25s1.mp4 (71 P.), 2026-12-05_stableronaldo_10_20s0.mp4 (70 P.), 2026-12-05_stableronaldo_11_25s0.mp4 (70 P.), 2026-12-05_stableronaldo_12_15s0.mp4 (70 P.), 2026-12-05_stableronaldo_13_20s1.mp4 (69 P.)
 2026-12-05 13:38  10 Clips fertig. Lade für TikTok hoch ...
 2026-12-05 13:38  Fertig. Claude plant die Clips am Abend ein.
+2026-12-05 21:18  stableronaldo: 8 neue Top-Clips (7d)
+2026-12-05 21:18    Top-Clip 1: 338 Aufrufe – JOE COOKED LOS SHITS HIMSELF
+2026-12-05 21:18    Top-Clip 2: 283 Aufrufe – LOS FUNNY LMAOOO
+2026-12-05 21:19    Top-Clip 3: 277 Aufrufe – Joe says his ABC's...
+2026-12-05 21:19    Top-Clip 4: 251 Aufrufe – AURA JOE
+2026-12-05 21:19    Top-Clip 5: 248 Aufrufe – cheers los xd
+2026-12-05 21:20    Top-Clip 6: 238 Aufrufe – Joe is Wasted XD
+2026-12-05 21:24    Top-Clip 7: 199 Aufrufe – what just happened
+2026-12-05 21:24    Top-Clip 8: 196 Aufrufe – JOE GONE
+2026-12-05 21:24  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-05 21:24    Clip 1: kein Gesicht -> wird aussortiert
+2026-12-05 21:24    Clip 2: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-05 21:24    Clip 3: kein Gesicht -> wird aussortiert
+2026-12-05 21:24    Gesicht bei 0.02/0.03 bewegt sich nicht (2.8) -> kein echtes Gesicht
+2026-12-05 21:24    Gesicht bei 0.02/0.09 bewegt sich nicht (1.9) -> kein echtes Gesicht
+2026-12-05 21:24    Gesicht bei 0.02/0.17 bewegt sich nicht (2.5) -> kein echtes Gesicht
+2026-12-05 21:24    Clip 4: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 21:25    Clip 5: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-05 21:25    Clip 6: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 21:26    Clip 7: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 21:27    Clip 8: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-05 21:27    3 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-05 21:28    2026-12-05_stableronaldo_15_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 3.9-12.8 s, 0 Pausen raus, 8.9 s
+2026-12-05 21:28    2026-12-05_stableronaldo_17.mp4: leiser Anfang -> startet 1.0 s später beim lauten Moment
+2026-12-05 21:28    2026-12-05_stableronaldo_17_25s0.mp4: Variante 25s, 0s vor Höhepunkt, Schnitt 4.0-29.9 s, 0 Pausen raus, 25.9 s
+2026-12-05 21:29    2026-12-05_stableronaldo_18_15s0.mp4: Variante 15s, 0s vor Höhepunkt, Schnitt 3.9-17.3 s, 0 Pausen raus, 13.4 s
+2026-12-05 21:29    2026-12-05_stableronaldo_20.mp4: leiser Anfang -> startet 2.3 s später beim lauten Moment
+2026-12-05 21:30    2026-12-05_stableronaldo_20_20s1.mp4: Variante 20s, 1s vor Höhepunkt, Schnitt 11.8-29.5 s, 0 Pausen raus, 17.7 s
+2026-12-05 21:30    2026-12-05_stableronaldo_21_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 0.3-23.0 s, 0 Pausen raus, 22.7 s
+2026-12-05 21:30  Beste Clips: 2026-12-05_stableronaldo_15_20s0.mp4 (93 P.), 2026-12-05_stableronaldo_17_25s0.mp4 (90 P.), 2026-12-05_stableronaldo_18_15s0.mp4 (89 P.), 2026-12-05_stableronaldo_20_20s1.mp4 (84 P.), 2026-12-05_stableronaldo_21_30s0.mp4 (83 P.)
+2026-12-05 21:30  5 Clips fertig. Lade für TikTok hoch ...
+2026-12-05 21:30  Fertig. Claude plant die Clips am Abend ein.
