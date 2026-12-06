@@ -850,8 +850,9 @@
   "due": "2026-12-05T20:37:00+01:00",
   "status": "geplant",
   "buffer_id": "6b130637e6d8f4e4b9991881",
-  "buffer_status": null,
-  "link": null
+  "buffer_status": "error",
+  "link": null,
+  "buffer_fehler": "{'message': 'It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.'}"
  },
  {
   "id": "2026-12-01_kaicenat_21_25s0_yt",
@@ -898,8 +899,8 @@
   "due": "2026-12-05T21:23:00+01:00",
   "status": "geplant",
   "buffer_id": "6b13063a1925655da3b1ed64",
-  "buffer_status": null,
-  "link": null
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DglIOVyN-4X/"
  },
  {
   "id": "2026-12-04_ohnepixel_03_15s0_yt",
@@ -909,7 +910,9 @@
   "network": "youtube",
   "due": "2026-12-06T12:00:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b1457bb8f3fff7d72782505"
+  "buffer_id": "6b1457bb8f3fff7d72782505",
+  "buffer_status": "sent",
+  "link": "https://www.youtube.com/shorts/TP1S9qyBwyw"
  },
  {
   "id": "2026-12-04_ohnepixel_10_25s0_ig",
@@ -919,7 +922,9 @@
   "network": "instagram",
   "due": "2026-12-06T13:23:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b1457bc8f3fff7d7278254e"
+  "buffer_id": "6b1457bc8f3fff7d7278254e",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dgm2HzqIZNG/"
  },
  {
   "id": "2026-12-05_stableronaldo_10_20s0_ig",
@@ -929,7 +934,9 @@
   "network": "instagram",
   "due": "2026-12-06T18:13:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b1457bc8f3fff7d7278257f"
+  "buffer_id": "6b1457bc8f3fff7d7278257f",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DgnXRzHzLAY/"
  },
  {
   "id": "2026-12-04_ohnepixel_06_30s0_ig",
@@ -958,7 +965,8 @@
   "title": "Jynxzi hits his first ever One in a Krillion: \"I'm about to cry\"",
   "network": "tiktok",
   "due": "2026-12-07T20:37:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b15a92d53f3e69d92dcc4af"
  },
  {
   "id": "2026-12-06_kaicenat_11_25s0_ig",
@@ -967,7 +975,8 @@
   "title": "Kai Cenat is shocked by a GTA 6 scene: \"Oh my god!\"",
   "network": "instagram",
   "due": "2026-12-07T13:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b15a92eb623788d98c94300"
  },
  {
   "id": "2026-12-03_jynxzi_06_30s0_ig",
@@ -976,7 +985,8 @@
   "title": "Jynxzi hits his first ever One in a Krillion: \"I'm about to cry\"",
   "network": "instagram",
   "due": "2026-12-07T18:13:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b15a92e1c3199c0f2beaf25"
  },
  {
   "id": "2026-12-06_kaicenat_03_25s0_ig",
@@ -985,7 +995,8 @@
   "title": "Kai Cenat escapes in a plane in GTA 6: \"They don't see me!\"",
   "network": "instagram",
   "due": "2026-12-07T21:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b15a92fb623788d98c94348"
  },
  {
   "id": "2026-12-06_kaicenat_03_25s0_yt",
@@ -994,6 +1005,7 @@
   "title": "Kai Cenat escapes in a plane in GTA 6: \"They don't see me!\"",
   "network": "youtube",
   "due": "2026-12-07T12:00:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b15a92fd2f760b7339366b6"
  }
 ]
