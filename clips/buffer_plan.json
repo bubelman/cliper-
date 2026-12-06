@@ -848,11 +848,12 @@
   "title": "Kai Cenat and Speed watch a GTA 6 crash: \"Who did that?\"",
   "network": "tiktok",
   "due": "2026-12-05T20:37:00+01:00",
-  "status": "geplant",
+  "status": "fehler",
   "buffer_id": "6b130637e6d8f4e4b9991881",
   "buffer_status": "error",
   "link": null,
-  "buffer_fehler": "{'message': 'It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.'}"
+  "buffer_fehler": "{'message': 'It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.'}",
+  "fehler": "Buffer hat die TikTok-Berechtigung verloren (nicht gepostet)"
  },
  {
   "id": "2026-12-01_kaicenat_21_25s0_yt",
