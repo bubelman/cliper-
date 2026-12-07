@@ -958,10 +958,11 @@
   "title": "ohnePixel refuses to pay 6K to repair his wrecked Bugatti in GTA 6",
   "network": "tiktok",
   "due": "2026-12-06T20:37:00+01:00",
-  "status": "geplant",
+  "status": "fehler",
   "buffer_id": "6b1457be1835e1e9e9d41dc4",
   "buffer_status": "error",
-  "buffer_fehler": "{'message': 'It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.'}"
+  "buffer_fehler": "{'message': 'It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.'}",
+  "fehler": "Buffer hat die TikTok-Berechtigung verloren (nicht gepostet)"
  },
  {
   "id": "2026-12-03_jynxzi_06_30s0",
