@@ -972,7 +972,9 @@
   "network": "tiktok",
   "due": "2026-12-07T20:37:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b15a92d53f3e69d92dcc4af"
+  "buffer_id": "6b15a92d53f3e69d92dcc4af",
+  "buffer_status": "error",
+  "buffer_fehler": "{'message': 'It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.'}"
  },
  {
   "id": "2026-12-06_kaicenat_11_25s0_ig",
@@ -1006,7 +1008,9 @@
   "network": "instagram",
   "due": "2026-12-07T21:23:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b15a92fb623788d98c94348"
+  "buffer_id": "6b15a92fb623788d98c94348",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DgqR0HJOLQQ/"
  },
  {
   "id": "2026-12-06_kaicenat_03_25s0_yt",
@@ -1028,7 +1032,9 @@
   "network": "youtube",
   "due": "2026-12-08T12:00:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b16fad0b7b5a4d8d64e22da"
+  "buffer_id": "6b16fad0b7b5a4d8d64e22da",
+  "buffer_status": "sent",
+  "link": "https://www.youtube.com/shorts/GoKU4VB1wHw"
  },
  {
   "id": "2026-12-04_stableronaldo_06_30s0",
@@ -1048,7 +1054,9 @@
   "network": "instagram",
   "due": "2026-12-08T13:23:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b16fad2fe1b18a6f1a79ec1"
+  "buffer_id": "6b16fad2fe1b18a6f1a79ec1",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dgr_sxFuT_D/"
  },
  {
   "id": "2026-12-07_ishowspeed_07_20s0_ig",
@@ -1058,7 +1066,9 @@
   "network": "instagram",
   "due": "2026-12-08T18:13:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b16fad3b7b5a4d8d64e26a1"
+  "buffer_id": "6b16fad3b7b5a4d8d64e26a1",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DgshOCzzlkT/"
  },
  {
   "id": "2026-12-06_kaicenat_20_25s0_ig",
@@ -1077,7 +1087,8 @@
   "title": "Jynxzi finds a GTA 6 Easter egg: \"I was joking!\"",
   "network": "youtube",
   "due": "2026-12-09T12:00:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b184c628266066a95656c70"
  },
  {
   "id": "2026-12-03_jynxzi_19_25s1",
@@ -1086,7 +1097,8 @@
   "title": "Jynxzi finds a GTA 6 Easter egg: \"I was joking!\"",
   "network": "tiktok",
   "due": "2026-12-09T20:37:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b184c63502f8341c867dca4"
  },
  {
   "id": "2026-12-06_kaicenat_12_15s0_ig",
@@ -1095,7 +1107,8 @@
   "title": "Kai Cenat watches Jason jump out of a helicopter in GTA 6",
   "network": "instagram",
   "due": "2026-12-09T13:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b184c648266066a95656cd7"
  },
  {
   "id": "2026-12-08_jynxzi_17_30s0_ig",
@@ -1104,7 +1117,8 @@
   "title": "Jynxzi rage quits his worst trivia run: \"80 points, I'm out of here\"",
   "network": "instagram",
   "due": "2026-12-09T18:13:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b184c64e95ced1bc10d2cea"
  },
  {
   "id": "2026-12-06_kaicenat_06_20s1_ig",
@@ -1113,6 +1127,7 @@
   "title": "Kai Cenat tries to help a stranger in GTA 6: \"You need some help?\"",
   "network": "instagram",
   "due": "2026-12-09T21:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b184c658d18d3afeee9c733"
  }
 ]
