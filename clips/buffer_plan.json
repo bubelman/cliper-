@@ -1069,5 +1069,50 @@
   "due": "2026-12-08T21:23:00+01:00",
   "status": "geplant",
   "buffer_id": "6b16fad31ce13781daf307f7"
+ },
+ {
+  "id": "2026-12-03_jynxzi_19_25s1_yt",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261203-1607/2026-12-03_jynxzi_19_25s1.mp4",
+  "text": "Jynxzi finds a GTA 6 Easter egg: \"I was joking!\" #jynxzi #gta6 #gtavi #easteregg #shorts #twitch #clips",
+  "title": "Jynxzi finds a GTA 6 Easter egg: \"I was joking!\"",
+  "network": "youtube",
+  "due": "2026-12-09T12:00:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-12-03_jynxzi_19_25s1",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261203-1607/2026-12-03_jynxzi_19_25s1.mp4",
+  "text": "Jynxzi finds a GTA 6 Easter egg: \"I was joking!\" #jynxzi #gta6 #gtavi #easteregg #twitch #clips",
+  "title": "Jynxzi finds a GTA 6 Easter egg: \"I was joking!\"",
+  "network": "tiktok",
+  "due": "2026-12-09T20:37:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-12-06_kaicenat_12_15s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261206-1349/2026-12-06_kaicenat_12_15s0.mp4",
+  "text": "Kai Cenat watches Jason jump out of a helicopter in GTA 6 #kaicenat #gta6 #gtavi #twitch #clips #reels",
+  "title": "Kai Cenat watches Jason jump out of a helicopter in GTA 6",
+  "network": "instagram",
+  "due": "2026-12-09T13:23:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-12-08_jynxzi_17_30s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261208-1548/2026-12-08_jynxzi_17_30s0.mp4",
+  "text": "Jynxzi rage quits his worst trivia run: \"80 points, I'm out of here\" #jynxzi #trivia #ragequit #twitch #clips #reels",
+  "title": "Jynxzi rage quits his worst trivia run: \"80 points, I'm out of here\"",
+  "network": "instagram",
+  "due": "2026-12-09T18:13:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-12-06_kaicenat_06_20s1_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261206-1349/2026-12-06_kaicenat_06_20s1.mp4",
+  "text": "Kai Cenat tries to help a stranger in GTA 6: \"You need some help?\" #kaicenat #gta6 #gtavi #twitch #clips #reels",
+  "title": "Kai Cenat tries to help a stranger in GTA 6: \"You need some help?\"",
+  "network": "instagram",
+  "due": "2026-12-09T21:23:00+01:00",
+  "status": "offen"
  }
 ]
