@@ -1080,7 +1080,9 @@
   "network": "instagram",
   "due": "2026-12-08T21:23:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b16fad31ce13781daf307f7"
+  "buffer_id": "6b16fad31ce13781daf307f7",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dgs2nQJCHBb/"
  },
  {
   "id": "2026-12-03_jynxzi_19_25s1_yt",
@@ -1090,7 +1092,9 @@
   "network": "youtube",
   "due": "2026-12-09T12:00:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b184c628266066a95656c70"
+  "buffer_id": "6b184c628266066a95656c70",
+  "buffer_status": "sent",
+  "link": "https://www.youtube.com/shorts/XVQLbBLHrdI"
  },
  {
   "id": "2026-12-03_jynxzi_19_25s1",
@@ -1110,7 +1114,9 @@
   "network": "instagram",
   "due": "2026-12-09T13:23:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b184c648266066a95656cd7"
+  "buffer_id": "6b184c648266066a95656cd7",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DgukeINstih/"
  },
  {
   "id": "2026-12-08_jynxzi_17_30s0_ig",
@@ -1120,7 +1126,9 @@
   "network": "instagram",
   "due": "2026-12-09T18:13:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b184c64e95ced1bc10d2cea"
+  "buffer_id": "6b184c64e95ced1bc10d2cea",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DgvGPAXhJLB/"
  },
  {
   "id": "2026-12-06_kaicenat_06_20s1_ig",
@@ -1139,7 +1147,8 @@
   "title": "ohnePixel's GTA 6 ending goes wrong: \"They're attacking the station!\"",
   "network": "youtube",
   "due": "2026-12-10T12:00:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b199daf561d2f2d53401680"
  },
  {
   "id": "2026-12-09_ohnepixel_07_20s0_ig",
@@ -1148,7 +1157,8 @@
   "title": "ohnePixel reacts when Drake shows up in Fortnite",
   "network": "instagram",
   "due": "2026-12-10T13:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b199daf27030755167000db"
  },
  {
   "id": "2026-12-08_jynxzi_14_25s0_ig",
@@ -1157,7 +1167,8 @@
   "title": "Jynxzi loses it in Rainbow Six: \"This was intentional!\"",
   "network": "instagram",
   "due": "2026-12-10T18:13:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b199db1562c740f018995fe"
  },
  {
   "id": "2026-12-09_ohnepixel_18_25s1_ig",
@@ -1166,7 +1177,8 @@
   "title": "ohnePixel places #2 in Fortnite after a fatal mistake",
   "network": "instagram",
   "due": "2026-12-10T21:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b199db1562c740f01899600"
  },
  {
   "id": "2026-12-09_ohnepixel_14_25s0",
@@ -1175,6 +1187,7 @@
   "title": "ohnePixel's GTA 6 ending goes wrong: \"They're attacking the station!\"",
   "network": "tiktok",
   "due": "2026-12-10T20:37:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b199db2561d2f2d53401699"
  }
 ]
