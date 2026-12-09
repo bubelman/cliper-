@@ -1789,3 +1789,60 @@
 2026-12-08 15:48  Beste Clips: 2026-12-08_jynxzi_12_20s0.mp4 (100 P.), 2026-12-08_jynxzi_14_25s0.mp4 (83 P.), 2026-12-08_jynxzi_15_15s0.mp4 (80 P.), 2026-12-08_jynxzi_16_20s1.mp4 (80 P.), 2026-12-08_jynxzi_17_30s0.mp4 (79 P.), 2026-12-08_jynxzi_18_25s1.mp4 (79 P.), 2026-12-08_jynxzi_19_20s0.mp4 (78 P.), 2026-12-08_jynxzi_21_25s0.mp4 (75 P.), 2026-12-08_jynxzi_22_15s0.mp4 (75 P.), 2026-12-08_jynxzi_23_20s1.mp4 (75 P.)
 2026-12-08 15:48  10 Clips fertig. Lade für TikTok hoch ...
 2026-12-08 15:48  Fertig. Claude plant die Clips am Abend ein.
+2026-12-09 00:07  ohnepixel: 34 neue Top-Clips (7d)
+2026-12-09 00:07    Top-Clip 1: 14793 Aufrufe – WAS
+2026-12-09 00:07    Top-Clip 2: 5693 Aufrufe – ohne co-stream pgl major
+2026-12-09 00:08    Top-Clip 3: 4731 Aufrufe – Are you good? … no
+2026-12-09 00:09    Top-Clip 4: 2471 Aufrufe – thumbnail/title
+2026-12-09 00:09    Top-Clip 5: 2453 Aufrufe – ohne viewer
+2026-12-09 00:11    Top-Clip 6: 2394 Aufrufe – Reaction to the egg
+2026-12-09 00:12    Top-Clip 7: 1559 Aufrufe – drake
+2026-12-09 00:13    Top-Clip 8: 1401 Aufrufe – gta 6 motor lucia cough covid
+2026-12-09 00:13    Top-Clip 9: 1221 Aufrufe – ohnepixel critiques modern society
+2026-12-09 00:13    Top-Clip 10: 1120 Aufrufe – quick getaway...
+2026-12-09 00:14    Top-Clip 11: 1093 Aufrufe – krillion blind
+2026-12-09 00:15    Top-Clip 12: 1093 Aufrufe – event
+2026-12-09 00:15    Top-Clip 13: 1076 Aufrufe – gta car crash water
+2026-12-09 00:15    Top-Clip 14: 893 Aufrufe – Muscle memory
+2026-12-09 00:16    Top-Clip 15: 859 Aufrufe – new map
+2026-12-09 00:16    Top-Clip 16: 847 Aufrufe – donk3k
+2026-12-09 00:17    Top-Clip 17: 826 Aufrufe – gta-6-good-ending-intro
+2026-12-09 00:17    Top-Clip 18: 800 Aufrufe – thor hammer
+2026-12-09 00:18    Top-Clip 19: 785 Aufrufe – 🔴BREAKING KRILLION WORLD RECORD🔴
+2026-12-09 00:18    Top-Clip 20: 746 Aufrufe – worst driver
+2026-12-09 00:18  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-09 00:18    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:19    Clip 2: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:19    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-09 00:19    Clip 4: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:20    Clip 5: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:20    Clip 6: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-09 00:21    Clip 7: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:21    Clip 8: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:22    Clip 9: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:22    Clip 10: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:23    Clip 11: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:23    Clip 12: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:24    Clip 13: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:24    Clip 14: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:24    Clip 15: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:25    Clip 16: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-09 00:25    Clip 17: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:26    Clip 18: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:26    Clip 19: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:27    Clip 20: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-09 00:27    3 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-09 00:27    2026-12-09_ohnepixel_01_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 4.4-9.6 s, 0 Pausen raus, 5.2 s
+2026-12-09 00:27    2026-12-09_ohnepixel_02.mp4: leiser Anfang -> startet 1.0 s später beim lauten Moment
+2026-12-09 00:27    2026-12-09_ohnepixel_02_25s0.mp4: Variante 25s, 0s vor Höhepunkt, Schnitt 4.7-17.0 s, 0 Pausen raus, 12.4 s
+2026-12-09 00:28    2026-12-09_ohnepixel_03_15s0.mp4: Variante 15s, 0s vor Höhepunkt, Schnitt 0.0-15.6 s, 1 Pausen raus, 14.6 s
+2026-12-09 00:28    2026-12-09_ohnepixel_04_20s1.mp4: Variante 20s, 1s vor Höhepunkt, Schnitt 3.0-22.6 s, 4 Pausen raus, 14.5 s
+2026-12-09 00:29    2026-12-09_ohnepixel_05_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 6.5-32.9 s, 3 Pausen raus, 18.2 s
+2026-12-09 00:29    2026-12-09_ohnepixel_06_25s1.mp4: Variante 25s, 1s vor Höhepunkt, Schnitt 3.2-27.7 s, 0 Pausen raus, 24.5 s
+2026-12-09 00:30    2026-12-09_ohnepixel_07_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 24.6-44.6 s, 0 Pausen raus, 20.0 s
+2026-12-09 00:30    2026-12-09_ohnepixel_08_25s0.mp4: Variante 25s, 0s vor Höhepunkt, Schnitt 0.0-20.0 s, 0 Pausen raus, 20.0 s
+2026-12-09 00:31    2026-12-09_ohnepixel_09_15s0.mp4: Variante 15s, 0s vor Höhepunkt, Schnitt 11.7-26.1 s, 0 Pausen raus, 14.4 s
+2026-12-09 00:32    2026-12-09_ohnepixel_12_20s1.mp4: Variante 20s, 1s vor Höhepunkt, Schnitt 23.4-42.9 s, 0 Pausen raus, 19.5 s
+2026-12-09 00:32  Beste Clips: 2026-12-09_ohnepixel_01_20s0.mp4 (100 P.), 2026-12-09_ohnepixel_02_25s0.mp4 (75 P.), 2026-12-09_ohnepixel_03_15s0.mp4 (73 P.), 2026-12-09_ohnepixel_04_20s1.mp4 (67 P.), 2026-12-09_ohnepixel_05_30s0.mp4 (67 P.), 2026-12-09_ohnepixel_06_25s1.mp4 (66 P.), 2026-12-09_ohnepixel_07_20s0.mp4 (64 P.), 2026-12-09_ohnepixel_08_25s0.mp4 (64 P.), 2026-12-09_ohnepixel_09_15s0.mp4 (63 P.), 2026-12-09_ohnepixel_12_20s1.mp4 (63 P.)
+2026-12-09 00:32  10 Clips fertig. Lade für TikTok hoch ...
+2026-12-09 00:32  Fertig. Claude plant die Clips am Abend ein.
