@@ -1139,7 +1139,9 @@
   "network": "instagram",
   "due": "2026-12-09T21:23:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b184c658d18d3afeee9c733"
+  "buffer_id": "6b184c658d18d3afeee9c733",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DgvbZ2qBP8V/"
  },
  {
   "id": "2026-12-09_ohnepixel_14_25s0_yt",
@@ -1149,7 +1151,9 @@
   "network": "youtube",
   "due": "2026-12-10T12:00:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b199daf561d2f2d53401680"
+  "buffer_id": "6b199daf561d2f2d53401680",
+  "buffer_status": "sent",
+  "link": "https://www.youtube.com/shorts/dThUOq-E6-g"
  },
  {
   "id": "2026-12-09_ohnepixel_07_20s0_ig",
@@ -1159,7 +1163,9 @@
   "network": "instagram",
   "due": "2026-12-10T13:23:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b199daf27030755167000db"
+  "buffer_id": "6b199daf27030755167000db",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DgxJWCyvWZv/"
  },
  {
   "id": "2026-12-08_jynxzi_14_25s0_ig",
@@ -1169,7 +1175,9 @@
   "network": "instagram",
   "due": "2026-12-10T18:13:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b199db1562c740f018995fe"
+  "buffer_id": "6b199db1562c740f018995fe",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dgxq8ljzm8O/"
  },
  {
   "id": "2026-12-09_ohnepixel_18_25s1_ig",
@@ -1198,7 +1206,8 @@
   "title": "Jynxzi rage quits his worst trivia run: \"80 points, I'm out of here\"",
   "network": "youtube",
   "due": "2026-12-11T12:00:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b1aef667e13a012529e38fd"
  },
  {
   "id": "2026-12-08_jynxzi_17_30s0",
@@ -1207,7 +1216,8 @@
   "title": "Jynxzi rage quits his worst trivia run: \"80 points, I'm out of here\"",
   "network": "tiktok",
   "due": "2026-12-11T20:37:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b1aef677ff66efb36953d9e"
  },
  {
   "id": "2026-12-06_kaicenat_08_25s1_ig",
@@ -1216,7 +1226,8 @@
   "title": "Kai Cenat reacts to the Fortnite Infinite Royale trailer",
   "network": "instagram",
   "due": "2026-12-11T13:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b1aef68ab704ba415732d78"
  },
  {
   "id": "2026-12-09_ohnepixel_15_15s0_ig",
@@ -1225,7 +1236,8 @@
   "title": "ohnePixel tries the new Fortnite season: \"That's so overpowered!\"",
   "network": "instagram",
   "due": "2026-12-11T18:13:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b1aef684fb2852ce1625821"
  },
  {
   "id": "2026-12-09_ohnepixel_19_20s0_ig",
@@ -1234,6 +1246,7 @@
   "title": "ohnePixel finds out his mods already got golden skins in Fortnite",
   "network": "instagram",
   "due": "2026-12-11T21:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "buffer_id": "6b1aef694fb2852ce1625822"
  }
 ]
