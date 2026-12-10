@@ -158,7 +158,8 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
             laut = max(lautstaerke(master), key=lambda x: x[1])[0]
         except Exception:
             laut = 0.0
-        hoch = max(0.0, min(laut - 8.0, gesamt - 20.0))
+        # 10.12.: Shorts-Leitfäden: Zuschauer wischen in den ersten ~2 s weg -> näher an den Höhepunkt starten
+        hoch = max(0.0, min(laut - 5.0, gesamt - 15.0))
         ziel = wc.AUSGABEORDNER / f"clip_{nr:02d}.mp4"
         shutil.copy(master, ziel)
         clips.append({"nummer": nr, "datei": ziel.name, "start": 0, "start_text": "0:00",
