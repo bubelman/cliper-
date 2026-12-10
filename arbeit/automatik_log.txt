@@ -1961,3 +1961,61 @@
 2026-12-10 04:25  Beste Clips: 2026-12-10_stableronaldo_02_20s0.mp4 (71 P.), 2026-12-10_stableronaldo_03_25s0.mp4 (69 P.), 2026-12-10_stableronaldo_04_15s0.mp4 (68 P.), 2026-12-10_stableronaldo_05_20s1.mp4 (64 P.), 2026-12-10_stableronaldo_06_30s0.mp4 (64 P.), 2026-12-10_stableronaldo_07_25s1.mp4 (63 P.), 2026-12-10_stableronaldo_08_20s0.mp4 (62 P.), 2026-12-10_stableronaldo_09_25s0.mp4 (62 P.), 2026-12-10_stableronaldo_10_15s0.mp4 (61 P.), 2026-12-10_stableronaldo_11_20s1.mp4 (61 P.)
 2026-12-10 04:25  10 Clips fertig. Lade für TikTok hoch ...
 2026-12-10 04:26  Fertig. Claude plant die Clips am Abend ein.
+2026-12-10 19:38  stableronaldo: 0 neue Top-Clips (7d)
+2026-12-10 19:38  kaicenat: 31 neue Top-Clips (7d)
+2026-12-10 19:38    Top-Clip 1: 63899 Aufrufe – marvel announcement
+2026-12-10 19:39    Top-Clip 2: 5363 Aufrufe – kai is being in a marvel movie thanking the fans
+2026-12-10 19:39    Top-Clip 3: 2894 Aufrufe – Peak X-Men Dialogue 🔥
+2026-12-10 19:40    Top-Clip 4: 2361 Aufrufe – Marvel put Kai's actual height on his official S.H.I.E.L.D. 
+2026-12-10 19:40    Top-Clip 5: 2285 Aufrufe – Wolverine uses his powers 👏
+2026-12-10 19:40    Top-Clip 6: 2056 Aufrufe – w
+2026-12-10 19:41    Top-Clip 7: 1704 Aufrufe – ?
+2026-12-10 19:41    Top-Clip 8: 1486 Aufrufe – ?
+2026-12-10 19:42    Top-Clip 9: 1338 Aufrufe – Avengers will assemble on Kai's stream! 😲 🔥 ⭐ on Dec 12 12pm
+2026-12-10 19:42    Top-Clip 10: 676 Aufrufe – Kai Cenat beats GTA 6 but gets The Bad Ending (CRIES)
+2026-12-10 19:44    Top-Clip 11: 473 Aufrufe – ?
+2026-12-10 19:44    Top-Clip 12: 374 Aufrufe – khi makes history
+2026-12-10 19:46    Top-Clip 13: 355 Aufrufe – ?
+2026-12-10 19:47    Top-Clip 14: 331 Aufrufe – good job
+2026-12-10 19:47    Top-Clip 15: 299 Aufrufe – kai makes history
+2026-12-10 19:48    Top-Clip 16: 292 Aufrufe – Auraaaaa🔥
+2026-12-10 19:48    Top-Clip 17: 265 Aufrufe – riveting commentary
+2026-12-10 19:48    Top-Clip 18: 212 Aufrufe – w
+2026-12-10 19:49    Top-Clip 19: 198 Aufrufe – Kai Lucia Reaction
+2026-12-10 19:52    Top-Clip 20: 170 Aufrufe – 😭😭😭
+2026-12-10 19:52  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-10 19:52    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-10 19:52    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-10 19:53    Gesicht bei 0.11/0.16 bewegt sich nicht (4.2) -> kein echtes Gesicht
+2026-12-10 19:53    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-10 19:53    Clip 4: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-10 19:54    Clip 5: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-10 19:54    Clip 6: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-10 19:55    Clip 7: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-10 19:55    Clip 8: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-10 19:56    Clip 9: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-10 19:56    Clip 10: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-10 19:57    Clip 11: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-10 19:58    Clip 12: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-10 19:58    Clip 13: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-10 19:59    Clip 14: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-10 20:00    Clip 15: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-10 20:00    Gesicht bei 0.12/0.15 bewegt sich nicht (3.6) -> kein echtes Gesicht
+2026-12-10 20:00    Clip 16: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-10 20:01    Clip 17: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-10 20:01    Clip 18: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-10 20:02    Clip 19: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-10 20:02    Clip 20: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-10 20:03    2026-12-10_kaicenat_01_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 14.5-29.1 s, 0 Pausen raus, 14.7 s
+2026-12-10 20:04    2026-12-10_kaicenat_02_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 15.0-29.9 s, 2 Pausen raus, 13.3 s
+2026-12-10 20:04    2026-12-10_kaicenat_03_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 42.4-57.9 s, 0 Pausen raus, 15.5 s
+2026-12-10 20:05    2026-12-10_kaicenat_04_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 10.6-41.0 s, 6 Pausen raus, 21.2 s
+2026-12-10 20:05    2026-12-10_kaicenat_06_25s1.mp4: Variante 25s, 1s vor Höhepunkt, Schnitt 14.0-29.9 s, 2 Pausen raus, 14.2 s
+2026-12-10 20:06    2026-12-10_kaicenat_07_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 35.2-59.8 s, 5 Pausen raus, 21.2 s
+2026-12-10 20:07    2026-12-10_kaicenat_08_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 13.8-45.8 s, 7 Pausen raus, 21.6 s
+2026-12-10 20:07    2026-12-10_kaicenat_09_30s1.mp4: Variante 30s, 1s vor Höhepunkt, Schnitt 13.5-28.8 s, 0 Pausen raus, 15.3 s
+2026-12-10 20:08    2026-12-10_kaicenat_10_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 44.9-60.0 s, 0 Pausen raus, 15.1 s
+2026-12-10 20:09    2026-12-10_kaicenat_11_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 22.3-51.6 s, 1 Pausen raus, 28.6 s
+2026-12-10 20:09  Beste Clips: 2026-12-10_kaicenat_01_30s0.mp4 (100 P.), 2026-12-10_kaicenat_02_20s0.mp4 (63 P.), 2026-12-10_kaicenat_03_30s0.mp4 (62 P.), 2026-12-10_kaicenat_04_30s0.mp4 (61 P.), 2026-12-10_kaicenat_06_25s1.mp4 (61 P.), 2026-12-10_kaicenat_07_30s0.mp4 (61 P.), 2026-12-10_kaicenat_08_30s0.mp4 (61 P.), 2026-12-10_kaicenat_09_30s1.mp4 (61 P.), 2026-12-10_kaicenat_10_30s0.mp4 (60 P.), 2026-12-10_kaicenat_11_30s0.mp4 (60 P.)
+2026-12-10 20:09  10 Clips fertig. Lade für TikTok hoch ...
+2026-12-10 20:09  Fertig. Claude plant die Clips am Abend ein.
