@@ -448,7 +448,7 @@ def bearbeite_clips(wc, irl=False):
 # fertigen 30-s-Clip, dessen Höhepunkt bei VORLAUF_SEKUNDEN liegt.
 # 24.11.2026: TikTok-Zuschauerbindung (11 Clips): nach 1 s nur noch 60 %, nach 3 s 26 %.
 # Deshalb kein langer Vorlauf mehr - der Höhepunkt kommt sofort.
-VARIANTEN = [(20, 0), (25, 0), (15, 0), (20, 1), (30, 0), (25, 1)]   # Levin 01.12.: etwas länger
+VARIANTEN = [(30, 0), (20, 0), (30, 0), (30, 0), (25, 1), (30, 0), (30, 0), (30, 1), (30, 0), (30, 0)]   # 10.12.: 30s/0s vorn (Watchtime), 25s/0s raus
 LANG_PUNKTE = 85    # ab so vielen Punkten darf ein Clip länger laufen, wenn es weitergeht
 LANG_MAX = 30       # höchstens so lang (Sekunden)
 LANG_PLUS = 8       # und höchstens so viel länger als die Variante
