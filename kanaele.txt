@@ -11,5 +11,5 @@
 kaicenat irl
 ishowspeed irl
 jynxzi
-ohnepixel
-stableronaldo
+# ohnepixel      (Levin 11.12.: nur noch Kai, Speed und Jynxzi)
+# stableronaldo
