@@ -24,10 +24,17 @@ for suche in SUCHEN:
         vid = e.get("id")
         if not vid or (ZIEL / f"{vid}.txt").exists():
             continue
-        subprocess.run([sys.executable, "-m", "yt_dlp", "--skip-download", "--write-auto-subs", "--write-subs",
-                        "--sub-langs", "en.*,en", "--sub-format", "vtt", "-o", str(ZIEL / f"{vid}.%(ext)s"),
-                        f"https://www.youtube.com/watch?v={vid}"], capture_output=True, text=True)
-        vtts = sorted(ZIEL.glob(f"{vid}*.vtt"))
+        vtts = []
+        for client in ("default", "web_safari", "tv", "mweb"):
+            extra = [] if client == "default" else ["--extractor-args", f"youtube:player_client={client}"]
+            rr = subprocess.run([sys.executable, "-m", "yt_dlp", "--skip-download", "--write-auto-subs", "--write-subs",
+                                 "--sub-langs", "en.*,en", "--sub-format", "vtt", *extra,
+                                 "-o", str(ZIEL / f"{vid}.%(ext)s"), f"https://www.youtube.com/watch?v={vid}"],
+                                capture_output=True, text=True)
+            vtts = sorted(ZIEL.glob(f"{vid}*.vtt"))
+            if vtts:
+                break
+            print("  ", client, (rr.stderr or rr.stdout).strip()[-200:])
         if not vtts:
             print("keine Untertitel:", vid); continue
         zeilen, letzte = [], ""
