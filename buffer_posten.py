@@ -159,6 +159,10 @@ def main():
         eingabe = {"text": p.get("text", ""), "channelId": cid, "schedulingType": art,
                    "mode": "customScheduled", "dueAt": p["due"], "needsApproval": False,
                    "assets": [{"video": {"url": p["url"]}}]}
+        if p.get("sofort"):
+            # 11.12. (Levin: „probier mal nicht geplant hochzuladen“): sofort posten statt Termin
+            eingabe["mode"] = "shareNow"
+            eingabe.pop("dueAt", None)
         if p["network"] == "youtube":
             eingabe["metadata"] = {"youtube": {"title": p.get("title") or p.get("text", "")[:100],
                                                "privacy": "public", "madeForKids": False,

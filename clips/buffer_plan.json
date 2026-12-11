@@ -1248,5 +1248,16 @@
   "due": "2026-12-11T21:23:00+01:00",
   "status": "geplant",
   "buffer_id": "6b1aef694fb2852ce1625822"
+ },
+ {
+  "id": "2026-12-06_kaicenat_19_30s0_yt",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261206-2124/2026-12-06_kaicenat_19_30s0.mp4",
+  "text": "Kai Cenat crashes after a police chase in GTA 6 #kaicenat #gta6 #gtavi #shorts #twitch #clips",
+  "title": "Kai Cenat crashes after a police chase in GTA 6",
+  "network": "youtube",
+  "due": "2026-12-11T17:50:00+01:00",
+  "status": "offen",
+  "extra": true,
+  "sofort": true
  }
 ]
