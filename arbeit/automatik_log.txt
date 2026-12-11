@@ -2057,3 +2057,29 @@
 2026-12-11 06:49  Beste Clips: 2026-12-11_kaicenat_01_30s0.mp4 (100 P.), 2026-12-11_kaicenat_02_20s0.mp4 (77 P.), 2026-12-11_kaicenat_03_30s0.mp4 (61 P.), 2026-12-11_kaicenat_09_30s0.mp4 (61 P.), 2026-12-11_kaicenat_10_25s1.mp4 (61 P.), 2026-12-11_kaicenat_12_30s0.mp4 (61 P.), 2026-12-11_kaicenat_04_30s0.mp4 (61 P.), 2026-12-11_kaicenat_08.mp4 (61 P.), 2026-12-11_kaicenat_11.mp4 (61 P.)
 2026-12-11 06:49  9 Clips fertig. Lade für TikTok hoch ...
 2026-12-11 06:49  Fertig. Claude plant die Clips am Abend ein.
+2026-12-11 20:49  kaicenat: 6 neue Top-Clips (7d)
+2026-12-11 20:50    Top-Clip 1: 331 Aufrufe – .?
+2026-12-11 20:50    Top-Clip 2: 298 Aufrufe – w movie
+2026-12-11 20:51    Top-Clip 3: 248 Aufrufe – WA-KA-NADA?
+2026-12-11 20:52    Top-Clip 4: 187 Aufrufe – hh
+2026-12-11 20:52    Top-Clip 5: 178 Aufrufe – Kai laughs at sacred child and mother
+2026-12-11 20:53    Top-Clip 6: 175 Aufrufe – g
+2026-12-11 20:53  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-11 20:53    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-11 20:54    Gesicht bei 0.09/0.17 bewegt sich nicht (3.5) -> kein echtes Gesicht
+2026-12-11 20:54    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-11 20:54    Clip 3: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-11 20:54    Clip 4: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-11 20:54    Gesicht bei 0.10/0.17 bewegt sich nicht (3.4) -> kein echtes Gesicht
+2026-12-11 20:54    Clip 5: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-11 20:55    Clip 6: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-11 20:56    2026-12-11_kaicenat_13_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 3.7-34.1 s, 0 Pausen raus, 30.5 s
+2026-12-11 20:56    2026-12-11_kaicenat_14_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 4.9-25.2 s, 0 Pausen raus, 20.2 s
+2026-12-11 20:56    2026-12-11_kaicenat_15_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 11.0-25.3 s, 2 Pausen raus, 13.0 s
+2026-12-11 20:57    2026-12-11_kaicenat_16_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 3.9-30.0 s, 0 Pausen raus, 26.1 s
+2026-12-11 20:57    2026-12-11_kaicenat_18.mp4: leiser Anfang -> startet 1.1 s später beim lauten Moment
+2026-12-11 20:57    2026-12-11_kaicenat_18_25s1.mp4: Variante 25s, 1s vor Höhepunkt, Schnitt 20.9-45.8 s, 9 Pausen raus, 16.7 s
+2026-12-11 20:57    2026-12-11_kaicenat_17_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 5.5-10.0 s, 0 Pausen raus, 4.5 s
+2026-12-11 20:57  Beste Clips: 2026-12-11_kaicenat_13_30s0.mp4 (100 P.), 2026-12-11_kaicenat_14_20s0.mp4 (96 P.), 2026-12-11_kaicenat_15_30s0.mp4 (90 P.), 2026-12-11_kaicenat_16_30s0.mp4 (83 P.), 2026-12-11_kaicenat_18_25s1.mp4 (81 P.), 2026-12-11_kaicenat_17_30s0.mp4 (82 P.)
+2026-12-11 20:57  6 Clips fertig. Lade für TikTok hoch ...
+2026-12-11 20:57  Fertig. Claude plant die Clips am Abend ein.
