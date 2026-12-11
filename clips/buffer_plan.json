@@ -1187,7 +1187,9 @@
   "network": "instagram",
   "due": "2026-12-10T21:23:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b199db1562c740f01899600"
+  "buffer_id": "6b199db1562c740f01899600",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DgyANOmBYJN/"
  },
  {
   "id": "2026-12-09_ohnepixel_14_25s0",
@@ -1197,7 +1199,9 @@
   "network": "tiktok",
   "due": "2026-12-10T20:37:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b199db2561d2f2d53401699"
+  "buffer_id": "6b199db2561d2f2d53401699",
+  "buffer_status": "error",
+  "buffer_fehler": "{'message': 'It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.'}"
  },
  {
   "id": "2026-12-08_jynxzi_17_30s0_yt",
@@ -1207,7 +1211,9 @@
   "network": "youtube",
   "due": "2026-12-11T12:00:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b1aef667e13a012529e38fd"
+  "buffer_id": "6b1aef667e13a012529e38fd",
+  "buffer_status": "sent",
+  "link": "https://www.youtube.com/shorts/xh1OQ89KAsw"
  },
  {
   "id": "2026-12-08_jynxzi_17_30s0",
@@ -1227,7 +1233,9 @@
   "network": "instagram",
   "due": "2026-12-11T13:23:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b1aef68ab704ba415732d78"
+  "buffer_id": "6b1aef68ab704ba415732d78",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DgzuEGTOXum/"
  },
  {
   "id": "2026-12-09_ohnepixel_15_15s0_ig",
@@ -1256,8 +1264,9 @@
   "title": "Kai Cenat crashes after a police chase in GTA 6",
   "network": "youtube",
   "due": "2026-12-11T17:50:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "extra": true,
-  "sofort": true
+  "sofort": true,
+  "buffer_id": "6b1c28e0493a6639d483f96f"
  }
 ]
