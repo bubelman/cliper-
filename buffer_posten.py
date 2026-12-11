@@ -14,7 +14,7 @@ GEPOSTET = Path(__file__).parent / "clips" / "gepostet.json"
 YT_GEPOSTET = Path(__file__).parent / "clips" / "youtube_gepostet.json"
 NOTIFICATION = set()   # 27.11.: Levin will keine Erinnerungen ("das bringt nicht") - alles automatisch
 PRO_TAG = {"tiktok": 3,    # Levin 25.11.2026: „mach mal auf 3 pro Tag runter“
-           "youtube": 1,   # Levin 25.11.2026: „mach yt nur ein“ (YouTube erlaubt über die API auch nur 1)
+           "youtube": 0,   # Levin 11.12.2026: YouTube lädt Levin selbst hoch (Buffer-Shorts kamen nie in den Shorts-Feed)
            "instagram": 3} # Levin 26.11.2026: Instagram Reels dazu, wie TikTok
 KEY = os.environ.get("BUFFER_API_KEY", "").strip()
 API = "https://api.buffer.com"
