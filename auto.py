@@ -617,6 +617,21 @@ def teste_varianten(wc):
                 start = neu
         except Exception as fehler:
             log(f"  Lautstärke-Prüfung übersprungen ({fehler})")
+        # 11.12. (Shorts-Leitfäden: Ende soll direkt nach der Pointe kommen, damit der Clip
+        # loopt statt auszulaufen): ruhigen Schluss abschneiden - Ende 1,2 s nach dem
+        # letzten lauten Moment, aber nie kürzer als 12 s
+        try:
+            fenster = [(t_, db) for t_, db in lautstaerke(quelle) if start <= t_ < ende]
+            if len(fenster) > 30:
+                pegel = sorted(db for _, db in fenster)
+                laut_ab = pegel[int(len(pegel) * 0.7)]
+                letzte = max(t_ for t_, db in fenster if db >= laut_ab)
+                neues_ende = letzte + 1.2
+                if ende - neues_ende >= 2.0 and neues_ende - start >= 12:
+                    log(f"  {c['datei']}: ruhiger Schluss -> endet {ende - neues_ende:.1f} s früher")
+                    ende = neues_ende
+        except Exception as fehler:
+            log(f"  Schluss-Prüfung übersprungen ({fehler})")
         # Sprechpausen über 0,5 s herausschneiden (Jump-Cuts) - Leerlauf kostet Zuschauer
         teile, pos = [], start
         for a, b in stille_stellen(quelle):
