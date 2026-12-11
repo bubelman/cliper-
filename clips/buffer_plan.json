@@ -1245,7 +1245,9 @@
   "network": "instagram",
   "due": "2026-12-11T18:13:00+01:00",
   "status": "geplant",
-  "buffer_id": "6b1aef684fb2852ce1625821"
+  "buffer_id": "6b1aef684fb2852ce1625821",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dg0P3ggwD00/"
  },
  {
   "id": "2026-12-09_ohnepixel_19_20s0_ig",
@@ -1267,17 +1269,21 @@
   "status": "geplant",
   "extra": true,
   "sofort": true,
-  "buffer_id": "6b1c28e0493a6639d483f96f"
+  "buffer_id": "6b1c28e0493a6639d483f96f",
+  "buffer_status": "sent",
+  "link": "https://www.youtube.com/shorts/qG2XD-8oANA"
  },
  {
   "id": "TEST_veredeln",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261206-2124/2026-12-06_kaicenat_19_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261211-1741/2026-12-06_kaicenat_19_30s0.mp4",
   "text": "Test",
   "title": "Test",
   "network": "youtube",
   "due": "2026-12-11T18:45:00+01:00",
   "status": "manuell",
   "oben": "Kai had 3 cops on him for 5 minutes straight...",
-  "ende": "Would you have stopped for the cops?"
+  "ende": "Would you have stopped for the cops?",
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261206-2124/2026-12-06_kaicenat_19_30s0.mp4",
+  "veredelt": true
  }
 ]
