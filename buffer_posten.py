@@ -13,7 +13,7 @@ PLAN = Path(__file__).parent / "clips" / "buffer_plan.json"
 GEPOSTET = Path(__file__).parent / "clips" / "gepostet.json"
 YT_GEPOSTET = Path(__file__).parent / "clips" / "youtube_gepostet.json"
 NOTIFICATION = set()   # 27.11.: Levin will keine Erinnerungen ("das bringt nicht") - alles automatisch
-PRO_TAG = {"tiktok": 0,    # Levin 11.12.2026: alter TikTok-Account wird gelöscht (vorher 3)
+PRO_TAG = {"tiktok": 1,    # 11.12.2026: neuer TikTok-Account – erst 1 pro Tag zum Aufwärmen (vorher 3)
            "tiktok_alt": 3,    # Levin 25.11.2026: „mach mal auf 3 pro Tag runter“
            "youtube": 0,   # Levin 11.12.2026: YouTube lädt Levin selbst hoch (Buffer-Shorts kamen nie in den Shorts-Feed)
            "instagram": 3} # Levin 26.11.2026: Instagram Reels dazu, wie TikTok
