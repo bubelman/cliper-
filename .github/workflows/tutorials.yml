@@ -1,0 +1,22 @@
+name: Tutorials lesen
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  lesen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -U yt-dlp
+      - run: python tools/tutorials.py
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add arbeit/tutorials
+          git commit -m "Tutorial-Transkripte" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
