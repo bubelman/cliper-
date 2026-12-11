@@ -18,7 +18,7 @@ UNTERTITEL = False   # Untertitel automatisch einbrennen (True = an)
 CLIP_SEKUNDEN = 60   # Länge des Grund-Clips (Varianten werden daraus geschnitten)
 VORLAUF_SEKUNDEN = 4 # so viele Sekunden vor dem Höhepunkt starten
 MAX_MINUTEN = 120
-FACECAM_ANTEIL = 0.5   # 27.11. Levin: „ganz groß, alles oben mit der Facecam“ (vorher 0.42)
+FACECAM_ANTEIL = 0.6   # 11.12.: Studie – Clips mit großem Gesicht schlagen Spiel-lastige 4,7–7,6x (vorher 0.5)
 FACECAM_ALT = 0.42  # Höhe der Facecam oben (Levin 25.11.: „immer eine relativ große Facecam“, vorher 0.3)
 FACECAM_ZOOM = 1.9    # 27.11.: enger um das Gesicht, damit oben nur Facecam ist (vorher 2.4)
 FACECAM_ZOOM_ALT = 2.4     # Ausschnitt = so viel mal die Gesichtshöhe (kleiner = Gesicht größer, vorher 3.2)    # nur die ersten X Minuten eines Streams nutzen
@@ -174,6 +174,7 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
     return clips
 
 
+HOOK_TWITCH = False   # 11.12.: eigener Text statt Twitch-Titel (YouTube-Update 1.10.2026)
 HOOK_SEKUNDEN = 2.5   # 01.12. Levin „ja“ zum Hook-Text: kurze Zeile groß im Bild, nur am Anfang
 
 
@@ -685,7 +686,8 @@ def teste_varianten(wc):
         except Exception as fehler:
             log(f"  Zoom übersprungen ({fehler})")
         hook = ""
-        if c.get("hook") and QH >= 1800:          # nur im fertigen Hochformat
+        # 11.12.: Twitch-Titel nicht mehr einbrennen - eigener Kontext-Text kommt später (veredeln.py)
+        if HOOK_TWITCH and c.get("hook") and QH >= 1800:
             try:
                 hook = hook_filter(c["hook"])
             except Exception as fehler:

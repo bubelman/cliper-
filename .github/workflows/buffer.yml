@@ -16,9 +16,17 @@ permissions:
 jobs:
   posten:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+      - name: Eigenen Kontext-Text einbrennen (Levin 11.12.)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if grep -q '"oben"\|"ende"' clips/buffer_plan.json; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+            python veredeln.py
+          fi
       - name: Bei Buffer einplanen
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
