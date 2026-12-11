@@ -1268,5 +1268,16 @@
   "extra": true,
   "sofort": true,
   "buffer_id": "6b1c28e0493a6639d483f96f"
+ },
+ {
+  "id": "TEST_veredeln",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261206-2124/2026-12-06_kaicenat_19_30s0.mp4",
+  "text": "Test",
+  "title": "Test",
+  "network": "youtube",
+  "due": "2026-12-11T18:45:00+01:00",
+  "status": "manuell",
+  "oben": "Kai had 3 cops on him for 5 minutes straight...",
+  "ende": "Would you have stopped for the cops?"
  }
 ]
