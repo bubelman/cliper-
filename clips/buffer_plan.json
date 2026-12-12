@@ -1363,5 +1363,60 @@
   "network": "youtube",
   "due": "2026-12-12T20:00:00+01:00",
   "status": "manuell"
+ },
+ {
+  "id": "2026-12-12_ishowspeed_04_30s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261212-0709/2026-12-12_ishowspeed_04_30s0.mp4",
+  "text": "IShowSpeed in GTA 6: Jason is in jail #ishowspeed #gta6 #gtavi #twitch #clips #reels",
+  "title": "IShowSpeed in GTA 6: Jason is in jail",
+  "oben": "Jason was supposed to get a pardon…",
+  "ende": "How would you get Jason out?",
+  "network": "instagram",
+  "due": "2026-12-13T13:23:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-12-10_kaicenat_07_30s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261210-2009/2026-12-10_kaicenat_07_30s0.mp4",
+  "text": "Kai Cenat lists every Marvel movie in his marathon #kaicenat #marvel #avengers #twitch #clips #reels",
+  "title": "Kai Cenat lists every Marvel movie in his marathon",
+  "oben": "Marvel let Kai stream their whole movie lineup…",
+  "ende": "Which Marvel movie haven't you seen?",
+  "network": "instagram",
+  "due": "2026-12-13T18:13:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-12-12_ishowspeed_06_30s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261212-0709/2026-12-12_ishowspeed_06_30s0.mp4",
+  "text": "IShowSpeed in the GTA 6 finale: Get him off that truck! #ishowspeed #gta6 #gtavi #twitch #clips #reels",
+  "title": "IShowSpeed in the GTA 6 finale: Get him off that truck!",
+  "oben": "Speed made it to the final GTA 6 mission…",
+  "ende": "Could you beat this mission first try?",
+  "network": "instagram",
+  "due": "2026-12-13T21:23:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-12-10_kaicenat_08_30s0_yt",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261210-2009/2026-12-10_kaicenat_08_30s0.mp4",
+  "text": "Kai Cenat on making his younger self proud #kaicenat #marvel #streamer #twitch #clips #shorts",
+  "title": "Kai Cenat on making his younger self proud",
+  "oben": "Kai grew up watching Marvel with his family…",
+  "ende": "What would your younger self say to you?",
+  "network": "youtube",
+  "due": "2026-12-13T18:00:00+01:00",
+  "status": "offen"
+ },
+ {
+  "id": "2026-12-10_kaicenat_01_30s0",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261210-2009/2026-12-10_kaicenat_01_30s0.mp4",
+  "text": "Kai Cenat: Marvel movies will stream on YouTube and Twitch #kaicenat #marvel #avengers #twitch #clips",
+  "title": "Kai Cenat: Marvel movies will stream on YouTube and Twitch",
+  "oben": "Kai had a huge Marvel announcement for chat…",
+  "ende": "Would you watch Marvel movies on stream?",
+  "network": "tiktok",
+  "due": "2026-12-13T20:37:00+01:00",
+  "status": "offen"
  }
 ]
