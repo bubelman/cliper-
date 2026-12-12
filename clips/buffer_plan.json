@@ -1351,6 +1351,20 @@
   "buffer_id": "6b1c41208f298016c6574203"
  },
  {
+  "id": "2026-12-12_ishowspeed_06_30s0_doppelt",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261212-1829/2026-12-12_ishowspeed_06_30s0.mp4",
+  "text": "IShowSpeed in the GTA 6 finale: \"Get him off that truck!\" #ishowspeed #gta6 #gtavi #twitch #clips",
+  "title": "IShowSpeed in the GTA 6 finale: Get him off that truck!",
+  "oben": "Speed made it to the final GTA 6 mission…",
+  "ende": "Could you beat this mission first try?",
+  "network": "tiktok",
+  "due": "2026-12-12T20:37:00+01:00",
+  "status": "loeschen",
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261212-0709/2026-12-12_ishowspeed_06_30s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b1d92cd669944ad5fecea37"
+ },
+ {
   "id": "2026-12-12_ishowspeed_06_30s0",
   "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261212-1829/2026-12-12_ishowspeed_06_30s0.mp4",
   "text": "IShowSpeed in the GTA 6 finale: \"Get him off that truck!\" #ishowspeed #gta6 #gtavi #twitch #clips",
@@ -1362,7 +1376,8 @@
   "status": "geplant",
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261212-0709/2026-12-12_ishowspeed_06_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b1d92cd669944ad5fecea37"
+  "buffer_id": null,
+  "fehler": "Buffer-ID unbekannt: Lauf 18:27 hat eingeplant, aber nicht gespeichert (Konflikt); doppelter Post wurde gelöscht"
  },
  {
   "id": "2026-12-11_kaicenat_12_30s0_yt",
