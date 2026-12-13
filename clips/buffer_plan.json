@@ -1348,7 +1348,9 @@
   "status": "geplant",
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261210-2009/2026-12-10_kaicenat_01_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b1c41208f298016c6574203"
+  "buffer_id": "6b1c41208f298016c6574203",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dg3Jyb3yU-f/"
  },
  {
   "id": "2026-12-12_ishowspeed_06_30s0_doppelt",
@@ -1404,7 +1406,9 @@
   "status": "geplant",
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261212-0709/2026-12-12_ishowspeed_04_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b1d92ce6424bceeb231436c"
+  "buffer_id": "6b1d92ce6424bceeb231436c",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dg43uxohrMX/"
  },
  {
   "id": "2026-12-10_kaicenat_07_30s0_ig",
@@ -1418,7 +1422,9 @@
   "status": "geplant",
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261210-2009/2026-12-10_kaicenat_07_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b1d92cfbc9ba00e327fea15"
+  "buffer_id": "6b1d92cfbc9ba00e327fea15",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dg5Y8aZN3zq/"
  },
  {
   "id": "2026-12-12_ishowspeed_06_30s0_ig",
@@ -1446,7 +1452,9 @@
   "status": "geplant",
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261210-2009/2026-12-10_kaicenat_08_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b1d92d1e4127730e178aed8"
+  "buffer_id": "6b1d92d1e4127730e178aed8",
+  "buffer_status": "sent",
+  "link": "https://www.youtube.com/shorts/6853IQMpY0Q"
  },
  {
   "id": "2026-12-10_kaicenat_01_30s0",
@@ -1464,68 +1472,85 @@
  },
  {
   "id": "2026-12-13_jynxzi_04_30s0_yt",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261213-0532/2026-12-13_jynxzi_04_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261213-1829/2026-12-13_jynxzi_04_30s0.mp4",
   "text": "Jynxzi can't get the pirate token anymore in Fortnite #jynxzi #fortnite #shorts #twitch #clips",
   "title": "Jynxzi can't get the pirate token anymore in Fortnite",
   "oben": "Jynxzi still opens chests hoping for one item…",
   "ende": "Which Fortnite item do you miss most?",
   "network": "youtube",
   "due": "2026-12-13T20:00:00+01:00",
-  "status": "manuell"
+  "status": "manuell",
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261213-0532/2026-12-13_jynxzi_04_30s0.mp4",
+  "veredelt": true
  },
  {
   "id": "2026-12-12_ishowspeed_20_30s1_yt",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261212-2007/2026-12-12_ishowspeed_20_30s1.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261213-1829/2026-12-12_ishowspeed_20_30s1.mp4",
   "text": "IShowSpeed gets emotional holding his own shoe #ishowspeed #speed #streamer #twitch #clips #shorts",
   "title": "IShowSpeed gets emotional holding his own shoe",
   "oben": "Speed used to stream from a bedroom in Ohio…",
   "ende": "Did you watch Speed from the start?",
   "network": "youtube",
   "due": "2026-12-14T18:00:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261212-2007/2026-12-12_ishowspeed_20_30s1.mp4",
+  "veredelt": true,
+  "buffer_id": "6b1ee4625f81751efe22d0d6"
  },
  {
   "id": "2026-12-12_ishowspeed_18_30s0",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261212-2007/2026-12-12_ishowspeed_18_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261213-1829/2026-12-12_ishowspeed_18_30s0.mp4",
   "text": "IShowSpeed reacts to Ronaldo's retirement video #ishowspeed #ronaldo #cr7 #football #twitch #clips",
   "title": "IShowSpeed reacts to Ronaldo's retirement video",
   "oben": "Ronaldo's story started in August 2003…",
   "ende": "Is Ronaldo the GOAT?",
   "network": "tiktok",
   "due": "2026-12-14T20:37:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261212-2007/2026-12-12_ishowspeed_18_30s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b1ee4625764005428942041"
  },
  {
   "id": "2026-12-11_kaicenat_03_30s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261211-0649/2026-12-11_kaicenat_03_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261213-1829/2026-12-11_kaicenat_03_30s0.mp4",
   "text": "Kai Cenat teases a secret announcement for chat #kaicenat #marvel #streamer #twitch #clips #reels",
   "title": "Kai Cenat teases a secret announcement for chat",
   "oben": "Kai was holding in a secret nobody knew…",
   "ende": "What do you think Kai announced?",
   "network": "instagram",
   "due": "2026-12-14T13:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261211-0649/2026-12-11_kaicenat_03_30s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b1ee4634e5641fbccdba8a0"
  },
  {
   "id": "2026-12-12_ishowspeed_02_20s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261212-0709/2026-12-12_ishowspeed_02_20s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261213-1829/2026-12-12_ishowspeed_02_20s0.mp4",
   "text": "IShowSpeed gets busted by a slow cop in GTA 6 #ishowspeed #gta6 #gtavi #twitch #clips #reels",
   "title": "IShowSpeed gets busted by a slow cop in GTA 6",
   "oben": "Speed called this cop way too slow…",
   "ende": "Would you have run from the cops?",
   "network": "instagram",
   "due": "2026-12-14T18:13:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261212-0709/2026-12-12_ishowspeed_02_20s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b1ee464cc218f1d97c062bc"
  },
  {
   "id": "2026-12-11_kaicenat_09_30s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261211-0649/2026-12-11_kaicenat_09_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261213-1829/2026-12-11_kaicenat_09_30s0.mp4",
   "text": "Kai Cenat shows off Thor's hammer from 2011 #kaicenat #marvel #thor #twitch #clips #reels",
   "title": "Kai Cenat shows off Thor's hammer from 2011",
   "oben": "Kai is showing chat a wall of Marvel props…",
   "ende": "Which Marvel prop would you take home?",
   "network": "instagram",
   "due": "2026-12-14T21:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261211-0649/2026-12-11_kaicenat_09_30s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b1ee465bee0e9daaef90fce"
  }
 ]
