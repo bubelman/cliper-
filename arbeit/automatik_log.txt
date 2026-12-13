@@ -2264,3 +2264,54 @@
 2026-12-13 05:32  Beste Clips: 2026-12-13_jynxzi_01_30s0.mp4 (100 P.), 2026-12-13_jynxzi_02_20s0.mp4 (76 P.), 2026-12-13_jynxzi_03_30s0.mp4 (73 P.), 2026-12-13_jynxzi_04_30s0.mp4 (68 P.), 2026-12-13_jynxzi_05_25s1.mp4 (67 P.), 2026-12-13_jynxzi_06_30s0.mp4 (67 P.), 2026-12-13_jynxzi_07_30s0.mp4 (66 P.), 2026-12-13_jynxzi_08_30s1.mp4 (65 P.), 2026-12-13_jynxzi_09_30s0.mp4 (63 P.), 2026-12-13_jynxzi_10_30s0.mp4 (63 P.)
 2026-12-13 05:32  10 Clips fertig. Lade für TikTok hoch ...
 2026-12-13 05:32  Fertig. Claude plant die Clips am Abend ein.
+2026-12-13 19:01  jynxzi: 14 neue Top-Clips (7d)
+2026-12-13 19:02    Top-Clip 1: 596 Aufrufe – Okayy Jynxzi
+2026-12-13 19:02    Top-Clip 2: 508 Aufrufe – SRI LANKA AGAIN
+2026-12-13 19:02    Top-Clip 3: 458 Aufrufe – jynxi
+2026-12-13 19:02    Top-Clip 4: 457 Aufrufe – hivise troll
+2026-12-13 19:03    Top-Clip 5: 385 Aufrufe – ,
+2026-12-13 19:03    Top-Clip 6: 377 Aufrufe – Jynxzi read my comment!!!
+2026-12-13 19:03    Top-Clip 7: 366 Aufrufe – .
+2026-12-13 19:03    Top-Clip 8: 360 Aufrufe – 1.2 mil
+2026-12-13 19:04    Top-Clip 9: 329 Aufrufe – crashout 😭🥀
+2026-12-13 19:04    Top-Clip 10: 313 Aufrufe – jynxzi watching football
+2026-12-13 19:04    Top-Clip 11: 305 Aufrufe – 3
+2026-12-13 19:04    Top-Clip 12: 294 Aufrufe – First reaction to Post Malone
+2026-12-13 19:05    Top-Clip 13: 287 Aufrufe – sad
+2026-12-13 19:06    Top-Clip 14: 287 Aufrufe – 6 bishops
+2026-12-13 19:06  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-13 19:07    Gesicht bei 0.16/0.34 bewegt sich nicht (3.6) -> kein echtes Gesicht
+2026-12-13 19:07    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-13 19:07    Gesicht bei 0.78/0.38 bewegt sich nicht (0.1) -> kein echtes Gesicht
+2026-12-13 19:07    Clip 2: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-13 19:07    Clip 3: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-13 19:07    Clip 4: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-13 19:07    Clip 5: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-13 19:08    Clip 6: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-13 19:08    Clip 7: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-13 19:08    Gesicht bei 0.55/0.30 bewegt sich nicht (0.1) -> kein echtes Gesicht
+2026-12-13 19:08    Gesicht bei 0.50/0.30 bewegt sich nicht (0.0) -> kein echtes Gesicht
+2026-12-13 19:08    Clip 8: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-13 19:08    Clip 9: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-13 19:09    Clip 10: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-13 19:09    Clip 11: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-13 19:09    Clip 12: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-13 19:10    Clip 13: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-13 19:10    Gesicht bei 0.63/0.72 bewegt sich nicht (0.8) -> kein echtes Gesicht
+2026-12-13 19:10    Gesicht bei 0.79/0.52 bewegt sich nicht (1.4) -> kein echtes Gesicht
+2026-12-13 19:10    Clip 14: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-13 19:10    2026-12-13_jynxzi_12_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 5.3-13.7 s, 0 Pausen raus, 8.5 s
+2026-12-13 19:11    2026-12-13_jynxzi_13_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 3.8-15.3 s, 0 Pausen raus, 11.5 s
+2026-12-13 19:11    2026-12-13_jynxzi_14_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 4.4-29.6 s, 2 Pausen raus, 23.0 s
+2026-12-13 19:12    2026-12-13_jynxzi_15_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 23.8-54.3 s, 0 Pausen raus, 30.5 s
+2026-12-13 19:12    2026-12-13_jynxzi_16_25s1.mp4: Variante 25s, 1s vor Höhepunkt, Schnitt 4.3-8.9 s, 0 Pausen raus, 4.7 s
+2026-12-13 19:12    2026-12-13_jynxzi_17.mp4: leiser Anfang -> startet 0.5 s später beim lauten Moment
+2026-12-13 19:12    2026-12-13_jynxzi_17_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 16.0-30.0 s, 1 Pausen raus, 12.8 s
+2026-12-13 19:12    2026-12-13_jynxzi_19.mp4: ruhiger Schluss -> endet 2.3 s früher
+2026-12-13 19:13    2026-12-13_jynxzi_19_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 14.9-27.5 s, 0 Pausen raus, 12.6 s
+2026-12-13 19:13    2026-12-13_jynxzi_20_30s1.mp4: Variante 30s, 1s vor Höhepunkt, Schnitt 11.9-29.6 s, 1 Pausen raus, 16.8 s
+2026-12-13 19:13    2026-12-13_jynxzi_21_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 25.3-54.5 s, 5 Pausen raus, 26.0 s
+2026-12-13 19:14    2026-12-13_jynxzi_22_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 15.0-45.0 s, 0 Pausen raus, 30.0 s
+2026-12-13 19:14  Beste Clips: 2026-12-13_jynxzi_12_30s0.mp4 (94 P.), 2026-12-13_jynxzi_13_20s0.mp4 (91 P.), 2026-12-13_jynxzi_14_30s0.mp4 (91 P.), 2026-12-13_jynxzi_15_30s0.mp4 (86 P.), 2026-12-13_jynxzi_16_25s1.mp4 (85 P.), 2026-12-13_jynxzi_17_30s0.mp4 (85 P.), 2026-12-13_jynxzi_19_30s0.mp4 (82 P.), 2026-12-13_jynxzi_20_30s1.mp4 (81 P.), 2026-12-13_jynxzi_21_30s0.mp4 (80 P.), 2026-12-13_jynxzi_22_30s0.mp4 (80 P.)
+2026-12-13 19:14  10 Clips fertig. Lade für TikTok hoch ...
+2026-12-13 19:14  Fertig. Claude plant die Clips am Abend ein.
