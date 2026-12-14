@@ -7,7 +7,7 @@ Deshalb bekommt jeder Clip vor dem Posten eine eigene Einordnung:
 Die Texte schreibt der tägliche Task in clips/buffer_plan.json. Dieses Skript brennt sie ein,
 lädt das Ergebnis als GitHub-Release hoch und ersetzt die url (Original bleibt in url_original).
 """
-import json, os, re, subprocess, sys, time, unicodedata, urllib.request
+import array, json, os, re, subprocess, sys, time, unicodedata, urllib.request
 from pathlib import Path
 
 PLAN = Path(__file__).parent / "clips" / "buffer_plan.json"
@@ -60,18 +60,58 @@ def dauer(datei):
     return float(r.stdout.strip() or 0)
 
 
-def brenne(quelle, ziel, oben, ende):
+TEASER_SEK = 1.4   # 14.12. (Levin: „mehr als 1000 Views“): Clip startet mit dem Höhepunkt
+
+
+def lautester_moment(datei, fenster=0.5):
+    """Sekunde mit dem lautesten Ton (gleitendes Fenster), ohne numpy."""
+    r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(datei), "-ac", "1", "-ar", "8000",
+                        "-f", "s16le", "-"], capture_output=True)
+    a = array.array("h", r.stdout)
+    if not a:
+        return None
+    schritt = 800                       # 0,1 s
+    energie = [sum(x * x for x in a[i:i + schritt:4]) for i in range(0, len(a), schritt)]
+    n = max(1, int(fenster * 10))
+    best, best_i = -1, 0
+    for i in range(len(energie) - n):
+        e = sum(energie[i:i + n])
+        if e > best:
+            best, best_i = e, i
+    return (best_i + n / 2) / 10.0
+
+
+def brenne(quelle, ziel, oben, ende, teaser=True):
     d = dauer(quelle)
     filter_ = []
+    # Teaser: lautester Moment kurz vorweg, wenn er nicht ohnehin am Anfang liegt
+    t_von = None
+    if teaser and d >= 12:
+        spitze = lautester_moment(quelle)
+        if spitze is not None and spitze >= 3.5:
+            t_von = max(0.0, min(spitze - 0.9, d - TEASER_SEK))
+    if t_von is not None:
+        d += TEASER_SEK
     if oben:
         filter_ += text_filter(oben, 0, min(OBEN_SEK, d))
     if ende and d > OBEN_SEK + ENDE_SEK:
         filter_ += text_filter(ende, d - ENDE_SEK, d + 1)
-    if not filter_:
+    if not filter_ and t_von is None:
         return False
-    r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(quelle), "-vf", ",".join(filter_),
-                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "copy",
+    if t_von is None:
+        befehl = ["-vf", ",".join(filter_), "-c:a", "copy"]
+    else:
+        t_bis = t_von + TEASER_SEK
+        text = ("," + ",".join(filter_)) if filter_ else ""
+        fc = (f"[0:v]trim={t_von:.2f}:{t_bis:.2f},setpts=PTS-STARTPTS[tv];"
+              f"[0:a]atrim={t_von:.2f}:{t_bis:.2f},asetpts=PTS-STARTPTS[ta];"
+              "[0:v]setpts=PTS-STARTPTS[gv];[0:a]asetpts=PTS-STARTPTS[ga];"
+              f"[tv][ta][gv][ga]concat=n=2:v=1:a=1[v0][a];[v0]null{text}[v]")
+        befehl = ["-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:a", "aac", "-b:a", "160k"]
+    r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(quelle), *befehl,
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                         "-movflags", "+faststart", str(ziel)])
+    brenne.teaser = t_von is not None
     return r.returncode == 0 and ziel.exists() and ziel.stat().st_size > 50000
 
 
@@ -93,8 +133,9 @@ def main():
         quelle, ziel = ARBEIT / ("q_" + name), ARBEIT / name
         try:
             urllib.request.urlretrieve(p["url"], quelle)
-            if not brenne(quelle, ziel, p.get("oben", ""), p.get("ende", "")):
+            if not brenne(quelle, ziel, p.get("oben", ""), p.get("ende", ""), p.get("teaser", True) is not False):
                 raise RuntimeError("ffmpeg fehlgeschlagen")
+            p["teaser"] = bool(getattr(brenne, "teaser", False))
             r = subprocess.run(["gh", "release", "upload", tag, str(ziel), "--clobber", "-R", repo],
                                capture_output=True, text=True)
             if r.returncode != 0:
