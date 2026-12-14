@@ -1669,6 +1669,10 @@ def baue_filter(einst, srt=None, quelle=None):
 
     teile = [kette]
 
+    # 14.12.: Clipper-Tutorials (u. a. „How to Go Viral Clipping Streamers“): Twitch-Bild
+    # nachschärfen und Farben kräftiger machen - wirkt auf dem Handy klarer.
+    if einst.get("schaerfen"):
+        teile.append("unsharp=5:5:0.8:5:5:0.0")
     if abs(hell) > 0.001 or abs(kontr - 1) > 0.001 or abs(satt - 1) > 0.001:
         teile.append(f"eq=brightness={hell:.3f}:contrast={kontr:.3f}:"
                      f"saturation={satt:.3f}")

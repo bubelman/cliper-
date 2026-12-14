@@ -398,7 +398,7 @@ def bearbeite_clips(wc, irl=False):
         if not master.exists():
             continue
         bild = analysiere_bild(wc, master)
-        einst = {"untertitel": UNTERTITEL}
+        einst = {"untertitel": UNTERTITEL, "schaerfen": True, "saettigung": 1.2}   # 14.12.: Tutorials
         qb, qh = wc.masse_von(master)
         if bild["facecam"]:     # 01.12.: auch bei „irl“-Kanälen, wenn sie mit Facecam spielen
             mx, my, mw, mh = bild["facecam"]
