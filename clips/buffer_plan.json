@@ -1438,7 +1438,9 @@
   "status": "geplant",
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261212-0709/2026-12-12_ishowspeed_06_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b1d92d0f30f22d706e049f0"
+  "buffer_id": "6b1d92d0f30f22d706e049f0",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dg5uoTUhswK/"
  },
  {
   "id": "2026-12-10_kaicenat_08_30s0_yt",
@@ -1468,7 +1470,9 @@
   "status": "geplant",
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261210-2009/2026-12-10_kaicenat_01_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b1d92d2bc9ba00e327fea17"
+  "buffer_id": "6b1d92d2bc9ba00e327fea17",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@fastclips122121233456/video/7718874967265299745"
  },
  {
   "id": "2026-12-13_jynxzi_04_30s0_yt",
@@ -1495,7 +1499,9 @@
   "status": "geplant",
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261212-2007/2026-12-12_ishowspeed_20_30s1.mp4",
   "veredelt": true,
-  "buffer_id": "6b1ee4625f81751efe22d0d6"
+  "buffer_id": "6b1ee4625f81751efe22d0d6",
+  "buffer_status": "sent",
+  "link": "https://www.youtube.com/shorts/0Yrui9yKCDo"
  },
  {
   "id": "2026-12-12_ishowspeed_18_30s0",
@@ -1523,7 +1529,9 @@
   "status": "geplant",
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261211-0649/2026-12-11_kaicenat_03_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b1ee4634e5641fbccdba8a0"
+  "buffer_id": "6b1ee4634e5641fbccdba8a0",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dg7ccuyh1PI/"
  },
  {
   "id": "2026-12-12_ishowspeed_02_20s0_ig",
@@ -1537,7 +1545,9 @@
   "status": "geplant",
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261212-0709/2026-12-12_ishowspeed_02_20s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b1ee464cc218f1d97c062bc"
+  "buffer_id": "6b1ee464cc218f1d97c062bc",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dg7-bkGBTNB/"
  },
  {
   "id": "2026-12-11_kaicenat_09_30s0_ig",
@@ -1555,46 +1565,62 @@
  },
  {
   "id": "2026-12-14_kaicenat_17_25s1_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261214-1818/2026-12-14_kaicenat_17_25s1.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261214-1828/2026-12-14_kaicenat_17_25s1.mp4",
   "text": "Kai Cenat tries to get the whole Avengers cast's attention #kaicenat #marvel #avengers #twitch #clips #reels",
   "title": "Kai Cenat tries to get the whole Avengers cast's attention",
   "oben": "Kai got the entire Avengers cast in one room…",
   "ende": "Would you be starstruck in Kai's seat?",
   "network": "instagram",
   "due": "2026-12-15T13:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "teaser": true,
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261214-1818/2026-12-14_kaicenat_17_25s1.mp4",
+  "veredelt": true,
+  "buffer_id": "6b2035b0ad294b6f795b2973"
  },
  {
   "id": "2026-12-14_kaicenat_15_30s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261214-1818/2026-12-14_kaicenat_15_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261214-1828/2026-12-14_kaicenat_15_30s0.mp4",
   "text": "Kai Cenat asks Anthony Mackie for his favorite self-meme #kaicenat #anthonymackie #marvel #twitch #clips #reels",
   "title": "Kai Cenat asks Anthony Mackie for his favorite self-meme",
   "oben": "Kai showed Anthony Mackie all his own memes…",
   "ende": "Which Anthony Mackie meme is the best?",
   "network": "instagram",
   "due": "2026-12-15T18:13:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "teaser": false,
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261214-1818/2026-12-14_kaicenat_15_30s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b2035b65c4880fc6d76bdeb"
  },
  {
   "id": "2026-12-14_kaicenat_20_30s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261214-1818/2026-12-14_kaicenat_20_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261214-1828/2026-12-14_kaicenat_20_30s0.mp4",
   "text": "Letitia Wright, Wyatt Russell & Kathryn Newton join Kai #kaicenat #marvel #letitiawright #twitch #clips #reels",
   "title": "Letitia Wright, Wyatt Russell & Kathryn Newton join Kai",
   "oben": "One Marvel star on Kai's stream has no internet…",
   "ende": "Could you live without internet?",
   "network": "instagram",
   "due": "2026-12-15T21:23:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "teaser": false,
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261214-1818/2026-12-14_kaicenat_20_30s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b2035bc735da77d78534d15"
  },
  {
   "id": "2026-12-14_kaicenat_21_30s1",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261214-1818/2026-12-14_kaicenat_21_30s1.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261214-1828/2026-12-14_kaicenat_21_30s1.mp4",
   "text": "Kai Cenat panics as RDJ clicks on his stream PC #kaicenat #robertdowneyjr #marvel #twitch #clips",
   "title": "Kai Cenat panics as RDJ clicks on his stream PC",
   "oben": "Kai let Robert Downey Jr. near his stream setup…",
   "ende": "Would you let RDJ touch your setup?",
   "network": "tiktok",
   "due": "2026-12-15T20:37:00+01:00",
-  "status": "offen"
+  "status": "geplant",
+  "teaser": true,
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261214-1818/2026-12-14_kaicenat_21_30s1.mp4",
+  "veredelt": true,
+  "buffer_id": "6b2035bf735da77d78534ef4"
  }
 ]
