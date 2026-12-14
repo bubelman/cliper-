@@ -337,6 +337,13 @@ def analysiere_bild(wc, video, proben=14):
     if not gelesen:
         return ergebnis
     # Facecam = kleines Gesicht, das in den meisten Bildern an derselben Stelle ist
+    # 14.12.: IRL-Szenen (z. B. Kai mit dem Marvel-Cast) haben viele Leute, die still an
+    # derselben Stelle sitzen - das sind keine Facecams. Eine echte Facecam-Einblendung
+    # gibt es höchstens zweimal, und sie liegt am Rand, nicht mitten im Bild.
+    feste = [z for z in zellen.values() if len(z) >= gelesen * 0.5]
+    if len(feste) >= 3:
+        log(f"  {len(feste)} feste Gesichter -> Kamera-Szene, keine Facecam")
+        zellen = {}
     if zellen:
         # 28.11.: Comic-/gezeichnete Köpfe (Kanal-Banner, chess.com-Coach) stehen still.
         # Ein echtes Gesicht bewegt sich zwischen den Proben - sonst ist es keine Facecam.
@@ -344,6 +351,9 @@ def analysiere_bild(wc, video, proben=14):
             if len(beste) < gelesen * 0.5:
                 break
             box = tuple(st.median(b[k] for b in beste) for k in range(4))
+            if 0.3 < box[0] < 0.7 and 0.3 < box[1] < 0.7:
+                log(f"  Gesicht bei {box[0]:.2f}/{box[1]:.2f} liegt mitten im Bild -> keine Facecam")
+                continue
             bewegung = bewegt_sich(graue, box)
             if bewegung >= 5.0:
                 if ergebnis["facecam"] is None:
