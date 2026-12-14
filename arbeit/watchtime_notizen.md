@@ -70,3 +70,4 @@
 - Kernaussagen: Retention-Kurve ist das wichtigste Signal; Zuschauer wischen auf Autopilot – die erste Sekunde muss einen offenen Loop aufmachen; Kontext oben klein im sicheren Bereich; Pausen raus; IRL: Bild auf die sprechende Person; nachschärfen + Sättigung.
 - Eingebaut: (1) IRL ohne falsche Facecam (auto.py), (2) unsharp + Sättigung 1.2 (webclipper.py), (3) TEASER in veredeln.py: Clip startet mit 1,4 s vom lautesten Moment (Feld "teaser": true/false in buffer_plan.json).
 - Auswerten: Clips mit teaser=true gegen ältere veredelte Clips ohne Teaser (Hängen geblieben %, Ø angeschaut, Views). Bei klar schlechteren Werten nach 5+ Clips: in neuen Einträgen "teaser": false setzen.
+- (4) Punch-In in veredeln.py: Zoom 1,12x im Teaser und ca. 1,3 s am Höhepunkt (14.12.).

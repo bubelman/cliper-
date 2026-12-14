@@ -86,8 +86,8 @@ def brenne(quelle, ziel, oben, ende, teaser=True):
     filter_ = []
     # Teaser: lautester Moment kurz vorweg, wenn er nicht ohnehin am Anfang liegt
     t_von = None
+    spitze = lautester_moment(quelle) if d >= 12 else None
     if teaser and d >= 12:
-        spitze = lautester_moment(quelle)
         if spitze is not None and spitze >= 3.5:
             t_von = max(0.0, min(spitze - 0.9, d - TEASER_SEK))
     if t_von is not None:
@@ -98,15 +98,28 @@ def brenne(quelle, ziel, oben, ende, teaser=True):
         filter_ += text_filter(ende, d - ENDE_SEK, d + 1)
     if not filter_ and t_von is None:
         return False
+    # Punch-In (14.12., Tutorials): kurzer Zoom 1,12x auf den Höhepunkt (und im Teaser)
+    zooms = []
+    if spitze is not None:
+        versatz = TEASER_SEK if t_von is not None else 0.0
+        zooms.append((spitze + versatz - 0.3, spitze + versatz + 1.0))
+        if t_von is not None:
+            zooms.append((0.0, TEASER_SEK))
+    zoom = ""
+    if zooms:
+        an = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in zooms)
+        zoom = (";[vz]split[za][zb];[zb]crop=iw/1.12:ih/1.12,scale=1080:1920,setsar=1[zc];"
+                f"[za]scale=1080:1920,setsar=1[zd];[zd][zc]overlay=0:0:enable='{an}'[vt]")
+    text = ("," + ",".join(filter_)) if filter_ else ""
     if t_von is None:
-        befehl = ["-vf", ",".join(filter_), "-c:a", "copy"]
+        fc = f"[0:v]null[vz]{zoom if zoom else ';[vz]null[vt]'};[vt]null{text}[v]"
+        befehl = ["-filter_complex", fc, "-map", "[v]", "-map", "0:a", "-c:a", "copy"]
     else:
         t_bis = t_von + TEASER_SEK
-        text = ("," + ",".join(filter_)) if filter_ else ""
         fc = (f"[0:v]trim={t_von:.2f}:{t_bis:.2f},setpts=PTS-STARTPTS[tv];"
               f"[0:a]atrim={t_von:.2f}:{t_bis:.2f},asetpts=PTS-STARTPTS[ta];"
               "[0:v]setpts=PTS-STARTPTS[gv];[0:a]asetpts=PTS-STARTPTS[ga];"
-              f"[tv][ta][gv][ga]concat=n=2:v=1:a=1[v0][a];[v0]null{text}[v]")
+              f"[tv][ta][gv][ga]concat=n=2:v=1:a=1[vz][a]{zoom};[vt]null{text}[v]")
         befehl = ["-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:a", "aac", "-b:a", "160k"]
     r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(quelle), *befehl,
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
