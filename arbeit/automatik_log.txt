@@ -2476,3 +2476,45 @@
 2026-12-14 21:19  Beste Clips: 2026-12-14_ishowspeed_03_30s0.mp4 (69 P.), 2026-12-14_ishowspeed_04_20s0.mp4 (63 P.), 2026-12-14_ishowspeed_05_30s0.mp4 (63 P.), 2026-12-14_ishowspeed_06_30s0.mp4 (62 P.), 2026-12-14_ishowspeed_07_25s1.mp4 (62 P.), 2026-12-14_ishowspeed_08_30s0.mp4 (62 P.), 2026-12-14_ishowspeed_09_30s0.mp4 (62 P.), 2026-12-14_ishowspeed_10_30s1.mp4 (62 P.), 2026-12-14_ishowspeed_11_30s0.mp4 (62 P.), 2026-12-14_ishowspeed_13_30s0.mp4 (62 P.)
 2026-12-14 21:19  10 Clips fertig. Lade für TikTok hoch ...
 2026-12-14 21:19  Fertig. Claude plant die Clips am Abend ein.
+2026-12-15 10:49  ishowspeed: 4 neue Top-Clips (7d)
+2026-12-15 10:49  jynxzi: 11 neue Top-Clips (7d)
+2026-12-15 10:50    Top-Clip 1: 2465 Aufrufe – adhd.2
+2026-12-15 10:51    Top-Clip 2: 950 Aufrufe – win
+2026-12-15 10:52    Top-Clip 3: 738 Aufrufe – hivise
+2026-12-15 10:53    Top-Clip 4: 425 Aufrufe – 😭
+2026-12-15 10:53    Top-Clip 5: 409 Aufrufe – hahaha
+2026-12-15 10:53    Top-Clip 6: 403 Aufrufe – LMFAOAOAOAO
+2026-12-15 10:54    Top-Clip 7: 387 Aufrufe – jynxzi reaction to levy vs his bot
+2026-12-15 10:54    Top-Clip 8: 335 Aufrufe – yo wtf is jynxi in
+2026-12-15 10:54    Top-Clip 9: 323 Aufrufe – Jynxzi lets out his Inner Nich Eh 30
+2026-12-15 10:55    Top-Clip 10: 313 Aufrufe – fornite
+2026-12-15 10:55    Top-Clip 11: 291 Aufrufe – SLAMMED
+2026-12-15 10:55  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-15 10:55    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-15 10:55    Clip 2: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-15 10:56    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-15 10:56    Clip 4: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-15 10:57    Clip 5: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-15 10:58    Clip 6: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-15 10:58    3 feste Gesichter -> Kamera-Szene, keine Facecam
+2026-12-15 10:58    Clip 7: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-15 10:59    Clip 8: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-15 10:59    Clip 9: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-15 10:59    Clip 10: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-15 11:00    Clip 11: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-15 11:00    2026-12-15_jynxzi_01.mp4: leiser Anfang -> startet 1.6 s später beim lauten Moment
+2026-12-15 11:00    2026-12-15_jynxzi_01_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 5.2-13.8 s, 0 Pausen raus, 8.6 s
+2026-12-15 11:01    2026-12-15_jynxzi_02.mp4: ruhiger Schluss -> endet 3.2 s früher
+2026-12-15 11:01    2026-12-15_jynxzi_02_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 5.4-23.3 s, 0 Pausen raus, 17.9 s
+2026-12-15 11:01    2026-12-15_jynxzi_03_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 13.3-29.8 s, 0 Pausen raus, 16.5 s
+2026-12-15 11:01    2026-12-15_jynxzi_04.mp4: ruhiger Schluss -> endet 3.2 s früher
+2026-12-15 11:02    2026-12-15_jynxzi_04_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 4.1-26.4 s, 0 Pausen raus, 22.3 s
+2026-12-15 11:02    2026-12-15_jynxzi_05_25s1.mp4: Variante 25s, 1s vor Höhepunkt, Schnitt 3.0-27.4 s, 4 Pausen raus, 20.7 s
+2026-12-15 11:03    2026-12-15_jynxzi_06_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 2.7-12.2 s, 0 Pausen raus, 9.4 s
+2026-12-15 11:03    2026-12-15_jynxzi_07_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 28.6-59.5 s, 5 Pausen raus, 26.6 s
+2026-12-15 11:03    2026-12-15_jynxzi_08_30s1.mp4: Variante 30s, 1s vor Höhepunkt, Schnitt 9.7-30.0 s, 1 Pausen raus, 19.4 s
+2026-12-15 11:04    2026-12-15_jynxzi_10_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 15.2-29.7 s, 2 Pausen raus, 12.5 s
+2026-12-15 11:04    2026-12-15_jynxzi_09_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 3.8-5.0 s, 0 Pausen raus, 1.2 s
+2026-12-15 11:04  Beste Clips: 2026-12-15_jynxzi_01_30s0.mp4 (100 P.), 2026-12-15_jynxzi_02_20s0.mp4 (75 P.), 2026-12-15_jynxzi_03_30s0.mp4 (72 P.), 2026-12-15_jynxzi_04_30s0.mp4 (67 P.), 2026-12-15_jynxzi_05_25s1.mp4 (67 P.), 2026-12-15_jynxzi_06_30s0.mp4 (67 P.), 2026-12-15_jynxzi_07_30s0.mp4 (66 P.), 2026-12-15_jynxzi_08_30s1.mp4 (65 P.), 2026-12-15_jynxzi_10_30s0.mp4 (65 P.), 2026-12-15_jynxzi_09_30s0.mp4 (65 P.)
+2026-12-15 11:04  10 Clips fertig. Lade für TikTok hoch ...
+2026-12-15 11:04  Fertig. Claude plant die Clips am Abend ein.
