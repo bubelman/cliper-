@@ -1515,7 +1515,9 @@
   "status": "geplant",
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261212-2007/2026-12-12_ishowspeed_18_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b1ee4625764005428942041"
+  "buffer_id": "6b1ee4625764005428942041",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@fastclips122121233456/video/7719246062766148897"
  },
  {
   "id": "2026-12-11_kaicenat_03_30s0_ig",
@@ -1561,7 +1563,9 @@
   "status": "geplant",
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261211-0649/2026-12-11_kaicenat_09_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b1ee465bee0e9daaef90fce"
+  "buffer_id": "6b1ee465bee0e9daaef90fce",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dg8TZ6TBf92/"
  },
  {
   "id": "2026-12-14_kaicenat_17_25s1_ig",
@@ -1625,13 +1629,16 @@
  },
  {
   "id": "2026-12-14_kaicenat_15_30s0_yt",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261214-1818/2026-12-14_kaicenat_15_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261215-1046/2026-12-14_kaicenat_15_30s0.mp4",
   "text": "Kai Cenat shows Anthony Mackie a pile of his own memes #kaicenat #anthonymackie #marvel #captainamerica #shorts #twitch #clips",
   "title": "Kai Cenat shows Anthony Mackie a pile of his own memes",
   "oben": "Kai brought Anthony Mackie a stack of his own memes…",
   "ende": "Which Anthony Mackie meme is your favorite?",
   "network": "youtube",
   "due": "2026-12-15T12:00:00+01:00",
-  "status": "manuell"
+  "status": "manuell",
+  "teaser": false,
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261214-1818/2026-12-14_kaicenat_15_30s0.mp4",
+  "veredelt": true
  }
 ]
