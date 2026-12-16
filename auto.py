@@ -34,7 +34,7 @@ VORSCHAU = HIER / "clips" / "vorschau.json"
 # nur wenn es zu wenige gibt, wie bisher aus dem VOD.
 TOPCLIPS = True
 TOPCLIPS_ZEITRAUM = "7d"     # 24hr, 7d, 30d
-TOPCLIPS_MIN = 5             # so viele neue Top-Clips braucht ein Kanal, sonst VOD
+TOPCLIPS_MIN = 1             # 16.12.: kein VOD mehr als Ersatz (Levin 02.12.: nur neue Top-Clips)
 TOPCLIPS_MAX_SEK = 70        # längere Clips überspringen
 
 
@@ -875,8 +875,13 @@ def main():
                 erledigt.extend(c["quelle"] for c in clips)
                 break
 
+    # 16.12.: Levin will nur neue Top-Clips, nie VOD-Clips. VOD nur noch bei Sonderauftrag
+    # mit "suche" oder "vod" (ein VOD-Lauf dauerte 16.12. über 45 Minuten und war nutzlos).
+    nur_top = TOPCLIPS and not (auftrag and (auftrag.get("suche") or auftrag.get("vod")))
+    if nur_top and not ziel:
+        log("Keine neuen Top-Clips - kein VOD-Ersatz, Lauf endet")
     # Kandidaten der Reihe nach probieren: klappt ein Video nicht, nimm das nächste
-    for zeile in ([] if ziel else liste):
+    for zeile in ([] if (ziel or nur_top) else liste):
         teile = zeile.split()
         kanal = teile[0]
         try:
