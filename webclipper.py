@@ -1662,7 +1662,14 @@ def baue_filter(einst, srt=None, quelle=None):
         balken_unten = H - (py + ch)
 
         kette = f"scale={bw}:{bh}"
-        if cw != bw or ch != bh:
+        spur = einst.get("sprecher_x")
+        if spur and bw >= W:
+            # 16.12.: Ausschnitt springt auf die Person, die gerade spricht
+            ausdruck = str(int(round(min(max(0, spur[0][1]), bw - W))))
+            for (t0, x0) in spur[1:]:
+                ausdruck = f"if(gte(t,{t0:.2f}),{int(round(min(max(0, x0), bw - W)))},{ausdruck})"
+            kette += f",crop={cw}:{ch}:'{ausdruck}':{cy}"
+        elif cw != bw or ch != bh:
             kette += f",crop={cw}:{ch}:{cx}:{cy}"
         if cw != W or ch != H:
             kette += f",pad={W}:{H}:{px}:{py}:color=black"

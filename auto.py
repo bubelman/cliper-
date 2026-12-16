@@ -371,6 +371,96 @@ def analysiere_bild(wc, video, proben=14):
     return ergebnis
 
 
+def sprecher_spur(wc, video, schritt=0.25):
+    """16.12. Levin: „immer die Person zeigen, die spricht“.
+    Tastet das Video alle 0,25 s ab, sucht große Gesichter und misst, wie stark sich der
+    Mund-Bereich (untere Gesichtshälfte) bewegt, während Ton zu hören ist. Ergebnis: Liste
+    (startsekunde, x-Mitte 0..1) - wer gerade spricht. None, wenn es nur eine Person gibt."""
+    import numpy as np
+    cv2 = wc.cv2 if hasattr(wc, "cv2") else __import__("cv2")
+    cap = cv2.VideoCapture(str(video))
+    fps = cap.get(cv2.CAP_PROP_FPS) or 30
+    n = int(cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0)
+    if n <= 0:
+        return None
+    dauer_s = n / fps
+    # Lautstärke je Abschnitt (Sprechen nur zählen, wenn Ton da ist)
+    r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(video), "-ac", "1", "-ar", "8000",
+                        "-f", "s16le", "-"], capture_output=True)
+    ton = np.frombuffer(r.stdout, dtype=np.int16).astype(np.float32)
+    proben = []          # (t, [(x_mitte, mundbewegung, breite)])
+    vorher = None
+    jedes = max(1, int(round(fps * schritt)))
+    for idx in range(n):
+        if idx % jedes:
+            if not cap.grab():
+                break
+            continue
+        ok, bild = cap.read()
+        if not ok:
+            break
+        t = idx / fps
+        h, w = bild.shape[:2]
+        f = 640 / w
+        klein = cv2.resize(bild, (640, int(h * f)))
+        grau = cv2.cvtColor(klein, cv2.COLOR_BGR2GRAY)
+        boxen = [b for b in finde_gesichter(cv2, None, klein) if b[2] >= 640 * 0.035]
+        eintraege = []
+        for (x, y, bw_, bh_) in boxen:
+            y0, y1 = int(y + bh_ * 0.55), int(min(grau.shape[0], y + bh_ * 1.05))
+            x0, x1 = int(max(0, x + bw_ * 0.2)), int(min(640, x + bw_ * 0.8))
+            bewegung = 0.0
+            if vorher is not None and y1 - y0 > 3 and x1 - x0 > 3:
+                bewegung = float(np.abs(grau[y0:y1, x0:x1].astype(np.int16)
+                                        - vorher[y0:y1, x0:x1].astype(np.int16)).mean())
+            eintraege.append(((x + bw_ / 2) / 640, bewegung, bw_ / 640))
+        a, b = int(t * 8000), int((t + schritt) * 8000)
+        laut = float(np.sqrt(np.mean(ton[a:b] ** 2))) if b <= len(ton) and b > a else 0.0
+        proben.append((t, eintraege, laut))
+        vorher = grau
+    cap.release()
+    if not proben:
+        return None
+    # Personen = Gruppen von Gesichtern an ähnlicher x-Stelle, die oft vorkommen
+    alle = sorted(e[0] for _, es, _ in proben for e in es)
+    gruppen = []
+    for x in alle:
+        if gruppen and x - gruppen[-1][-1] < 0.08:
+            gruppen[-1].append(x)
+        else:
+            gruppen.append([x])
+    personen = [sum(g) / len(g) for g in gruppen if len(g) >= len(proben) * 0.2]
+    if len(personen) < 2:
+        return None
+    ruhe = sorted(l for _, _, l in proben)[len(proben) // 3]   # Grundrauschen
+    # je Sekunde: Mundbewegung je Person aufsummieren (nur wenn lauter als Grundrauschen)
+    sek = int(dauer_s) + 1
+    punkte = [[0.0] * len(personen) for _ in range(sek)]
+    for t, es, laut in proben:
+        if laut <= ruhe * 1.3:
+            continue
+        for x, bew, _ in es:
+            i = min(range(len(personen)), key=lambda k: abs(personen[k] - x))
+            if abs(personen[i] - x) < 0.1:
+                punkte[int(t)][i] += bew
+    # glätten: Sprecher wechselt erst, wenn der andere 2 s lang klar vorne liegt
+    spur, aktuell, seit = [], None, -99
+    for s_ in range(sek):
+        fenster = [sum(punkte[j][k] for j in range(s_, min(sek, s_ + 2))) for k in range(len(personen))]
+        best = max(range(len(personen)), key=lambda k: fenster[k])
+        if aktuell is None:
+            if fenster[best] > 0:
+                aktuell, seit = best, s_
+                spur.append((0.0, personen[best]))
+            continue
+        if best != aktuell and fenster[best] > fenster[aktuell] * 1.5 and s_ - seit >= 2:
+            aktuell, seit = best, s_
+            spur.append((float(s_), personen[best]))
+    if len(spur) < 2:
+        return None
+    return spur
+
+
 def ausschnitt(box, qb, qh, h_ziel, b_ziel=1080):
     """Bereich um ein Gesicht im Seitenverhältnis b_ziel x h_ziel, Gesicht möglichst mittig."""
     mx, my, mw, mh = box
@@ -443,6 +533,14 @@ def bearbeite_clips(wc, irl=False):
             if spiel > 1:
                 cx = min(max(0.0, wert * bw - 540), bw - 1080)
                 einst["versatz_x"] = max(-1.0, min(1.0, 1 - cx / spiel))
+                try:
+                    spur = sprecher_spur(wc, master)
+                except Exception as fehler:
+                    log(f"  Clip {nr}: Sprecher-Erkennung fehlgeschlagen ({fehler})")
+                    spur = None
+                if spur:
+                    einst["sprecher_x"] = [(t0, min(max(0.0, x0 * bw - 540), bw - 1080)) for t0, x0 in spur]
+                    log(f"  Clip {nr}: Sprecher-Wechsel bei " + ", ".join(f"{t0:.0f}s" for t0, _ in spur[1:]))
             log(f"  Clip {nr}: Kamera-Stream -> Ausschnitt aufs Gesicht")
         else:
             log(f"  Clip {nr}: kein Gesicht -> wird aussortiert")
