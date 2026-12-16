@@ -2620,3 +2620,21 @@
 2026-12-16 17:37  Sonderauftrag: {'kanal': 'kaicenat irl'}
 2026-12-16 17:37  kaicenat: 3 neue Top-Clips (7d)
 2026-12-16 17:37  Neues Video: https://www.twitch.tv/videos/2959980078
+2026-12-16 18:25  Sonderauftrag: {'kanal': 'kaicenat irl', 'grund': 'Sprecher-Test 16.12.'}
+2026-12-16 18:25  kaicenat: 3 neue Top-Clips (7d)
+2026-12-16 18:25    Top-Clip 1: 5207 Aufrufe – rdj
+2026-12-16 18:26    Top-Clip 2: 1745 Aufrufe – kai got surprised at disney
+2026-12-16 18:27    Top-Clip 3: 1235 Aufrufe – Ray's Birthday Gift To Kai
+2026-12-16 18:27  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-16 18:27    Gesicht bei 0.48/0.47 liegt mitten im Bild -> keine Facecam
+2026-12-16 18:27    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-16 18:28    Gesicht bei 0.49/0.55 liegt mitten im Bild -> keine Facecam
+2026-12-16 18:28    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-16 18:29    Clip 3: Sprecher-Wechsel bei 18s, 28s, 33s, 35s
+2026-12-16 18:29    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-16 18:31    2026-12-16_kaicenat_07_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 10.4-29.9 s, 3 Pausen raus, 17.6 s
+2026-12-16 18:31    2026-12-16_kaicenat_08_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 15.0-30.0 s, 0 Pausen raus, 14.9 s
+2026-12-16 18:32    2026-12-16_kaicenat_09_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 25.3-55.1 s, 4 Pausen raus, 24.0 s
+2026-12-16 18:32  Beste Clips: 2026-12-16_kaicenat_07_30s0.mp4 (100 P.), 2026-12-16_kaicenat_08_20s0.mp4 (73 P.), 2026-12-16_kaicenat_09_30s0.mp4 (69 P.)
+2026-12-16 18:32  3 Clips fertig. Lade für TikTok hoch ...
+2026-12-16 18:33  Fertig. Claude plant die Clips am Abend ein.
