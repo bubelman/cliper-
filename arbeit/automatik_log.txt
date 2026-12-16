@@ -2573,3 +2573,47 @@
 2026-12-16 06:43  Beste Clips: 2026-12-16_kaicenat_03_30s0.mp4 (86 P.), 2026-12-16_kaicenat_04_20s0.mp4 (82 P.), 2026-12-16_kaicenat_05_30s0.mp4 (81 P.), 2026-12-16_kaicenat_01_30s0.mp4 (100 P.), 2026-12-16_kaicenat_02_25s1.mp4 (87 P.), 2026-12-16_kaicenat_06.mp4 (78 P.)
 2026-12-16 06:43  6 Clips fertig. Lade für TikTok hoch ...
 2026-12-16 06:43  Fertig. Claude plant die Clips am Abend ein.
+2026-12-16 15:22  jynxzi: 4 neue Top-Clips (7d)
+2026-12-16 15:22  kaicenat: 3 neue Top-Clips (7d)
+2026-12-16 15:22  ishowspeed: 13 neue Top-Clips (7d)
+2026-12-16 15:23    Top-Clip 1: 47 Aufrufe – red hulk?
+2026-12-16 15:23    Top-Clip 2: 39 Aufrufe – never give up on your dream
+2026-12-16 15:23    Top-Clip 3: 37 Aufrufe – speed
+2026-12-16 15:24    Top-Clip 4: 36 Aufrufe – ishowspeed
+2026-12-16 15:25    Top-Clip 5: 34 Aufrufe – yo
+2026-12-16 15:25    Top-Clip 6: 33 Aufrufe – Miles Morales Ends his Stream with a Green Apple LOL!!! (NO 
+2026-12-16 15:25    Top-Clip 7: 32 Aufrufe – sad
+2026-12-16 15:26    Top-Clip 8: 30 Aufrufe – ishowspeed
+2026-12-16 15:27    Top-Clip 9: 30 Aufrufe – ishowspeed
+2026-12-16 15:27    Top-Clip 10: 28 Aufrufe – yo
+2026-12-16 15:27    Top-Clip 11: 28 Aufrufe – g
+2026-12-16 15:28    Top-Clip 12: 27 Aufrufe – saving his dog
+2026-12-16 15:28    Top-Clip 13: 27 Aufrufe – saving his dog
+2026-12-16 15:28  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-16 15:28    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-16 15:29    Clip 2: kein Gesicht -> wird aussortiert
+2026-12-16 15:29    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-16 15:30    Clip 4: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-16 15:31    Gesicht bei 0.40/0.42 liegt mitten im Bild -> keine Facecam
+2026-12-16 15:31    Clip 5: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-16 15:32    Clip 6: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-16 15:34    Clip 7: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-16 15:34    Clip 8: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-16 15:36    Clip 9: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-16 15:37    Clip 10: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-16 15:38    Clip 11: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-16 15:38    Clip 12: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-16 15:39    Clip 13: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-16 15:39    2 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-16 15:40    2026-12-16_ishowspeed_01_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 29.1-59.1 s, 2 Pausen raus, 28.4 s
+2026-12-16 15:41    2026-12-16_ishowspeed_04_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 37.4-57.4 s, 0 Pausen raus, 20.0 s
+2026-12-16 15:42    2026-12-16_ishowspeed_05_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 37.4-60.0 s, 0 Pausen raus, 22.6 s
+2026-12-16 15:43    2026-12-16_ishowspeed_07_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 3.1-17.1 s, 0 Pausen raus, 14.0 s
+2026-12-16 15:43    2026-12-16_ishowspeed_08_25s1.mp4: Variante 25s, 1s vor Höhepunkt, Schnitt 0.2-25.2 s, 1 Pausen raus, 23.7 s
+2026-12-16 15:44    2026-12-16_ishowspeed_09_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 32.8-59.7 s, 1 Pausen raus, 25.5 s
+2026-12-16 15:45    2026-12-16_ishowspeed_10_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 34.7-60.0 s, 1 Pausen raus, 24.9 s
+2026-12-16 15:45    2026-12-16_ishowspeed_11_30s1.mp4: Variante 30s, 1s vor Höhepunkt, Schnitt 3.6-10.0 s, 0 Pausen raus, 6.5 s
+2026-12-16 15:47    2026-12-16_ishowspeed_12_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 2.0-28.8 s, 2 Pausen raus, 22.8 s
+2026-12-16 15:47  Beste Clips: 2026-12-16_ishowspeed_01_30s0.mp4 (100 P.), 2026-12-16_ishowspeed_04_20s0.mp4 (91 P.), 2026-12-16_ishowspeed_05_30s0.mp4 (89 P.), 2026-12-16_ishowspeed_07_30s0.mp4 (87 P.), 2026-12-16_ishowspeed_08_25s1.mp4 (86 P.), 2026-12-16_ishowspeed_09_30s0.mp4 (86 P.), 2026-12-16_ishowspeed_10_30s0.mp4 (84 P.), 2026-12-16_ishowspeed_11_30s1.mp4 (84 P.), 2026-12-16_ishowspeed_06.mp4 (88 P.), 2026-12-16_ishowspeed_12_30s0.mp4 (83 P.)
+2026-12-16 15:47  10 Clips fertig. Lade für TikTok hoch ...
+2026-12-16 15:47  Fertig. Claude plant die Clips am Abend ein.
