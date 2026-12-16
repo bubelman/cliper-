@@ -1614,7 +1614,9 @@
   "teaser": false,
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261214-1818/2026-12-14_kaicenat_20_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b2035bc735da77d78534d15"
+  "buffer_id": "6b2035bc735da77d78534d15",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dg-4K-uhNUg/"
  },
  {
   "id": "2026-12-14_kaicenat_21_30s1",
@@ -1629,7 +1631,9 @@
   "teaser": true,
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261214-1818/2026-12-14_kaicenat_21_30s1.mp4",
   "veredelt": true,
-  "buffer_id": "6b2035bf735da77d78534ef4"
+  "buffer_id": "6b2035bf735da77d78534ef4",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@fastclips122121233456/video/7719617159571180839"
  },
  {
   "id": "2026-12-14_kaicenat_15_30s0_yt",
@@ -1707,13 +1711,16 @@
  },
  {
   "id": "2026-12-14_kaicenat_21_30s1_yt",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261214-1818/2026-12-14_kaicenat_21_30s1.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261216-1045/2026-12-14_kaicenat_21_30s1.mp4",
   "text": "Kai Cenat panics as a guest clicks on his stream PC #kaicenat #marvel #avengers #shorts #twitch #clips",
   "title": "Kai Cenat panics as a guest clicks on his stream PC #kaicenat #marvel #shorts",
   "oben": "Kai let a Marvel star near his stream setup…",
   "ende": "Would you let them touch your stream PC?",
   "network": "youtube",
   "due": "2026-12-16T12:00:00+01:00",
-  "status": "manuell"
+  "status": "manuell",
+  "teaser": true,
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261214-1818/2026-12-14_kaicenat_21_30s1.mp4",
+  "veredelt": true
  }
 ]
