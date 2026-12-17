@@ -143,6 +143,11 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
             gesamt = float(wc.dauer_von(master))
         except Exception:
             gesamt = 30.0
+        if gesamt < 12.0:
+            # 17.12.: Twitch-Clips unter 12 s ergaben 1-6-s-Clips (Levin 01.12.: mindestens ~12 s)
+            log(f"  Top-Clip übersprungen (nur {gesamt:.0f} s): {eintrag['titel'][:50]}")
+            master.unlink(missing_ok=True)
+            continue
         woerter = []
         try:
             wav = wc.ARBEITSORDNER / f"top_{nr:02d}.wav"
