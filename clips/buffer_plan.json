@@ -1696,7 +1696,9 @@
   "teaser": false,
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261211-2057/2026-12-11_kaicenat_18_25s1.mp4",
   "veredelt": true,
-  "buffer_id": "6b2187948d03dfd0b220072f"
+  "buffer_id": "6b2187948d03dfd0b220072f",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DhBc-E6qPmI/"
  },
  {
   "id": "2026-12-14_kaicenat_22_30s0",
@@ -1711,7 +1713,9 @@
   "teaser": true,
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261214-1818/2026-12-14_kaicenat_22_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b2187948d03dfd0b2200731"
+  "buffer_id": "6b2187948d03dfd0b2200731",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@fastclips122121233456/video/7719988252345683239"
  },
  {
   "id": "2026-12-14_kaicenat_21_30s1_yt",
@@ -1789,13 +1793,16 @@
  },
  {
   "id": "2026-12-16_kaicenat_07_30s0_yt",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261216-1832/2026-12-16_kaicenat_07_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261217-1045/2026-12-16_kaicenat_07_30s0.mp4",
   "text": "Kai Cenat: RDJ asked him \"Where are you from, kid?\" #kaicenat #ironman #marvel #rdj #shorts #twitch #clips",
   "title": "Kai Cenat: RDJ asked him \"Where are you from, kid?\" #kaicenat #ironman #shorts",
   "oben": "RDJ hit Kai with Tony Stark's Spider-Man line...",
   "ende": "Would you have corrected Iron Man?",
   "network": "youtube",
   "due": "2026-12-17T12:00:00+01:00",
-  "status": "manuell"
+  "status": "manuell",
+  "teaser": true,
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261216-1832/2026-12-16_kaicenat_07_30s0.mp4",
+  "veredelt": true
  }
 ]
