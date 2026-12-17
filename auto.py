@@ -717,8 +717,14 @@ def teste_varianten(wc):
             gesamt = float(wc.dauer_von(quelle)) or CLIP_SEKUNDEN
         except Exception:
             gesamt = CLIP_SEKUNDEN
+        top = bool(c.get("quelle"))
         start, ende = schnittpunkte(c, quelle, laenge, vor, gesamt,
-                                    lang_ok=c.get("punkte", 0) >= LANG_PUNKTE)
+                                    lang_ok=top or c.get("punkte", 0) >= LANG_PUNKTE)
+        # 17.12. (Levin: „die Clips hören nicht gut auf, es ist meistens noch nicht zu Ende“):
+        # Twitch-Top-Clips haben die Zuschauer selbst geschnitten - ihr Ende IST das natürliche
+        # Ende. Passt der Rest bis dahin in 32 s, läuft der Clip bis zum Original-Ende.
+        if top and gesamt - start <= 32.0:
+            ende = gesamt
         try:
             neu = knall_start(c, quelle, start, ende)
             if neu > start:
@@ -735,8 +741,10 @@ def teste_varianten(wc):
                 pegel = sorted(db for _, db in fenster)
                 laut_ab = pegel[int(len(pegel) * 0.7)]
                 letzte = max(t_ for t_, db in fenster if db >= laut_ab)
-                neues_ende = letzte + 1.2
-                if ende - neues_ende >= 2.0 and neues_ende - start >= 12:
+                neues_ende = letzte + (2.0 if top else 1.2)
+                # 17.12.: nie abschneiden, solange danach noch geredet wird
+                geredet = [w for w in (c.get("woerter") or []) if len(w) == 3 and neues_ende - 0.2 < w[0] < ende]
+                if not geredet and ende - neues_ende >= 2.0 and neues_ende - start >= 12:
                     log(f"  {c['datei']}: ruhiger Schluss -> endet {ende - neues_ende:.1f} s früher")
                     ende = neues_ende
         except Exception as fehler:
