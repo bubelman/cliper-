@@ -2660,3 +2660,32 @@
 2026-12-16 21:49  Beste Clips: 2026-12-16_jynxzi_09_30s0.mp4 (73 P.), 2026-12-16_jynxzi_10_20s0.mp4 (67 P.), 2026-12-16_jynxzi_11_30s0.mp4 (66 P.), 2026-12-16_jynxzi_12_30s0.mp4 (65 P.)
 2026-12-16 21:49  4 Clips fertig. Lade für TikTok hoch ...
 2026-12-16 21:49  Fertig. Claude plant die Clips am Abend ein.
+2026-12-17 10:56  kaicenat: 7 neue Top-Clips (7d)
+2026-12-17 10:57    Top-Clip 1: 1084 Aufrufe – doom
+2026-12-17 10:57    Top-Clip 2: 956 Aufrufe – kai is getting roasted by his own chat
+2026-12-17 10:58    Top-Clip 3: 882 Aufrufe – 😂
+2026-12-17 10:58    Top-Clip 4: 686 Aufrufe – theblackskater appearance in captain america civil war x kai
+2026-12-17 10:58    Top-Clip 5: 642 Aufrufe – 😂
+2026-12-17 10:59    Top-Clip 6: 599 Aufrufe – tt
+2026-12-17 10:59    Top-Clip 7: 590 Aufrufe – кай сенат про равшана
+2026-12-17 10:59  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-17 10:59    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-17 11:00    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-17 11:00    Gesicht bei 0.49/0.47 liegt mitten im Bild -> keine Facecam
+2026-12-17 11:00    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-17 11:01    Clip 4: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-17 11:02    Clip 5: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-17 11:03    Clip 6: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-17 11:03    Clip 7: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-17 11:03    1 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-17 11:04    2026-12-17_kaicenat_02_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 18.3-32.5 s, 3 Pausen raus, 12.4 s
+2026-12-17 11:04    2026-12-17_kaicenat_04_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 6.5-21.6 s, 0 Pausen raus, 15.1 s
+2026-12-17 11:04    2026-12-17_kaicenat_05.mp4: leiser Anfang -> startet 1.7 s später beim lauten Moment
+2026-12-17 11:05    2026-12-17_kaicenat_05_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 37.4-50.8 s, 2 Pausen raus, 12.3 s
+2026-12-17 11:05    2026-12-17_kaicenat_01.mp4: leiser Anfang -> startet 0.9 s später beim lauten Moment
+2026-12-17 11:05    2026-12-17_kaicenat_01_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 15.8-29.4 s, 1 Pausen raus, 12.8 s
+2026-12-17 11:06    2026-12-17_kaicenat_06_25s1.mp4: Variante 25s, 1s vor Höhepunkt, Schnitt 3.1-7.2 s, 0 Pausen raus, 4.0 s
+2026-12-17 11:06    2026-12-17_kaicenat_07_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 3.9-5.0 s, 0 Pausen raus, 1.1 s
+2026-12-17 11:06  Beste Clips: 2026-12-17_kaicenat_02_30s0.mp4 (95 P.), 2026-12-17_kaicenat_04_20s0.mp4 (85 P.), 2026-12-17_kaicenat_05_30s0.mp4 (84 P.), 2026-12-17_kaicenat_01_30s0.mp4 (100 P.), 2026-12-17_kaicenat_06_25s1.mp4 (82 P.), 2026-12-17_kaicenat_07_30s0.mp4 (82 P.)
+2026-12-17 11:06  6 Clips fertig. Lade für TikTok hoch ...
+2026-12-17 11:06  Fertig. Claude plant die Clips am Abend ein.
