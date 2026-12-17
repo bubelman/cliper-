@@ -2731,3 +2731,23 @@
 2026-12-17 17:56  Beste Clips: 2026-12-17_ishowspeed_01_30s0.mp4 (100 P.), 2026-12-17_ishowspeed_02_20s0.mp4 (96 P.), 2026-12-17_ishowspeed_04_30s0.mp4 (76 P.), 2026-12-17_ishowspeed_05_30s0.mp4 (75 P.), 2026-12-17_ishowspeed_07_25s1.mp4 (73 P.), 2026-12-17_ishowspeed_10_30s0.mp4 (73 P.), 2026-12-17_ishowspeed_11_30s0.mp4 (73 P.), 2026-12-17_ishowspeed_03_30s1.mp4 (79 P.), 2026-12-17_ishowspeed_08.mp4 (73 P.), 2026-12-17_ishowspeed_09_30s0.mp4 (73 P.)
 2026-12-17 17:56  10 Clips fertig. Lade für TikTok hoch ...
 2026-12-17 17:56  Fertig. Claude plant die Clips am Abend ein.
+2026-12-17 18:26  kaicenat: 4 neue Top-Clips (7d), beste 5 zusammen 2461 Aufrufe
+2026-12-17 18:26  ishowspeed: 0 neue Top-Clips (7d), beste 5 zusammen 0 Aufrufe
+2026-12-17 18:26  jynxzi: 4 neue Top-Clips (7d), beste 5 zusammen 3028 Aufrufe
+2026-12-17 18:26    Top-Clip übersprungen (nur 10 s): CANCELLED
+2026-12-17 18:27    Top-Clip 1: 728 Aufrufe – ALIEN GAMBIT
+2026-12-17 18:27    Top-Clip 2: 339 Aufrufe – riip
+2026-12-17 18:27    Top-Clip 3: 318 Aufrufe – coughing baby vs 10 nuclear bombs btw 😭😭😭😔💔🥀
+2026-12-17 18:27  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-17 18:27    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-17 18:28    3 feste Gesichter -> Kamera-Szene, keine Facecam
+2026-12-17 18:28    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-17 18:28    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-17 18:29    2026-12-17_jynxzi_02_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 15.2-30.0 s, 0 Pausen raus, 14.9 s
+2026-12-17 18:30    2026-12-17_jynxzi_03_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 45.5-60.0 s, 1 Pausen raus, 13.9 s
+2026-12-17 18:30    2026-12-17_jynxzi_01.mp4: leiser Anfang -> startet 0.8 s später beim lauten Moment
+2026-12-17 18:30    2026-12-17_jynxzi_01_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 4.8-12.5 s, 0 Pausen raus, 7.7 s
+2026-12-17 18:30    2026-12-17_jynxzi_01_30s0.mp4: 7.7 s - passt nicht (12-32 s), wird nicht hochgeladen
+2026-12-17 18:30  Beste Clips: 2026-12-17_jynxzi_02_30s0.mp4 (68 P.), 2026-12-17_jynxzi_03_20s0.mp4 (68 P.)
+2026-12-17 18:30  2 Clips fertig. Lade für TikTok hoch ...
+2026-12-17 18:30  Fertig. Claude plant die Clips am Abend ein.
