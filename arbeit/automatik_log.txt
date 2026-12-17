@@ -2689,3 +2689,45 @@
 2026-12-17 11:06  Beste Clips: 2026-12-17_kaicenat_02_30s0.mp4 (95 P.), 2026-12-17_kaicenat_04_20s0.mp4 (85 P.), 2026-12-17_kaicenat_05_30s0.mp4 (84 P.), 2026-12-17_kaicenat_01_30s0.mp4 (100 P.), 2026-12-17_kaicenat_06_25s1.mp4 (82 P.), 2026-12-17_kaicenat_07_30s0.mp4 (82 P.)
 2026-12-17 11:06  6 Clips fertig. Lade für TikTok hoch ...
 2026-12-17 11:06  Fertig. Claude plant die Clips am Abend ein.
+2026-12-17 17:38  Sonderauftrag: {'kanal': 'ishowspeed irl', 'grund': 'Ende-Test 17.12.'}
+2026-12-17 17:38  ishowspeed: 12 neue Top-Clips (7d)
+2026-12-17 17:38    Top-Clip 1: 95 Aufrufe – speed new shoe brand
+2026-12-17 17:38    Top-Clip 2: 86 Aufrufe – speed meeting Annabelle
+2026-12-17 17:39    Top-Clip 3: 45 Aufrufe – part3
+2026-12-17 17:39    Top-Clip 4: 39 Aufrufe – gv
+2026-12-17 17:39    Top-Clip 5: 36 Aufrufe – part2
+2026-12-17 17:41    Top-Clip 6: 34 Aufrufe – somebody close that door
+2026-12-17 17:41    Top-Clip 7: 31 Aufrufe – ishowspeed
+2026-12-17 17:41    Top-Clip 8: 30 Aufrufe – Miles Morales stops a Monster in The Park from robbing a Lad
+2026-12-17 17:41    Top-Clip 9: 30 Aufrufe – ishowspeed
+2026-12-17 17:42    Top-Clip 10: 30 Aufrufe – fgbbb
+2026-12-17 17:43    Top-Clip 11: 30 Aufrufe – Speed was NOT enjoying the Male strip club in GTA 6😭🤣
+2026-12-17 17:43    Top-Clip 12: 28 Aufrufe – aint no way bro**
+2026-12-17 17:43  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-17 17:43    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-17 17:44    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-17 17:44    Clip 3: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-17 17:45    Clip 4: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-17 17:45    Clip 5: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-17 17:46    Clip 6: kein Gesicht -> wird aussortiert
+2026-12-17 17:46    Clip 7: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-17 17:47    Clip 8: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-17 17:48    Gesicht bei 0.18/0.52 bewegt sich nicht (4.2) -> kein echtes Gesicht
+2026-12-17 17:48    Clip 9: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-17 17:49    Clip 10: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-17 17:49    Clip 11: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-17 17:50    Clip 12: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-17 17:51    2 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-17 17:51    2026-12-17_ishowspeed_01_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 14.5-30.0 s, 0 Pausen raus, 15.5 s
+2026-12-17 17:52    2026-12-17_ishowspeed_02_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 14.5-30.0 s, 0 Pausen raus, 15.5 s
+2026-12-17 17:52    2026-12-17_ishowspeed_04_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 12.1-30.0 s, 0 Pausen raus, 17.9 s
+2026-12-17 17:52    2026-12-17_ishowspeed_05_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 18.3-33.3 s, 0 Pausen raus, 15.0 s
+2026-12-17 17:53    2026-12-17_ishowspeed_07_25s1.mp4: Variante 25s, 1s vor Höhepunkt, Schnitt 17.2-44.2 s, 0 Pausen raus, 27.0 s
+2026-12-17 17:53    2026-12-17_ishowspeed_10.mp4: leiser Anfang -> startet 0.9 s später beim lauten Moment
+2026-12-17 17:54    2026-12-17_ishowspeed_10_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 6.3-30.0 s, 0 Pausen raus, 23.7 s
+2026-12-17 17:55    2026-12-17_ishowspeed_11_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 39.8-60.0 s, 0 Pausen raus, 20.2 s
+2026-12-17 17:55    2026-12-17_ishowspeed_03_30s1.mp4: Variante 30s, 1s vor Höhepunkt, Schnitt 3.6-5.0 s, 0 Pausen raus, 1.4 s
+2026-12-17 17:56    2026-12-17_ishowspeed_09_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 3.9-10.0 s, 0 Pausen raus, 6.1 s
+2026-12-17 17:56  Beste Clips: 2026-12-17_ishowspeed_01_30s0.mp4 (100 P.), 2026-12-17_ishowspeed_02_20s0.mp4 (96 P.), 2026-12-17_ishowspeed_04_30s0.mp4 (76 P.), 2026-12-17_ishowspeed_05_30s0.mp4 (75 P.), 2026-12-17_ishowspeed_07_25s1.mp4 (73 P.), 2026-12-17_ishowspeed_10_30s0.mp4 (73 P.), 2026-12-17_ishowspeed_11_30s0.mp4 (73 P.), 2026-12-17_ishowspeed_03_30s1.mp4 (79 P.), 2026-12-17_ishowspeed_08.mp4 (73 P.), 2026-12-17_ishowspeed_09_30s0.mp4 (73 P.)
+2026-12-17 17:56  10 Clips fertig. Lade für TikTok hoch ...
+2026-12-17 17:56  Fertig. Claude plant die Clips am Abend ein.
