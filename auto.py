@@ -868,17 +868,30 @@ def main():
     versuche = 0
     ziel, irl = None, False
     if TOPCLIPS and not (auftrag and (auftrag.get("suche") or auftrag.get("vod"))):
+        # 17.12. (Levin: Ziel 100.000 Views): nicht mehr reihum nach Tag, sondern zuerst der
+        # Kanal, dessen neue Top-Clips gerade am meisten gesehen werden (Summe der besten 5).
+        # Vorher kam z. B. Speed dran, obwohl seine Twitch-Clips nur 30-95 Aufrufe hatten.
+        gesammelt = []
         for zeile in liste:
-            teile = zeile.split()
-            kanal = teile[0]
+            kanal = zeile.split()[0]
             try:
                 kandidaten = [k for k in top_clips(kanal) if k["url"] not in erledigt]
             except Exception as fehler:
                 log(f"{kanal}: Top-Clips nicht abrufbar ({fehler})")
                 continue
-            log(f"{kanal}: {len(kandidaten)} neue Top-Clips ({TOPCLIPS_ZEITRAUM})")
+            staerke = sum(k["views"] for k in kandidaten[:5])
+            log(f"{kanal}: {len(kandidaten)} neue Top-Clips ({TOPCLIPS_ZEITRAUM}), "
+                f"beste 5 zusammen {staerke} Aufrufe")
+            gesammelt.append((staerke, zeile, kandidaten))
+        gesammelt.sort(key=lambda x: x[0], reverse=True)
+        for _, zeile, kandidaten in gesammelt:
+            teile = zeile.split()
+            kanal = teile[0]
             if len(kandidaten) < TOPCLIPS_MIN:
                 continue
+            # schwache Clips (unter 10 % des besten) gar nicht erst schneiden
+            grenze = kandidaten[0]["views"] * 0.10
+            kandidaten = [k for k in kandidaten if k["views"] >= grenze]
             irl = len(teile) > 1 and teile[1].lower() == "irl"
             clips = clips_aus_top_clips(wc, kanal, kandidaten, ANZAHL)
             if len(clips) >= TOPCLIPS_MIN:
@@ -980,6 +993,23 @@ def main():
             c["datei"] = neu.name
     wc.STATE["kanal"] = kanal.lstrip("@")
     teste_varianten(wc)
+    # 17.12.: Regel 15-30 s (mind. 12 s, bis 32 s fürs natürliche Ende) erst NACH dem Schnitt
+    # prüfen - am 17.12. kamen trotz Vorab-Prüfung Clips mit 1,4 s, 6,1 s und 60 s durch.
+    gut, raus = [], []
+    for c in wc.STATE["clips"]:
+        datei = wc.AUSGABEORDNER / c.get("datei", "")
+        try:
+            d = float(wc.dauer_von(datei))
+        except Exception:
+            d = 0.0
+        (gut if 12.0 <= d <= 32.5 and c.get("schnitt") else raus).append((c, d))
+    for c, d in raus:
+        log(f"  {c.get('datei')}: {d:.1f} s - passt nicht (12-32 s), wird nicht hochgeladen")
+        (wc.AUSGABEORDNER / c.get("datei", "")).unlink(missing_ok=True)
+    wc.STATE["clips"] = [c for c, _ in gut]
+    if not wc.STATE["clips"]:
+        log("Kein Clip hat die richtige Länge - heute keine neuen Clips.")
+        return
     log("Beste Clips: " + ", ".join(f"{c.get('datei')} ({c.get('punkte', 0)} P.)"
                                       for c in wc.STATE["clips"]))
 
