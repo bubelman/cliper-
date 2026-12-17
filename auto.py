@@ -36,6 +36,9 @@ TOPCLIPS = True
 TOPCLIPS_ZEITRAUM = "7d"     # 24hr, 7d, 30d
 TOPCLIPS_MIN = 1             # 16.12.: kein VOD mehr als Ersatz (Levin 02.12.: nur neue Top-Clips)
 TOPCLIPS_MAX_SEK = 70        # längere Clips überspringen
+# 17.12.: Speeds Twitch-Clips hatten meist nur 30-185 Aufrufe und waren Werbespots, Reuploads
+# oder sogar andere Streamer. Gute Läufe (Kai, Jynxzi) hatten 300 bis 165.000 Aufrufe.
+TOPCLIPS_MIN_VIEWS = 150
 
 
 def log(text):
@@ -890,8 +893,11 @@ def main():
             if len(kandidaten) < TOPCLIPS_MIN:
                 continue
             # schwache Clips (unter 10 % des besten) gar nicht erst schneiden
-            grenze = kandidaten[0]["views"] * 0.10
+            grenze = max(TOPCLIPS_MIN_VIEWS, kandidaten[0]["views"] * 0.10)
             kandidaten = [k for k in kandidaten if k["views"] >= grenze]
+            if not kandidaten:
+                log(f"{kanal}: keine Top-Clips mit mind. {TOPCLIPS_MIN_VIEWS} Aufrufen - nächster Kanal")
+                continue
             irl = len(teile) > 1 and teile[1].lower() == "irl"
             clips = clips_aus_top_clips(wc, kanal, kandidaten, ANZAHL)
             if len(clips) >= TOPCLIPS_MIN:
@@ -1009,6 +1015,7 @@ def main():
     wc.STATE["clips"] = [c for c, _ in gut]
     if not wc.STATE["clips"]:
         log("Kein Clip hat die richtige Länge - heute keine neuen Clips.")
+        ERLEDIGT.write_text(json.dumps(erledigt[-1000:], indent=1), encoding="utf-8")
         return
     log("Beste Clips: " + ", ".join(f"{c.get('datei')} ({c.get('punkte', 0)} P.)"
                                       for c in wc.STATE["clips"]))
