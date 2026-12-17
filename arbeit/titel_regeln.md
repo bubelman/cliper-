@@ -29,3 +29,14 @@ Nicht nehmen (nächsten Kandidaten prüfen):
 - Spiel oben und Gesicht unten, oder oben ein Zufallsausschnitt.
 Anfang: In Sekunde 1 muss schon etwas passieren (Reaktion, Spannung) – kein ruhiger Einstieg.
 Ende: Letzte Wörter im Transkript bilden einen fertigen Satz, die Pointe ist drin. Endet der Clip mitten im Satz oder vor der Reaktion → nicht nehmen.
+
+## Algorithmus (Recherche 17.12.2026)
+Alle drei Plattformen zeigen jeden Clip erst einer kleinen Testgruppe. Nur wenn die schaut, kommt die nächste, größere Gruppe.
+- YouTube Shorts: wichtigstes Signal „Viewed vs. Swiped Away“ (gut: 70–90 %), dann Ø angeschaut. Erste 1–2 Sekunden entscheiden.
+- Instagram Reels: Watch Time, Sends (per DM verschickt) und Likes – Sends zählen für neue Leute am meisten, Originalität wird belohnt.
+- TikTok: Komplett-angeschaut-Rate und Rewatches am stärksten, dann Shares und Saves.
+Folgen für die Auswahl:
+- Für jeden Clip fragen: Würde man den einem Freund schicken? (lustig, krass, unglaublich) – solche Clips zuerst.
+- Gaming-Action und klare Reaktionen vor langen Gesprächen (unsere Zahlen: Talk-Clips halten schlechter).
+- TikTok: eher kürzere Clips (15–22 s), damit mehr Leute bis zum Ende schauen und der Clip loopt.
+- Ende direkt nach der Pointe/Reaktion, damit der Clip sauber loopt.
