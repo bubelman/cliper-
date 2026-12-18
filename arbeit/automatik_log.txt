@@ -2774,3 +2774,68 @@
 2026-12-18 10:35  Beste Clips: 2026-12-18_jynxzi_01_30s0.mp4 (78 P.), 2026-12-18_jynxzi_02_20s0.mp4 (66 P.), 2026-12-18_jynxzi_03_30s0.mp4 (65 P.), 2026-12-18_jynxzi_04_30s0.mp4 (65 P.)
 2026-12-18 10:35  4 Clips fertig. Lade für TikTok hoch ...
 2026-12-18 10:35  Fertig. Claude plant die Clips am Abend ein.
+2026-12-18 18:08  ishowspeed: 10 neue Top-Clips (7d), beste 5 zusammen 179 Aufrufe
+2026-12-18 18:08  jynxzi: 2 neue Top-Clips (7d), beste 5 zusammen 2684 Aufrufe
+2026-12-18 18:08  kaicenat: 15 neue Top-Clips (7d), beste 5 zusammen 3189 Aufrufe
+2026-12-18 18:09    Top-Clip 1: 828 Aufrufe – OH NAW MAN😭😭
+2026-12-18 18:09    Top-Clip 2: 796 Aufrufe – Hannah John-Kamen on Kai Cenat's Stream
+2026-12-18 18:09    Top-Clip übersprungen (nur 5 s): .
+2026-12-18 18:10    Top-Clip 3: 474 Aufrufe – avengers gonna be in kai’s stream
+2026-12-18 18:10    Top-Clip 4: 466 Aufrufe – Crazy moive night
+2026-12-18 18:11    Top-Clip 5: 441 Aufrufe – broo
+2026-12-18 18:12    Top-Clip 6: 427 Aufrufe – W
+2026-12-18 18:12    Top-Clip 7: 422 Aufrufe – Chris Evans knows about streaming
+2026-12-18 18:12    Top-Clip 8: 390 Aufrufe – .
+2026-12-18 18:13    Top-Clip 9: 386 Aufrufe – Anthony Mackie calls Kai a bad actor
+2026-12-18 18:13    Top-Clip 10: 380 Aufrufe – rdj
+2026-12-18 18:14    Top-Clip 11: 369 Aufrufe – А Я ТАК ПРОСТО ЖЕЛЕЗНЫЙ ЧЕЛОВЕК
+2026-12-18 18:14    Top-Clip 12: 302 Aufrufe – Rakai442
+2026-12-18 18:16    Top-Clip 13: 293 Aufrufe – part9
+2026-12-18 18:18    Top-Clip 14: 293 Aufrufe – Chris Evan asked Kai's favorite marvel movie
+2026-12-18 18:18  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-18 18:18    9 feste Gesichter -> Kamera-Szene, keine Facecam
+2026-12-18 18:19    Clip 1: Sprecher-Wechsel bei 2s, 7s, 13s, 16s
+2026-12-18 18:19    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-18 18:19    4 feste Gesichter -> Kamera-Szene, keine Facecam
+2026-12-18 18:19    Clip 2: Sprecher-Wechsel bei 23s, 29s, 32s, 34s, 36s, 39s
+2026-12-18 18:19    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-18 18:20    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-18 18:20    Clip 4: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-18 18:21    Clip 5: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-18 18:21    Clip 6: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-18 18:22    10 feste Gesichter -> Kamera-Szene, keine Facecam
+2026-12-18 18:22    Clip 7: Sprecher-Wechsel bei 9s, 23s, 26s
+2026-12-18 18:22    Clip 7: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-18 18:22    Clip 8: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-18 18:23    10 feste Gesichter -> Kamera-Szene, keine Facecam
+2026-12-18 18:23    Clip 9: Sprecher-Wechsel bei 6s, 11s
+2026-12-18 18:23    Clip 9: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-18 18:24    9 feste Gesichter -> Kamera-Szene, keine Facecam
+2026-12-18 18:24    Clip 10: Sprecher-Wechsel bei 10s, 12s
+2026-12-18 18:24    Clip 10: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-18 18:24    3 feste Gesichter -> Kamera-Szene, keine Facecam
+2026-12-18 18:24    Clip 11: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-18 18:25    3 feste Gesichter -> Kamera-Szene, keine Facecam
+2026-12-18 18:25    Clip 12: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-18 18:26    Gesicht bei 0.11/0.16 bewegt sich nicht (3.0) -> kein echtes Gesicht
+2026-12-18 18:26    Clip 13: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-18 18:26    13 feste Gesichter -> Kamera-Szene, keine Facecam
+2026-12-18 18:26    Clip 14: Sprecher-Wechsel bei 7s, 11s, 16s, 25s, 36s, 38s, 40s, 45s
+2026-12-18 18:26    Clip 14: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-18 18:28    2026-12-18_kaicenat_01_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 5.4-27.3 s, 0 Pausen raus, 21.9 s
+2026-12-18 18:28    2026-12-18_kaicenat_02_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 43.8-58.6 s, 0 Pausen raus, 14.8 s
+2026-12-18 18:28    2026-12-18_kaicenat_03_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 10.7-26.7 s, 3 Pausen raus, 14.3 s
+2026-12-18 18:28    2026-12-18_kaicenat_05.mp4: leiser Anfang -> startet 1.3 s später beim lauten Moment
+2026-12-18 18:29    2026-12-18_kaicenat_05_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 5.4-12.1 s, 0 Pausen raus, 6.7 s
+2026-12-18 18:29    2026-12-18_kaicenat_06_25s1.mp4: Variante 25s, 1s vor Höhepunkt, Schnitt 7.0-32.5 s, 6 Pausen raus, 20.5 s
+2026-12-18 18:29    2026-12-18_kaicenat_07.mp4: leiser Anfang -> startet 0.7 s später beim lauten Moment
+2026-12-18 18:29    2026-12-18_kaicenat_07_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 13.8-28.1 s, 0 Pausen raus, 14.3 s
+2026-12-18 18:30    2026-12-18_kaicenat_08_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 2.2-33.6 s, 12 Pausen raus, 14.3 s
+2026-12-18 18:30    2026-12-18_kaicenat_09_30s1.mp4: Variante 30s, 1s vor Höhepunkt, Schnitt 0.7-22.2 s, 0 Pausen raus, 21.5 s
+2026-12-18 18:30    2026-12-18_kaicenat_10_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 3.9-18.0 s, 0 Pausen raus, 14.1 s
+2026-12-18 18:31    2026-12-18_kaicenat_11.mp4: leiser Anfang -> startet 1.0 s später beim lauten Moment
+2026-12-18 18:31    2026-12-18_kaicenat_11_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 20.8-43.5 s, 3 Pausen raus, 21.1 s
+2026-12-18 18:31    2026-12-18_kaicenat_05_30s0.mp4: 6.7 s - passt nicht (12-32 s), wird nicht hochgeladen
+2026-12-18 18:31  Beste Clips: 2026-12-18_kaicenat_01_30s0.mp4 (100 P.), 2026-12-18_kaicenat_02_20s0.mp4 (98 P.), 2026-12-18_kaicenat_03_30s0.mp4 (83 P.), 2026-12-18_kaicenat_06_25s1.mp4 (81 P.), 2026-12-18_kaicenat_07_30s0.mp4 (80 P.), 2026-12-18_kaicenat_08_30s0.mp4 (79 P.), 2026-12-18_kaicenat_09_30s1.mp4 (79 P.), 2026-12-18_kaicenat_10_30s0.mp4 (78 P.), 2026-12-18_kaicenat_11_30s0.mp4 (78 P.)
+2026-12-18 18:31  9 Clips fertig. Lade für TikTok hoch ...
+2026-12-18 18:31  Fertig. Claude plant die Clips am Abend ein.
