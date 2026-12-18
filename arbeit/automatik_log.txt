@@ -2751,3 +2751,26 @@
 2026-12-17 18:30  Beste Clips: 2026-12-17_jynxzi_02_30s0.mp4 (68 P.), 2026-12-17_jynxzi_03_20s0.mp4 (68 P.)
 2026-12-17 18:30  2 Clips fertig. Lade für TikTok hoch ...
 2026-12-17 18:30  Fertig. Claude plant die Clips am Abend ein.
+2026-12-18 10:31  ishowspeed: 4 neue Top-Clips (7d), beste 5 zusammen 125 Aufrufe
+2026-12-18 10:31  jynxzi: 5 neue Top-Clips (7d), beste 5 zusammen 4215 Aufrufe
+2026-12-18 10:31  kaicenat: 13 neue Top-Clips (7d), beste 5 zusammen 3002 Aufrufe
+2026-12-18 10:31    Top-Clip übersprungen (nur 10 s): CANCELLED
+2026-12-18 10:31    Top-Clip 1: 1036 Aufrufe – lil beck
+2026-12-18 10:31    Top-Clip 2: 347 Aufrufe – madarjende
+2026-12-18 10:31    Top-Clip 3: 300 Aufrufe – lol
+2026-12-18 10:32    Top-Clip 4: 278 Aufrufe – mogging
+2026-12-18 10:32  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-18 10:32    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-18 10:32    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-18 10:33    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-18 10:33    Clip 4: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-18 10:34    2026-12-18_jynxzi_01.mp4: leiser Anfang -> startet 2.2 s später beim lauten Moment
+2026-12-18 10:34    2026-12-18_jynxzi_01_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 7.2-30.0 s, 1 Pausen raus, 22.2 s
+2026-12-18 10:34    2026-12-18_jynxzi_02_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 3.9-30.0 s, 0 Pausen raus, 26.1 s
+2026-12-18 10:34    2026-12-18_jynxzi_03.mp4: leiser Anfang -> startet 1.6 s später beim lauten Moment
+2026-12-18 10:34    2026-12-18_jynxzi_03_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 15.0-30.0 s, 2 Pausen raus, 13.2 s
+2026-12-18 10:34    2026-12-18_jynxzi_04.mp4: leiser Anfang -> startet 1.1 s später beim lauten Moment
+2026-12-18 10:35    2026-12-18_jynxzi_04_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 5.1-20.4 s, 0 Pausen raus, 15.3 s
+2026-12-18 10:35  Beste Clips: 2026-12-18_jynxzi_01_30s0.mp4 (78 P.), 2026-12-18_jynxzi_02_20s0.mp4 (66 P.), 2026-12-18_jynxzi_03_30s0.mp4 (65 P.), 2026-12-18_jynxzi_04_30s0.mp4 (65 P.)
+2026-12-18 10:35  4 Clips fertig. Lade für TikTok hoch ...
+2026-12-18 10:35  Fertig. Claude plant die Clips am Abend ein.
