@@ -304,7 +304,7 @@ def bewegt_sich(graue, box):
     return sorted(werte)[len(werte) // 2] if werte else 99.0
 
 
-def analysiere_bild(wc, video, proben=14):
+def analysiere_bild(wc, video, proben=14, irl=False):
     """Sucht Gesichter: feste Facecam-Position und/oder wo das Hauptgesicht ist."""
     cv2, modell = wc.hole_opencv()
     if cv2 is None or (modell is None and not YUNET.exists()):
@@ -331,10 +331,16 @@ def analysiere_bild(wc, video, proben=14):
         if boxen:
             gross.append(max(boxen, key=lambda t: t[2]))
         gesehen = set()
+        # 18.12.: Jynxzis Facecam ist groß (Gesicht ca. 0,12-0,2 der Bildbreite) und wurde
+        # mit der festen 0,11-Grenze nicht erkannt -> Spiel oben, Gesicht unten. Bei Gaming-
+        # Kanälen dürfen Facecam-Gesichter deshalb größer sein; bei IRL bleibt es bei 0,11.
+        max_breite = 0.11 if irl else 0.30
         for bx in boxen:
-            if bx[2] >= 0.11:
+            if bx[2] >= max_breite:
                 continue
-            zelle = (round(bx[0] / 0.08), round(bx[1] / 0.08))
+            # große Facecam-Gesichter wackeln stärker -> gröberes Raster (18.12.)
+            raster = 0.08 if bx[2] < 0.11 else 0.2
+            zelle = (raster, round(bx[0] / raster), round(bx[1] / raster))
             if zelle in gesehen:
                 continue
             gesehen.add(zelle)
@@ -376,6 +382,7 @@ def analysiere_bild(wc, video, proben=14):
             log(f"  Gesicht bei {box[0]:.2f}/{box[1]:.2f} bewegt sich nicht ({bewegung:.1f}) -> kein echtes Gesicht")
     if len(gross) >= gelesen * 0.3:
         ergebnis["gesicht_x"] = st.median(g[0] for g in gross)
+        ergebnis["gesicht_y"] = st.median(g[1] for g in gross)
     return ergebnis
 
 
@@ -495,7 +502,7 @@ def bearbeite_clips(wc, irl=False):
         master = wc.master_pfad(nr)
         if not master.exists():
             continue
-        bild = analysiere_bild(wc, master)
+        bild = analysiere_bild(wc, master, irl=irl)
         einst = {"untertitel": UNTERTITEL, "schaerfen": True, "saettigung": 1.2}   # 14.12.: Tutorials
         qb, qh = wc.masse_von(master)
         if bild["facecam"]:     # 01.12.: auch bei „irl“-Kanälen, wenn sie mit Facecam spielen
@@ -532,6 +539,12 @@ def bearbeite_clips(wc, irl=False):
                 log(f"  Clip {nr}: zwei Facecams -> beide oben nebeneinander, Spiel unten")
             else:
                 log(f"  Clip {nr}: Facecam erkannt -> Facecam oben, Spiel unten")
+        elif bild["gesicht_x"] is not None and not irl and (bild.get("gesicht_y") or 0) > 0.55:
+            # 18.12. (Levin: „der neue Clip ist wieder nicht so gut“): Gaming-Kanal, keine
+            # Facecam erkannt, Gesicht unten -> Ausschnitt hätte Spiel oben und Gesicht unten
+            log(f"  Clip {nr}: Gesicht unten, keine Facecam erkannt -> wird aussortiert")
+            clip["ohne_gesicht"] = True
+            continue
         elif bild["gesicht_x"] is not None:
             wert = bild["gesicht_x"]
             # fester Ausschnitt mittig aufs Gesicht
