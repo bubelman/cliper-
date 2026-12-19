@@ -897,7 +897,7 @@ def main():
                 frisch = [k for k in top_clips(kanal, zeitraum="24hr") if k["url"] not in erledigt]
                 gesehen = {k["url"] for k in frisch}
                 woche = [k for k in top_clips(kanal) if k["url"] not in erledigt and k["url"] not in gesehen]
-                frisch = [k for k in frisch if k["views"] >= TOPCLIPS_MIN_VIEWS]
+                frisch = [dict(k, frisch=True) for k in frisch if k["views"] >= TOPCLIPS_MIN_VIEWS]
                 kandidaten = frisch + woche
                 log(f"{kanal}: {len(frisch)} frische Top-Clips (24 h) mit mind. {TOPCLIPS_MIN_VIEWS} Aufrufen")
             except Exception as fehler:
@@ -914,8 +914,9 @@ def main():
             if len(kandidaten) < TOPCLIPS_MIN:
                 continue
             # schwache Clips (unter 10 % des besten) gar nicht erst schneiden
+            # frische Clips (24 h) bleiben immer drin, ältere nur ab 10 % des besten
             grenze = max(TOPCLIPS_MIN_VIEWS, max(k["views"] for k in kandidaten) * 0.10)
-            kandidaten = [k for k in kandidaten if k["views"] >= grenze]
+            kandidaten = [k for k in kandidaten if k.get("frisch") or k["views"] >= grenze]
             if not kandidaten:
                 log(f"{kanal}: keine Top-Clips mit mind. {TOPCLIPS_MIN_VIEWS} Aufrufen - nächster Kanal")
                 continue
