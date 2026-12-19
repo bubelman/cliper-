@@ -91,11 +91,11 @@ def neueste_videos(kanal, wie_viele=3, suche=None):
     return urls
 
 
-def top_clips(kanal, wie_viele=40):
+def top_clips(kanal, wie_viele=40, zeitraum=None):
     """Meistgesehene Twitch-Clips des Kanals (von Zuschauern gemacht), höchste Aufrufe zuerst."""
     if kanal.startswith("@") or kanal.startswith("http"):
         return []
-    seite = f"https://www.twitch.tv/{kanal}/clips?filter=clips&range={TOPCLIPS_ZEITRAUM}"
+    seite = f"https://www.twitch.tv/{kanal}/clips?filter=clips&range={zeitraum or TOPCLIPS_ZEITRAUM}"
     befehl = [sys.executable, "-m", "yt_dlp", "--flat-playlist", "-J",
               "--playlist-end", str(wie_viele), seite]
     ergebnis = subprocess.run(befehl, capture_output=True, text=True, encoding="utf-8",
@@ -891,7 +891,15 @@ def main():
         for zeile in liste:
             kanal = zeile.split()[0]
             try:
-                kandidaten = [k for k in top_clips(kanal) if k["url"] not in erledigt]
+                # 19.12. (Levin: „was machen andere besser“): große Clip-Kanäle posten Momente
+                # innerhalb von Stunden. Deshalb zuerst die Top-Clips der letzten 24 Stunden,
+                # danach die restlichen der Woche.
+                frisch = [k for k in top_clips(kanal, zeitraum="24hr") if k["url"] not in erledigt]
+                gesehen = {k["url"] for k in frisch}
+                woche = [k for k in top_clips(kanal) if k["url"] not in erledigt and k["url"] not in gesehen]
+                frisch = [k for k in frisch if k["views"] >= TOPCLIPS_MIN_VIEWS]
+                kandidaten = frisch + woche
+                log(f"{kanal}: {len(frisch)} frische Top-Clips (24 h) mit mind. {TOPCLIPS_MIN_VIEWS} Aufrufen")
             except Exception as fehler:
                 log(f"{kanal}: Top-Clips nicht abrufbar ({fehler})")
                 continue
@@ -906,7 +914,7 @@ def main():
             if len(kandidaten) < TOPCLIPS_MIN:
                 continue
             # schwache Clips (unter 10 % des besten) gar nicht erst schneiden
-            grenze = max(TOPCLIPS_MIN_VIEWS, kandidaten[0]["views"] * 0.10)
+            grenze = max(TOPCLIPS_MIN_VIEWS, max(k["views"] for k in kandidaten) * 0.10)
             kandidaten = [k for k in kandidaten if k["views"] >= grenze]
             if not kandidaten:
                 log(f"{kanal}: keine Top-Clips mit mind. {TOPCLIPS_MIN_VIEWS} Aufrufen - nächster Kanal")
