@@ -113,6 +113,40 @@ def top_clips(kanal, wie_viele=40, zeitraum=None):
     return liste
 
 
+def untertitel_anteil(video, proben=16):
+    """19.12.: Anteil der Bilder mit eingebrannten fremden Untertiteln (weiße Schrift mit
+    schwarzem Rand unten in der Mitte, z. B. Live-Captions von Jynxzi/Speed). Getestet an
+    19 alten Clips: mit Untertiteln 0,25-1,0, ohne 0-0,12."""
+    import cv2, numpy as np
+    cap = cv2.VideoCapture(str(video))
+    n = int(cap.get(cv2.CAP_PROP_FRAME_COUNT)) or 1
+    treffer = gelesen = 0
+    for i in range(proben):
+        cap.set(cv2.CAP_PROP_POS_FRAMES, int(n * (i + 0.5) / proben))
+        ok, b = cap.read()
+        if not ok:
+            continue
+        gelesen += 1
+        H, W = b.shape[:2]
+        r = b[int(H * 0.85):H, int(W * 0.25):int(W * 0.75)]
+        f = 480 / max(1, r.shape[1])
+        r = cv2.resize(r, None, fx=f, fy=f)
+        h, w = r.shape[:2]
+        hsv = cv2.cvtColor(r, cv2.COLOR_BGR2HSV)
+        weiss = ((hsv[..., 2] > 205) & (hsv[..., 1] < 60)).astype(np.uint8)
+        rand = cv2.dilate((hsv[..., 2] < 60).astype(np.uint8), np.ones((3, 3), np.uint8))
+        text = cv2.morphologyEx(weiss & rand, cv2.MORPH_CLOSE,
+                                cv2.getStructuringElement(cv2.MORPH_RECT, (int(w * 0.03) + 1, 3)))
+        k, _, st, _ = cv2.connectedComponentsWithStats(text)
+        for j in range(1, k):
+            x, y, bw, bh, fl = st[j]
+            if w * 0.08 < bw < w * 0.95 and bh >= 6 and bw / bh > 3 and fl > bw * bh * 0.08:
+                treffer += 1
+                break
+    cap.release()
+    return treffer / max(1, gelesen)
+
+
 def clips_aus_top_clips(wc, kanal, liste, anzahl):
     """Lädt Top-Clips als Master, tippt sie mit Whisper ab und legt sie wie Clipper-Clips an."""
     clips, hoechste = [], max(1, liste[0]["views"])
@@ -149,6 +183,16 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
         if gesamt < 12.0:
             # 17.12.: Twitch-Clips unter 12 s ergaben 1-6-s-Clips (Levin 01.12.: mindestens ~12 s)
             log(f"  Top-Clip übersprungen (nur {gesamt:.0f} s): {eintrag['titel'][:50]}")
+            master.unlink(missing_ok=True)
+            continue
+        try:
+            ut = untertitel_anteil(master)
+        except Exception as fehler:
+            ut = 0.0
+            log(f"  Untertitel-Prüfung übersprungen ({fehler})")
+        if ut >= 0.25:
+            # 19.12.: 69 von 95 Clips flogen erst beim Einplanen raus, meist wegen fremder Untertitel
+            log(f"  Top-Clip übersprungen (eingebrannte Untertitel, {ut:.0%} der Bilder): {eintrag['titel'][:50]}")
             master.unlink(missing_ok=True)
             continue
         woerter = []
