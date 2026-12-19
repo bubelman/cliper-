@@ -146,6 +146,18 @@ def main():
         quelle, ziel = ARBEIT / ("q_" + name), ARBEIT / name
         try:
             urllib.request.urlretrieve(p["url"], quelle)
+            # 19.12. (Levin: „du kannst den Clip noch ändern, wenn die [Prüfer] Fehler finden“):
+            # optionales Feld "schnitt": [start, ende] in Sekunden -> Clip vorher neu zuschneiden
+            schnitt = p.get("schnitt")
+            if schnitt and len(schnitt) == 2 and float(schnitt[1]) - float(schnitt[0]) >= 12:
+                kurz = ARBEIT / ("s_" + name)
+                r0 = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{float(schnitt[0]):.2f}",
+                                     "-to", f"{float(schnitt[1]):.2f}", "-i", str(quelle),
+                                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+                                     "-c:a", "aac", "-b:a", "160k", str(kurz)])
+                if r0.returncode != 0 or not kurz.exists():
+                    raise RuntimeError("Zuschneiden fehlgeschlagen")
+                quelle = kurz
             if not brenne(quelle, ziel, p.get("oben", ""), p.get("ende", ""), p.get("teaser", True) is not False):
                 raise RuntimeError("ffmpeg fehlgeschlagen")
             p["teaser"] = bool(getattr(brenne, "teaser", False))
