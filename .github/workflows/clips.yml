@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: "17 4 * * *"    # 05:17 Uhr Winterzeit: Clips für den Puffer
     - cron: "17 13 * * *"   # 14:17 Uhr Winterzeit: zweiter Lauf
+    - cron: "47 16 * * *"   # 17:47 Uhr Winterzeit: dritter Lauf (19.12.: Puffer war fast leer), fertig vor dem Einplanen um 19:24
   workflow_dispatch:         # von Hand starten: Actions -> Clips machen -> Run workflow
   push:                      # Sonderauftrag: startet, wenn arbeit/auftrag.json gepusht wird
     branches: [main]
