@@ -2963,3 +2963,42 @@
 2026-12-20 10:11  Beste Clips: 2026-12-20_kaicenat_01_30s0.mp4 (64 P.)
 2026-12-20 10:11  1 Clips fertig. Lade für TikTok hoch ...
 2026-12-20 10:11  Fertig. Claude plant die Clips am Abend ein.
+2026-12-20 10:49  kaicenat: 3 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-20 10:49  kaicenat: 25 neue Top-Clips (7d), beste 5 zusammen 10231 Aufrufe
+2026-12-20 10:49  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-20 10:49  ishowspeed: 21 neue Top-Clips (7d), beste 5 zusammen 361 Aufrufe
+2026-12-20 10:49  jynxzi: 4 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-20 10:49  jynxzi: 17 neue Top-Clips (7d), beste 5 zusammen 6326 Aufrufe
+2026-12-20 10:49    Top-Clip übersprungen (eingebrannte Untertitel, 100% der Bilder): ???
+2026-12-20 10:49    Top-Clip übersprungen (nur 11 s): ron mail
+2026-12-20 10:49    Top-Clip übersprungen (eingebrannte Untertitel, 100% der Bilder): Amen 🙏
+2026-12-20 10:49    Top-Clip übersprungen (eingebrannte Untertitel, 88% der Bilder): W shoutout
+2026-12-20 10:49    Top-Clip übersprungen (eingebrannte Untertitel, 62% der Bilder): he was finna scam😂😂
+2026-12-20 10:50    Top-Clip übersprungen (eingebrannte Untertitel, 94% der Bilder): kai on some wat this guys talkin bout talkin be bo
+2026-12-20 10:50    Top-Clip übersprungen (eingebrannte Untertitel, 75% der Bilder): drawlin
+2026-12-20 10:50    Top-Clip übersprungen (eingebrannte Untertitel, 100% der Bilder): kai
+2026-12-20 10:50    Top-Clip 1: 2202 Aufrufe – Philippians 4:8
+2026-12-20 10:51    Top-Clip 2: 560 Aufrufe – one in a kirllion siege
+2026-12-20 10:51    Top-Clip übersprungen (eingebrannte Untertitel, 81% der Bilder): self order
+2026-12-20 10:52    Top-Clip 3: 206 Aufrufe – 1
+2026-12-20 10:52    Top-Clip übersprungen (nur 10 s): CANCELLED
+2026-12-20 10:52    Top-Clip übersprungen (nur 5 s): THE CLIP
+2026-12-20 10:52    Top-Clip übersprungen (eingebrannte Untertitel, 62% der Bilder): bobby fischer
+2026-12-20 10:54    Top-Clip 4: 540 Aufrufe – n word
+2026-12-20 10:54    Top-Clip übersprungen (nur 8 s): funny chat encounter
+2026-12-20 10:54    Top-Clip übersprungen (eingebrannte Untertitel, 75% der Bilder): ohne??
+2026-12-20 10:54    Top-Clip übersprungen (eingebrannte Untertitel, 38% der Bilder): W
+2026-12-20 10:54    Top-Clip übersprungen (eingebrannte Untertitel, 69% der Bilder): JYNXZI OPENS HIS OWN MAIL💔🥀
+2026-12-20 10:54  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-20 10:54    Gesicht bei 0.43/0.48 liegt mitten im Bild -> keine Facecam
+2026-12-20 10:54    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-20 10:54    Clip 2: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-20 10:55    Clip 3: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-20 10:56    Clip 4: kein Gesicht -> wird aussortiert
+2026-12-20 10:56    1 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-20 10:56    2026-12-20_jynxzi_01_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 7.6-26.8 s, 3 Pausen raus, 13.8 s
+2026-12-20 10:57    2026-12-20_jynxzi_02_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 42.1-60.0 s, 2 Pausen raus, 16.5 s
+2026-12-20 10:57    2026-12-20_jynxzi_03_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 36.8-60.0 s, 4 Pausen raus, 19.9 s
+2026-12-20 10:57  Beste Clips: 2026-12-20_jynxzi_01_30s0.mp4 (100 P.), 2026-12-20_jynxzi_02_20s0.mp4 (70 P.), 2026-12-20_jynxzi_03_30s0.mp4 (64 P.)
+2026-12-20 10:57  3 Clips fertig. Lade für TikTok hoch ...
+2026-12-20 10:58  Fertig. Claude plant die Clips am Abend ein.
