@@ -1973,5 +1973,33 @@
   "veredelt": true,
   "pruefer_note_neu": 6.3,
   "verbessert": "20.12. abends von Hand: Kernsatz als Cold Open statt Teaser, Ende direkt nach 'yourself', neuer Text oben; Datei an Levin im Chat"
+ },
+ {
+  "id": "2026-12-16_jynxzi_02_30s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261216-0027/2026-12-16_jynxzi_02_30s0.mp4",
+  "text": "Jynxzi yells for Brian in the final fight of Fortnite\nJynxzi was one of the last two players left in a Fortnite match.\nWould you have won that last fight?\n#jynxzi #fortnite #twitch #reels",
+  "title": "Jynxzi yells for Brian in the final fight of Fortnite",
+  "oben": "Final two players left... and Jynxzi panics",
+  "ende": "Would you have won that last fight?",
+  "network": "instagram",
+  "due": "2026-12-20T21:23:00+01:00",
+  "status": "offen",
+  "teaser": true,
+  "schnitt": [
+   0,
+   13.4
+  ]
+ },
+ {
+  "id": "2026-12-20_jynxzi_01_30s0",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261220-1058/2026-12-20_jynxzi_01_30s0.mp4",
+  "text": "Jynxzi has ONE rule if you want to be happy\nJynxzi says he only compares his wins today to his own wins yesterday.\nWho do you compare yourself to?\n#jynxzi #mindset #motivation #twitch",
+  "title": "Jynxzi has ONE rule if you want to be happy",
+  "oben": "Jynxzi's only rule for being happy:",
+  "ende": "Who do you compare yourself to?",
+  "network": "tiktok",
+  "due": "2026-12-21T20:37:00+01:00",
+  "status": "offen",
+  "teaser": false
  }
 ]
