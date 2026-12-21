@@ -3080,3 +3080,47 @@
 2026-12-20 20:21  ishowspeed: keine Top-Clips mit mind. 150 Aufrufen - nächster Kanal
 2026-12-20 20:21  Keine neuen Top-Clips - kein VOD-Ersatz, Lauf endet
 2026-12-20 20:21  Kein Video hat geklappt – heute keine neuen Clips.
+2026-12-21 10:44  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-21 10:44  ishowspeed: 26 neue Top-Clips (7d), beste 5 zusammen 720 Aufrufe
+2026-12-21 10:45  jynxzi: 5 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-21 10:45  jynxzi: 21 neue Top-Clips (7d), beste 5 zusammen 2713 Aufrufe
+2026-12-21 10:45  kaicenat: 5 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-21 10:45  kaicenat: 27 neue Top-Clips (7d), beste 5 zusammen 4205 Aufrufe
+2026-12-21 10:45    Top-Clip übersprungen (eingebrannte Untertitel, 50% der Bilder): LMAOO
+2026-12-21 10:45    Top-Clip übersprungen (eingebrannte Untertitel, 56% der Bilder): PDIDDLA IS CRAZY LOL
+2026-12-21 10:45    Top-Clip übersprungen (eingebrannte Untertitel, 81% der Bilder): ik
+2026-12-21 10:45    Top-Clip übersprungen (eingebrannte Untertitel, 100% der Bilder): v
+2026-12-21 10:45    Top-Clip übersprungen (eingebrannte Untertitel, 69% der Bilder): kai calls cops on kids
+2026-12-21 10:45    Top-Clip übersprungen (eingebrannte Untertitel, 88% der Bilder): W shoutout
+2026-12-21 10:45    Top-Clip übersprungen (eingebrannte Untertitel, 100% der Bilder): ???
+2026-12-21 10:45    Top-Clip übersprungen (eingebrannte Untertitel, 62% der Bilder): he was finna scam😂😂
+2026-12-21 10:45    Top-Clip übersprungen (nur 11 s): ron mail
+2026-12-21 10:46    Top-Clip übersprungen (eingebrannte Untertitel, 94% der Bilder): kai on some wat this guys talkin bout talkin be bo
+2026-12-21 10:46    Top-Clip übersprungen (eingebrannte Untertitel, 75% der Bilder): drawlin
+2026-12-21 10:46    Top-Clip übersprungen (eingebrannte Untertitel, 100% der Bilder): Amen 🙏
+2026-12-21 10:46    Top-Clip übersprungen (eingebrannte Untertitel, 100% der Bilder): kai
+2026-12-21 10:46    Top-Clip übersprungen (eingebrannte Untertitel, 75% der Bilder): window massacre
+2026-12-21 10:46    Top-Clip 1: 493 Aufrufe – LOL
+2026-12-21 10:47    Top-Clip übersprungen (eingebrannte Untertitel, 69% der Bilder): there is a blunder
+2026-12-21 10:47    Top-Clip übersprungen (nur 8 s): crashout
+2026-12-21 10:47    Top-Clip übersprungen (eingebrannte Untertitel, 88% der Bilder): nettt
+2026-12-21 10:47    Top-Clip übersprungen (nur 10 s): CANCELLED
+2026-12-21 10:47    Top-Clip übersprungen (nur 5 s): THE CLIP
+2026-12-21 10:47    Top-Clip übersprungen (eingebrannte Untertitel, 62% der Bilder): bobby fischer
+2026-12-21 10:47    Top-Clip übersprungen (eingebrannte Untertitel, 75% der Bilder): ohne??
+2026-12-21 10:47    Top-Clip übersprungen (nur 8 s): funny chat encounter
+2026-12-21 10:47    Top-Clip übersprungen (eingebrannte Untertitel, 38% der Bilder): W
+2026-12-21 10:47    Top-Clip übersprungen (eingebrannte Untertitel, 81% der Bilder): self order
+2026-12-21 10:47    Top-Clip übersprungen (eingebrannte Untertitel, 25% der Bilder): jynxzi completely crashed out after this round
+2026-12-21 10:47    Top-Clip 2: 384 Aufrufe – jynxzi walked into checkmate and lost it
+2026-12-21 10:47  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-21 10:47    Gesicht bei 0.46/0.40 liegt mitten im Bild -> keine Facecam
+2026-12-21 10:48    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-21 10:48    Gesicht bei 0.34/0.49 liegt mitten im Bild -> keine Facecam
+2026-12-21 10:48    Clip 2: Gesicht unten, keine Facecam erkannt -> wird aussortiert
+2026-12-21 10:48    1 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-21 10:49    2026-12-21_jynxzi_01.mp4: leiser Anfang -> startet 0.8 s später beim lauten Moment
+2026-12-21 10:49    2026-12-21_jynxzi_01_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 29.5-60.0 s, 5 Pausen raus, 24.5 s
+2026-12-21 10:49  Beste Clips: 2026-12-21_jynxzi_01_30s0.mp4 (72 P.)
+2026-12-21 10:49  1 Clips fertig. Lade für TikTok hoch ...
+2026-12-21 10:49  Fertig. Claude plant die Clips am Abend ein.
