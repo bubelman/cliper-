@@ -13,7 +13,7 @@ sys.path.insert(0, str(HIER))
 KANAELE = HIER / "kanaele.txt"
 ERLEDIGT = HIER / "arbeit" / "erledigte_videos.json"
 ANZAHL = 20          # so viele Clips macht der Clipper pro Video
-BEHALTEN = 10        # die besten 10 werden hochgeladen; Claude wählt daraus die 5 für TikTok
+BEHALTEN = 20        # 21.12. (Levin: „gerne mehr als nur 10 Clips pro Tag bewerten“): alle guten hochladen
 UNTERTITEL = False   # Untertitel automatisch einbrennen (True = an)
 CLIP_SEKUNDEN = 60   # Länge des Grund-Clips (Varianten werden daraus geschnitten)
 VORLAUF_SEKUNDEN = 4 # so viele Sekunden vor dem Höhepunkt starten
