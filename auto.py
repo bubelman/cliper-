@@ -191,6 +191,23 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
             ut = 0.0
             log(f"  Untertitel-Prüfung übersprungen ({fehler})")
         if ut >= 0.25:
+            # 21.12.: Kais AMP-Streams haben Live-Untertitel ganz unten (ca. 88-98 % der Höhe).
+            # 127 Top-Clips flogen deshalb raus. Erst versuchen, den unteren Rand wegzuschneiden.
+            try:
+                ohne = master.with_name(master.stem + "_ohne_ut.mp4")
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(master),
+                                "-vf", f"crop=iw:trunc(ih*{UNTEN_WEG}/2)*2:0:0", "-c:v", "libx264",
+                                "-preset", "veryfast", "-crf", "17", "-c:a", "copy", str(ohne)], check=True)
+                ut2 = untertitel_anteil(ohne)
+                if ut2 < 0.25:
+                    log(f"  Untertitel unten weggeschnitten ({ut:.0%} -> {ut2:.0%}): {eintrag['titel'][:50]}")
+                    shutil.move(str(ohne), str(master))
+                    ut = ut2
+                else:
+                    ohne.unlink(missing_ok=True)
+            except Exception as fehler:
+                log(f"  Untertitel-Zuschnitt übersprungen ({fehler})")
+        if ut >= 0.25:
             # 19.12.: 69 von 95 Clips flogen erst beim Einplanen raus, meist wegen fremder Untertitel
             log(f"  Top-Clip übersprungen (eingebrannte Untertitel, {ut:.0%} der Bilder): {eintrag['titel'][:50]}")
             master.unlink(missing_ok=True)
@@ -226,6 +243,7 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
     return clips
 
 
+UNTEN_WEG = 0.84      # 21.12.: Anteil der Bildhöhe, der bleibt, wenn unten Live-Untertitel sind
 HOOK_TWITCH = False   # 11.12.: eigener Text statt Twitch-Titel (YouTube-Update 1.10.2026)
 HOOK_SEKUNDEN = 2.5   # 01.12. Levin „ja“ zum Hook-Text: kurze Zeile groß im Bild, nur am Anfang
 
