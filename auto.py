@@ -964,7 +964,9 @@ def teste_varianten(wc):
                 ziel.unlink()
 
 
-def main():
+def main(ausser=(), anzahl=None):
+    """Ein Durchgang mit einem Kanal. Gibt (kanal, anzahl_clips) zurück, sonst (None, 0)."""
+    anzahl = anzahl or ANZAHL
     auftrag = None
     if AUFTRAG.exists():
         try:
@@ -976,7 +978,7 @@ def main():
         log(f"Sonderauftrag: {auftrag}")
     if not liste:
         log("kanaele.txt ist leer – bitte mindestens einen Kanal eintragen.")
-        return
+        return None, 0
 
     erledigt = json.loads(ERLEDIGT.read_text(encoding="utf-8")) if ERLEDIGT.exists() else []
 
@@ -1004,6 +1006,8 @@ def main():
         gesammelt = []
         for zeile in liste:
             kanal = zeile.split()[0]
+            if kanal in ausser:
+                continue
             try:
                 # 19.12. (Levin: „was machen andere besser“): große Clip-Kanäle posten Momente
                 # innerhalb von Stunden. Deshalb zuerst die Top-Clips der letzten 24 Stunden,
@@ -1035,7 +1039,7 @@ def main():
                 log(f"{kanal}: keine Top-Clips mit mind. {TOPCLIPS_MIN_VIEWS} Aufrufen - nächster Kanal")
                 continue
             irl = len(teile) > 1 and teile[1].lower() == "irl"
-            clips = clips_aus_top_clips(wc, kanal, kandidaten, ANZAHL)
+            clips = clips_aus_top_clips(wc, kanal, kandidaten, anzahl)
             if len(clips) >= TOPCLIPS_MIN:
                 wc.STATE["clips"] = clips
                 wc.STATE["titel"] = f"Top-Clips {kanal} ({TOPCLIPS_ZEITRAUM})"
@@ -1088,7 +1092,7 @@ def main():
 
     if not ziel:
         log("Kein Video hat geklappt – heute keine neuen Clips.")
-        return
+        return None, 0
 
     log("Bearbeite Clips (Facecam, Untertitel) ...")
     bearbeite_clips(wc, irl)
@@ -1152,7 +1156,7 @@ def main():
     if not wc.STATE["clips"]:
         log("Kein Clip hat die richtige Länge - heute keine neuen Clips.")
         ERLEDIGT.write_text(json.dumps(erledigt[-1000:], indent=1), encoding="utf-8")
-        return
+        return None, 0
     log("Beste Clips: " + ", ".join(f"{c.get('datei')} ({c.get('punkte', 0)} P.)"
                                       for c in wc.STATE["clips"]))
 
@@ -1177,6 +1181,43 @@ def main():
                                                  indent=1, ensure_ascii=False), encoding="utf-8")
         log(f"Vorschau: {len(neu)} Clips in clips/vorschau.json (nicht im Puffer).")
     log("Fertig. Claude plant die Clips am Abend ein.")
+    return kanal.lstrip("@"), len(wc.STATE["clips"])
+
+
+ZIEL_PRO_LAUF = 15   # 21.12. (Levin: „mehr als ein Streamer pro Lauf, auf jeden Fall“)
+
+
+def mehrere_kanaele():
+    """Erst der stärkste Kanal; bringt er weniger als ZIEL_PRO_LAUF Clips, mit dem nächsten
+    auffüllen (höchstens 3 Kanäle). arbeit/stand.json enthält am Ende die Clips aller Kanäle."""
+    benutzt, alle, titel = [], [], []
+    for _ in range(3):
+        rest = ZIEL_PRO_LAUF - len(alle)
+        if rest <= 0:
+            break
+        kanal, n = main(ausser=tuple(benutzt), anzahl=None if not benutzt else max(rest, 5))
+        if not kanal:
+            break
+        benutzt.append(kanal)
+        try:
+            import webclipper as wc
+            stand = json.loads(wc.STAND_DATEI.read_text(encoding="utf-8"))
+            for c in stand.get("clips", []):
+                c.setdefault("kanal", kanal)
+            alle += stand.get("clips", [])
+            titel.append(stand.get("titel", kanal))
+        except Exception as fehler:
+            log(f"Stand nicht gelesen ({fehler})")
+        if AUFTRAG.exists():
+            break       # Sonderauftrag: nur ein Durchgang
+        if len(alle) < ZIEL_PRO_LAUF:
+            log(f"Erst {len(alle)} Clips - fülle mit dem nächsten Kanal auf")
+    if len(benutzt) > 1:
+        import webclipper as wc
+        stand = json.loads(wc.STAND_DATEI.read_text(encoding="utf-8"))
+        stand["clips"], stand["titel"] = alle, " + ".join(titel)
+        wc.STAND_DATEI.write_text(json.dumps(stand), encoding="utf-8")
+        log(f"Lauf fertig: {len(alle)} Clips von {', '.join(benutzt)}")
 
 
 if __name__ == "__main__":
@@ -1187,7 +1228,7 @@ if __name__ == "__main__":
     SPERRE.parent.mkdir(exist_ok=True)
     SPERRE.write_text(time.strftime("%Y-%m-%d %H:%M"), encoding="utf-8")
     try:
-        main()
+        mehrere_kanaele()
     finally:
         SPERRE.unlink(missing_ok=True)
         AUFTRAG.unlink(missing_ok=True)     # Sonderauftrag gilt nur für einen Lauf
