@@ -52,3 +52,6 @@ Vorbild: YouTube-Clip 20.12. (Jynxzi „only rule for being happy“). Prüfer-N
 - Ist im Clip ein bekannter Gast (Schauspieler, Sportler, Musiker, anderer großer Streamer) oder ein großes Spiel bzw. Ereignis (z. B. GTA 6) klar zu sehen oder zu hören, gibt das bei der Auswahl einen Plus-Punkt (bei Prüfer-Noten: +0,5 auf die Gesamtnote, nur für die Reihenfolge, höchstens bis 10).
 - Das ist KEIN Automatismus: Ein Promi-Clip ohne echte Reaktion, ohne gutes Ende oder mit schlechtem Bild wird nicht genommen, nur weil ein Promi drin ist. Ein starker Clip ohne Promi schlägt einen schwachen Promi-Clip.
 - Nur zählen, was man im Clip sieht oder hört (Transkript, twitch_titel, Standbilder). Keinen Promi erfinden oder vermuten.
+
+## Prüfpunkt Reaktion (Levin 21.12.2026: „das ist auch gut“)
+Die Prüfer im 12-Uhr-Task geben zusätzlich eine sechste Note: **Reaktion** = Gibt es in den ersten 2 Sekunden (inklusive Cold Open) eine sichtbare, echte Reaktion (Lachen, Schreien, Schock, große Geste, Gesichtsausdruck)? Grund: Die besten Shorts hatten alle sofort eine (Jynxzi Ketchup-Chips 2.612, Kai Mackie-Memes 2.145). Der ruhige Talk-Clip vom 20.12. kam nicht über 7. Beim Cold Open lieber die Reaktion zeigen als einen ruhigen Satz.
