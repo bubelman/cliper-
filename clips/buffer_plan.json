@@ -2035,42 +2035,57 @@
  },
  {
   "id": "2026-12-16_kaicenat_07_30s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261216-1832/2026-12-16_kaicenat_07_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261221-1848/2026-12-16_kaicenat_07_30s0.mp4",
   "text": "Kai Cenat: RDJ asked him \"Where are you from, kid?\"\nRobert Downey Jr. visited Kai's stream with the Marvel cast.\nWould you have corrected Iron Man?\n#kaicenat #rdj #ironman #twitch #reels",
   "title": "Kai Cenat: RDJ asked him \"Where are you from, kid?\"",
   "oben": "RDJ hit Kai with Tony Stark's Spider-Man line...",
   "ende": "Would you have corrected Iron Man?",
   "network": "instagram",
   "due": "2026-12-21T21:23:00+01:00",
-  "status": "offen",
-  "teaser": true
+  "status": "geplant",
+  "teaser": true,
+  "coldopen_genutzt": [
+   3.55,
+   4.95
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261216-1832/2026-12-16_kaicenat_07_30s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b2974b8e908067196703c2f"
  },
  {
   "id": "2026-12-20_jynxzi_01_30s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261220-1058/2026-12-20_jynxzi_01_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261221-1848/2026-12-20_jynxzi_01_30s0.mp4",
   "text": "Jynxzi has ONE rule if you want to be happy\nJynxzi says he only compares his wins today to his own wins yesterday.\nWho do you compare yourself to?\n#jynxzi #mindset #motivation #twitch #reels",
   "title": "Jynxzi has ONE rule if you want to be happy",
   "oben": "Jynxzi's only rule for being happy:",
   "ende": "Who do you compare yourself to?",
   "network": "instagram",
   "due": "2026-12-22T18:13:00+01:00",
-  "status": "offen",
-  "teaser": false
+  "status": "geplant",
+  "teaser": false,
+  "coldopen_genutzt": null,
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261220-1058/2026-12-20_jynxzi_01_30s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b2974b909c616b361aed639"
  },
  {
   "id": "2026-12-21_jynxzi_01_30s0",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261221-1049/2026-12-21_jynxzi_01_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261221-1848/2026-12-21_jynxzi_01_30s0.mp4",
   "text": "Jynxzi wants to fire EVERYONE in Tampa…\nJynxzi says Tampa can't even rebuild after giving Baker a three-year deal.\nPanthers winning the Super Bowl: yes or no?\n#jynxzi #buccaneers #nfl #twitch",
   "title": "Jynxzi wants to fire EVERYONE in Tampa…",
   "oben": "Jynxzi's Bucs fan meltdown...",
   "ende": "Panthers winning the Super Bowl: yes or no?",
   "network": "tiktok",
   "due": "2026-12-22T20:37:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "teaser": false,
   "schnitt": [
    3.3,
    24.5
-  ]
+  ],
+  "coldopen_genutzt": null,
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261221-1049/2026-12-21_jynxzi_01_30s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b2974ba09c616b361aed63a"
  }
 ]
