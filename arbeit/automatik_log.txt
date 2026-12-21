@@ -3160,3 +3160,65 @@
 2026-12-21 11:49    Top-Clip übersprungen (eingebrannte Untertitel, 100% der Bilder): new
 2026-12-21 11:49  Keine neuen Top-Clips - kein VOD-Ersatz, Lauf endet
 2026-12-21 11:49  Kein Video hat geklappt – heute keine neuen Clips.
+2026-12-21 16:34  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-21 16:34  ishowspeed: 29 neue Top-Clips (7d), beste 5 zusammen 837 Aufrufe
+2026-12-21 16:34  jynxzi: 5 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-21 16:34  jynxzi: 19 neue Top-Clips (7d), beste 5 zusammen 3271 Aufrufe
+2026-12-21 16:34  kaicenat: 5 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-21 16:34  kaicenat: 27 neue Top-Clips (7d), beste 5 zusammen 5416 Aufrufe
+2026-12-21 16:35    Untertitel unten weggeschnitten (50% -> 0%): LMAOO
+2026-12-21 16:36    Top-Clip 1: 3449 Aufrufe – LMAOO
+2026-12-21 16:36    Untertitel unten weggeschnitten (56% -> 0%): PDIDDLA IS CRAZY LOL
+2026-12-21 16:37    Top-Clip 2: 957 Aufrufe – PDIDDLA IS CRAZY LOL
+2026-12-21 16:38    Untertitel unten weggeschnitten (81% -> 0%): ik
+2026-12-21 16:39    Top-Clip 3: 417 Aufrufe – ik
+2026-12-21 16:39    Untertitel unten weggeschnitten (100% -> 0%): v
+2026-12-21 16:40    Top-Clip 4: 318 Aufrufe – v
+2026-12-21 16:40    Untertitel unten weggeschnitten (69% -> 0%): kai calls cops on kids
+2026-12-21 16:41    Top-Clip 5: 275 Aufrufe – kai calls cops on kids
+2026-12-21 16:41    Untertitel unten weggeschnitten (88% -> 0%): W shoutout
+2026-12-21 16:42    Top-Clip 6: 7045 Aufrufe – W shoutout
+2026-12-21 16:42    Untertitel unten weggeschnitten (100% -> 0%): ???
+2026-12-21 16:42    Top-Clip 7: 6723 Aufrufe – ???
+2026-12-21 16:43    Untertitel unten weggeschnitten (62% -> 0%): he was finna scam😂😂
+2026-12-21 16:43    Top-Clip 8: 3595 Aufrufe – he was finna scam😂😂
+2026-12-21 16:43    Top-Clip übersprungen (nur 11 s): ron mail
+2026-12-21 16:43    Untertitel unten weggeschnitten (94% -> 0%): kai on some wat this guys talkin bout talkin be bo
+2026-12-21 16:44    Top-Clip 9: 1799 Aufrufe – kai on some wat this guys talkin bout talkin be bout🤣😭
+2026-12-21 16:44    Untertitel unten weggeschnitten (75% -> 0%): drawlin
+2026-12-21 16:45    Top-Clip 10: 1336 Aufrufe – drawlin
+2026-12-21 16:46    Untertitel unten weggeschnitten (100% -> 0%): Amen 🙏
+2026-12-21 16:46    Top-Clip 11: 1328 Aufrufe – Amen 🙏
+2026-12-21 16:47    Untertitel unten weggeschnitten (100% -> 0%): kai
+2026-12-21 16:47    Top-Clip 12: 852 Aufrufe – kai
+2026-12-21 16:47  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-21 16:47    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-21 16:48    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-21 16:49    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-21 16:49    Clip 4: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-21 16:50    Clip 5: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-21 16:51    Gesicht bei 0.47/0.64 liegt mitten im Bild -> keine Facecam
+2026-12-21 16:51    Clip 6: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-21 16:51    4 feste Gesichter -> Kamera-Szene, keine Facecam
+2026-12-21 16:51    Clip 7: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-21 16:52    Clip 8: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-21 16:52    Clip 9: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-21 16:53    Clip 10: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-21 16:54    Clip 11: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-21 16:54    Clip 12: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-21 16:55    1 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-21 16:55    2026-12-21_kaicenat_06_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 4.1-30.0 s, 0 Pausen raus, 25.9 s
+2026-12-21 16:55    2026-12-21_kaicenat_07.mp4: leiser Anfang -> startet 1.0 s später beim lauten Moment
+2026-12-21 16:56    2026-12-21_kaicenat_07_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 9.9-23.9 s, 0 Pausen raus, 14.0 s
+2026-12-21 16:56    2026-12-21_kaicenat_08.mp4: leiser Anfang -> startet 1.9 s später beim lauten Moment
+2026-12-21 16:56    2026-12-21_kaicenat_08_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 3.6-16.7 s, 1 Pausen raus, 12.6 s
+2026-12-21 16:57    2026-12-21_kaicenat_01_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 4.9-30.5 s, 0 Pausen raus, 25.6 s
+2026-12-21 16:58    2026-12-21_kaicenat_09_25s1.mp4: Variante 25s, 1s vor Höhepunkt, Schnitt 7.9-23.9 s, 0 Pausen raus, 16.0 s
+2026-12-21 16:58    2026-12-21_kaicenat_11_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 3.7-24.7 s, 0 Pausen raus, 21.0 s
+2026-12-21 16:59    2026-12-21_kaicenat_02_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 21.6-36.8 s, 0 Pausen raus, 15.2 s
+2026-12-21 16:59    2026-12-21_kaicenat_12_30s1.mp4: Variante 30s, 1s vor Höhepunkt, Schnitt 2.8-30.0 s, 1 Pausen raus, 26.4 s
+2026-12-21 17:00    2026-12-21_kaicenat_03_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 2.6-22.4 s, 1 Pausen raus, 19.1 s
+2026-12-21 17:01    2026-12-21_kaicenat_04_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 15.0-30.0 s, 0 Pausen raus, 15.0 s
+2026-12-21 17:01  Beste Clips: 2026-12-21_kaicenat_06_30s0.mp4 (142 P.), 2026-12-21_kaicenat_07_20s0.mp4 (138 P.), 2026-12-21_kaicenat_08_30s0.mp4 (102 P.), 2026-12-21_kaicenat_01_30s0.mp4 (100 P.), 2026-12-21_kaicenat_09_25s1.mp4 (81 P.), 2026-12-21_kaicenat_11_30s0.mp4 (75 P.), 2026-12-21_kaicenat_02_30s0.mp4 (71 P.), 2026-12-21_kaicenat_12_30s1.mp4 (70 P.), 2026-12-21_kaicenat_03_30s0.mp4 (65 P.), 2026-12-21_kaicenat_04_30s0.mp4 (64 P.)
+2026-12-21 17:01  10 Clips fertig. Lade für TikTok hoch ...
+2026-12-21 17:01  Fertig. Claude plant die Clips am Abend ein.
