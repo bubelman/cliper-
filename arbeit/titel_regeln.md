@@ -40,3 +40,9 @@ Folgen für die Auswahl:
 - Gaming-Action und klare Reaktionen vor langen Gesprächen (unsere Zahlen: Talk-Clips halten schlechter).
 - TikTok: eher kürzere Clips (15–22 s), damit mehr Leute bis zum Ende schauen und der Clip loopt.
 - Ende direkt nach der Pointe/Reaktion, damit der Clip sauber loopt.
+
+## Cold Open, Ende und Text oben (Levin 21.12.2026: „es ist viel besser, kannst du das bei allen so machen“)
+Vorbild: YouTube-Clip 20.12. (Jynxzi „only rule for being happy“). Prüfer-Note vorher 5,5, mit Cold Open 6,5.
+- **Cold Open:** Jeder Clip startet mit dem stärksten GANZEN Satz bzw. der Reaktion (Kernaussage, Ausruf, Lachen), danach läuft der Clip normal. Kein Satzfetzen. Für jeden Eintrag in buffer_plan.json das Feld `"coldopen": [von, bis]` setzen, in Sekunden im gelieferten Clip (wie „schnitt“). Zeiten aus `woerter_clip` in arbeit/stand.json bzw. älteren Ständen nehmen (Wortzeiten im fertigen Clip). Von 0,05 s vor dem ersten Wort bis 0,1 s nach dem letzten Wort, 1,5–4 s lang, Start frühestens bei 2 s. Bei Clips mit Überraschung lieber die Reaktion zeigen als die Auflösung verraten. Fehlt `woerter_clip` (Clips vor dem 21.12.), schneidet veredeln.py automatisch den ganzen Satz um den lautesten Moment.
+- **Ende:** direkt nach dem letzten Satz bzw. der Reaktion. Kein stiller Auslauf, kein einzelnes Nachwort nach langer Pause. auto.py macht das seit 21.12. automatisch. Bei älteren Clips mit Feld `"schnitt"` nachkürzen (mindestens 12 s).
+- **Text oben:** stellt die Frage, die der Cold Open aufwirft, ohne die Antwort zu verraten. Ein Doppelpunkt am Ende ist gut („Jynxzi's only rule for being happy:“). Nicht „The only person X compares himself to…“, wenn die Antwort offensichtlich ist.

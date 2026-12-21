@@ -772,6 +772,49 @@ def heikel(text):
     return any(w in t for w in HEIKEL)
 
 
+def woerter_im_clip(c, teile):
+    """Wortzeiten aus dem Twitch-Clip auf den fertigen Clip (ohne herausgeschnittene Pausen) umrechnen."""
+    aus, versatz = [], 0.0
+    for a, b in teile:
+        for s_, e_, w in (x for x in (c.get("woerter") or []) if len(x) == 3):
+            if a - 0.05 <= s_ < b:
+                aus.append([round(versatz + s_ - a, 2), round(versatz + min(e_, b) - a, 2), w])
+        versatz += b - a
+    return aus
+
+
+def sauberes_ende(c, quelle, teile):
+    woerter = [w for w in (c.get("woerter") or []) if len(w) == 3]
+    a_letzt, b_letzt = teile[-1]
+    drin = [w for w in woerter if teile[0][0] <= w[0] < b_letzt]
+    if len(drin) < 3:
+        return teile
+    gesamt = sum(b - a for a, b in teile)
+    werte = lautstaerke(quelle)
+    alle = sorted(db for t_, db in werte if teile[0][0] <= t_ < b_letzt)
+    if not alle:
+        return teile
+    laut = alle[int(len(alle) * 0.8)]
+    def laut_zwischen(x, y):
+        return any(x <= t_ < y and db >= laut for t_, db in werte)
+    # einzelnes Nachwort nach >= 1,5 s Pause weglassen
+    letztes, davor = drin[-1], drin[-2]
+    if (letztes[0] - davor[1] >= 1.5 and not laut_zwischen(letztes[0], letztes[1] + 0.3)
+            and davor[1] > a_letzt):
+        neues = davor[1] + 0.35
+        if gesamt - (b_letzt - neues) >= 12:
+            log(f"  {c['datei']}: Nachwort „{letztes[2]}“ nach Pause weg")
+            teile = teile[:-1] + [(a_letzt, neues)]
+            b_letzt, drin = neues, drin[:-1]
+    # stiller Auslauf: nach dem letzten Wort höchstens 0,35 s, außer es kommt noch Lachen/Schrei
+    ende_wort = drin[-1][1]
+    if ende_wort > a_letzt and b_letzt - ende_wort > 0.6 and not laut_zwischen(ende_wort + 0.2, b_letzt):
+        neues = ende_wort + 0.35
+        if sum(b - a for a, b in teile) - (b_letzt - neues) >= 12:
+            teile = teile[:-1] + [(a_letzt, neues)]
+    return teile
+
+
 def teste_varianten(wc):
     for i, c in enumerate(wc.STATE["clips"]):
         laenge, vor = VARIANTEN[i % len(VARIANTEN)]
@@ -828,6 +871,13 @@ def teste_varianten(wc):
             teile.append((pos, ende))
         if not teile:
             teile = [(start, ende)]
+        # 21.12. (Levin: „es ist viel besser, mach das bei allen so“): Ende direkt nach dem
+        # letzten Satz - kein stiller Auslauf, kein einzelnes Nachwort nach langer Pause
+        # (z. B. „... Literally.“), solange es kein lauter Ausruf ist und 12 s bleiben.
+        try:
+            teile = sauberes_ende(c, quelle, teile)
+        except Exception as fehler:
+            log(f"  Ende-Feinschnitt übersprungen ({fehler})")
         dauer = sum(b - a for a, b in teile)
         if dauer < 12 and len(teile) > 1:
             # 28.11.: zu kurz geworden (z. B. 4,7 s) -> Pausen drinlassen
@@ -886,6 +936,8 @@ def teste_varianten(wc):
             if ende - start > laenge + 3:
                 c["verlaengert"] = True     # guter Clip, läuft länger als die Variante
             c["schnitt"] = f"{start:.1f}-{ende:.1f}, {len(teile) - 1} Pausen raus"
+            # 21.12.: Wörter mit Zeiten im FERTIGEN Clip - damit wählt der Task den Cold Open
+            c["woerter_clip"] = woerter_im_clip(c, teile)
             log(f"  {ziel.name}: Variante {c['variante']}, Schnitt {start:.1f}-{ende:.1f} s, "
                 f"{len(teile) - 1} Pausen raus, {dauer:.1f} s")
         else:

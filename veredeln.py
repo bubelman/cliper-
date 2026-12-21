@@ -81,30 +81,63 @@ def lautester_moment(datei, fenster=0.5):
     return (best_i + n / 2) / 10.0
 
 
-def brenne(quelle, ziel, oben, ende, teaser=True):
+def stille(datei, db=-30, mind=0.2):
+    """Sprechpausen (Start, Ende) - für Cold Opens, die nicht mitten im Wort anfangen."""
+    r = subprocess.run(["ffmpeg", "-i", str(datei), "-af", f"silencedetect=n={db}dB:d={mind}", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    st = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r.stderr)]
+    en = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r.stderr)]
+    return list(zip(st, en + [dauer(datei)] * (len(st) - len(en))))
+
+
+def satz_um(datei, spitze, d):
+    """21.12. (Levin: „es ist viel besser, mach das bei allen so“): statt eines Fetzens um den
+    lautesten Moment den ganzen Satz/Ausruf zwischen zwei Sprechpausen als Cold Open nehmen."""
+    pausen = stille(datei)
+    von = max([e for s, e in pausen if e <= spitze] + [0.0])
+    bis = min([s for s, e in pausen if s >= spitze] + [d])
+    von, bis = max(0.0, von - 0.05), min(d, bis + 0.1)
+    if 1.0 <= bis - von <= COLD_MAX:
+        return von, bis
+    return None
+
+
+COLD_MAX = 3.5
+
+
+def brenne(quelle, ziel, oben, ende, teaser=True, coldopen=None):
     d = dauer(quelle)
     filter_ = []
-    # Teaser: lautester Moment kurz vorweg, wenn er nicht ohnehin am Anfang liegt
-    t_von = None
+    # Cold Open: 1) vom Task gewählter Kernsatz (Feld "coldopen": [von, bis]),
+    # 2) sonst der ganze Satz um den lautesten Moment, 3) sonst 1,4 s um den lautesten Moment
+    t_von = t_bis = None
     spitze = lautester_moment(quelle) if d >= 12 else None
     if teaser and d >= 12:
-        if spitze is not None and spitze >= 3.5:
-            t_von = max(0.0, min(spitze - 0.9, d - TEASER_SEK))
-    if t_von is not None:
-        d += TEASER_SEK
+        if coldopen and len(coldopen) == 2:
+            a, b = max(0.0, float(coldopen[0])), min(d, float(coldopen[1]))
+            if 0.8 <= b - a <= 4.5 and a >= 1.5:
+                t_von, t_bis = a, b
+        if t_von is None and spitze is not None and spitze >= 3.5:
+            satz = satz_um(quelle, spitze, d)
+            if satz and satz[0] >= 2.0:
+                t_von, t_bis = satz
+            else:
+                t_von = max(0.0, min(spitze - 0.9, d - TEASER_SEK))
+                t_bis = t_von + TEASER_SEK
+    t_len = (t_bis - t_von) if t_von is not None else 0.0
+    d += t_len
     if oben:
         filter_ += text_filter(oben, 0, min(OBEN_SEK, d))
     if ende and d > OBEN_SEK + ENDE_SEK:
         filter_ += text_filter(ende, d - ENDE_SEK, d + 1)
     if not filter_ and t_von is None:
         return False
-    # Punch-In (14.12., Tutorials): kurzer Zoom 1,12x auf den Höhepunkt (und im Teaser)
+    # Punch-In (14.12., Tutorials): kurzer Zoom 1,12x auf den Höhepunkt (und im Cold Open)
     zooms = []
     if spitze is not None:
-        versatz = TEASER_SEK if t_von is not None else 0.0
-        zooms.append((spitze + versatz - 0.3, spitze + versatz + 1.0))
-        if t_von is not None:
-            zooms.append((0.0, TEASER_SEK))
+        zooms.append((spitze + t_len - 0.3, spitze + t_len + 1.0))
+    if t_von is not None:
+        zooms.append((0.0, t_len))
     zoom = ""
     if zooms:
         an = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in zooms)
@@ -115,9 +148,9 @@ def brenne(quelle, ziel, oben, ende, teaser=True):
         fc = f"[0:v]null[vz]{zoom if zoom else ';[vz]null[vt]'};[vt]null{text}[v]"
         befehl = ["-filter_complex", fc, "-map", "[v]", "-map", "0:a", "-c:a", "copy"]
     else:
-        t_bis = t_von + TEASER_SEK
         fc = (f"[0:v]trim={t_von:.2f}:{t_bis:.2f},setpts=PTS-STARTPTS[tv];"
-              f"[0:a]atrim={t_von:.2f}:{t_bis:.2f},asetpts=PTS-STARTPTS[ta];"
+              f"[0:a]atrim={t_von:.2f}:{t_bis:.2f},asetpts=PTS-STARTPTS,"
+              f"afade=t=in:d=0.04,afade=t=out:st={max(0, t_len - 0.06):.2f}:d=0.06[ta];"
               "[0:v]setpts=PTS-STARTPTS[gv];[0:a]asetpts=PTS-STARTPTS[ga];"
               f"[tv][ta][gv][ga]concat=n=2:v=1:a=1[vz][a]{zoom};[vt]null{text}[v]")
         befehl = ["-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:a", "aac", "-b:a", "160k"]
@@ -125,6 +158,7 @@ def brenne(quelle, ziel, oben, ende, teaser=True):
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                         "-movflags", "+faststart", str(ziel)])
     brenne.teaser = t_von is not None
+    brenne.coldopen = [round(t_von, 2), round(t_bis, 2)] if t_von is not None else None
     return r.returncode == 0 and ziel.exists() and ziel.stat().st_size > 50000
 
 
@@ -149,6 +183,9 @@ def main():
             # 19.12. (Levin: „du kannst den Clip noch ändern, wenn die [Prüfer] Fehler finden“):
             # optionales Feld "schnitt": [start, ende] in Sekunden -> Clip vorher neu zuschneiden
             schnitt = p.get("schnitt")
+            cold = p.get("coldopen")       # Sekunden im Original-Clip wie "schnitt"
+            if schnitt and cold and len(cold) == 2:
+                cold = [float(cold[0]) - float(schnitt[0]), float(cold[1]) - float(schnitt[0])]
             if schnitt and len(schnitt) == 2 and float(schnitt[1]) - float(schnitt[0]) >= 12:
                 kurz = ARBEIT / ("s_" + name)
                 r0 = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{float(schnitt[0]):.2f}",
@@ -158,9 +195,10 @@ def main():
                 if r0.returncode != 0 or not kurz.exists():
                     raise RuntimeError("Zuschneiden fehlgeschlagen")
                 quelle = kurz
-            if not brenne(quelle, ziel, p.get("oben", ""), p.get("ende", ""), p.get("teaser", True) is not False):
+            if not brenne(quelle, ziel, p.get("oben", ""), p.get("ende", ""), p.get("teaser", True) is not False, cold):
                 raise RuntimeError("ffmpeg fehlgeschlagen")
             p["teaser"] = bool(getattr(brenne, "teaser", False))
+            p["coldopen_genutzt"] = getattr(brenne, "coldopen", None)
             r = subprocess.run(["gh", "release", "upload", tag, str(ziel), "--clobber", "-R", repo],
                                capture_output=True, text=True)
             if r.returncode != 0:
