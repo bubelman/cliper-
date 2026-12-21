@@ -3324,3 +3324,36 @@
 2026-12-21 22:08  Fertig. Claude plant die Clips am Abend ein.
 2026-12-21 22:08  Erst 7 Clips - fülle mit dem nächsten Kanal auf
 2026-12-21 22:08  Lauf fertig: 7 Clips von kaicenat, jynxzi, ishowspeed
+2026-12-21 23:17  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-21 23:17  ishowspeed: 27 neue Top-Clips (7d), beste 5 zusammen 605 Aufrufe
+2026-12-21 23:17  jynxzi: 1 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-21 23:17  jynxzi: 12 neue Top-Clips (7d), beste 5 zusammen 7010 Aufrufe
+2026-12-21 23:17  kaicenat: 2 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-21 23:17  kaicenat: 14 neue Top-Clips (7d), beste 5 zusammen 4510 Aufrufe
+2026-12-21 23:17    Top-Clip übersprungen (eingebrannte Untertitel, 88% der Bilder): nettt
+2026-12-21 23:17    Top-Clip übersprungen (nur 10 s): CANCELLED
+2026-12-21 23:17    Top-Clip übersprungen (nur 5 s): THE CLIP
+2026-12-21 23:17    Top-Clip übersprungen (nur 8 s): funny chat encounter
+2026-12-21 23:18    Untertitel unten weggeschnitten (81% -> 0%): jynxzi cooks
+2026-12-21 23:18    Top-Clip 1: 453 Aufrufe – jynxzi cooks
+2026-12-21 23:18  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-21 23:18    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-21 23:20    2026-12-21_jynxzi_03_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 17.9-46.7 s, 6 Pausen raus, 21.6 s
+2026-12-21 23:20  Beste Clips: 2026-12-21_jynxzi_03_30s0.mp4 (116 P.)
+2026-12-21 23:20  1 Clips fertig. Lade für TikTok hoch ...
+2026-12-21 23:20  Fertig. Claude plant die Clips am Abend ein.
+2026-12-21 23:20  Erst 1 Clips - fülle mit dem nächsten Kanal auf
+2026-12-21 23:20  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-21 23:20  ishowspeed: 27 neue Top-Clips (7d), beste 5 zusammen 606 Aufrufe
+2026-12-21 23:20  kaicenat: 2 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-21 23:20  kaicenat: 13 neue Top-Clips (7d), beste 5 zusammen 4621 Aufrufe
+2026-12-21 23:20    Top-Clip übersprungen (nur 11 s): AMP GETS PULLED OVER
+2026-12-21 23:21    Untertitel unten weggeschnitten (88% -> 0%): ayo?
+2026-12-21 23:21    Top-Clip 1: 223 Aufrufe – ayo?
+2026-12-21 23:21    Top-Clip übersprungen (nur 11 s): ron mail
+2026-12-21 23:21    Top-Clip übersprungen (nur 5 s): sex
+2026-12-21 23:21  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-21 23:21    Clip 1: Sprecher-Wechsel bei 16s, 18s, 23s
+2026-12-21 23:21    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-21 23:22    1 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-21 23:22  Kein Clip hat die richtige Länge - heute keine neuen Clips.
