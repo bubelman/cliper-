@@ -3459,3 +3459,38 @@
 2026-12-22 19:58    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
 2026-12-22 19:59    1 Clip(s) mit heiklem Inhalt aussortiert
 2026-12-22 19:59  Kein Clip hat die richtige Länge - heute keine neuen Clips.
+2026-12-22 21:42  jynxzi: 2 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-22 21:42  jynxzi: 16 neue Top-Clips (7d), beste 5 zusammen 11114 Aufrufe
+2026-12-22 21:42  kaicenat: 1 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-22 21:42  kaicenat: 12 neue Top-Clips (7d), beste 5 zusammen 9770 Aufrufe
+2026-12-22 21:43  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-22 21:43  ishowspeed: 30 neue Top-Clips (7d), beste 5 zusammen 689 Aufrufe
+2026-12-22 21:43    Top-Clip übersprungen (eingebrannte Untertitel, 31% der Bilder): thats my what???
+2026-12-22 21:43    Top-Clip übersprungen (nur 5 s): brill
+2026-12-22 21:43    Top-Clip übersprungen (nur 10 s): CANCELLED
+2026-12-22 21:43    Top-Clip übersprungen (nur 5 s): THE CLIP
+2026-12-22 21:43    Top-Clip übersprungen (nur 8 s): funny chat encounter
+2026-12-22 21:43    Top-Clip übersprungen (nur 11 s): AMP GETS PULLED OVER
+2026-12-22 21:43    Top-Clip übersprungen (nur 11 s): ron mail
+2026-12-22 21:44    Untertitel unten weggeschnitten (0.84, 94% -> 0%): jk
+2026-12-22 21:44    Top-Clip 1: 167 Aufrufe – jk
+2026-12-22 21:44  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-22 21:44    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-22 21:45    2026-12-22_ishowspeed_03_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 2.9-30.0 s, 0 Pausen raus, 27.1 s
+2026-12-22 21:45  Beste Clips: 2026-12-22_ishowspeed_03_30s0.mp4 (100 P.)
+2026-12-22 21:45  1 Clips fertig. Lade für TikTok hoch ...
+2026-12-22 21:45  Fertig. Claude plant die Clips am Abend ein.
+2026-12-22 21:45  Erst 1 Clips - fülle mit dem nächsten Kanal auf
+2026-12-22 21:45  jynxzi: 2 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-22 21:45  jynxzi: 16 neue Top-Clips (7d), beste 5 zusammen 11116 Aufrufe
+2026-12-22 21:45  kaicenat: 1 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-22 21:45  kaicenat: 12 neue Top-Clips (7d), beste 5 zusammen 9777 Aufrufe
+2026-12-22 21:46    Top-Clip übersprungen (eingebrannte Untertitel, 31% der Bilder): thats my what???
+2026-12-22 21:46    Top-Clip übersprungen (nur 5 s): brill
+2026-12-22 21:46    Top-Clip übersprungen (nur 10 s): CANCELLED
+2026-12-22 21:46    Top-Clip übersprungen (nur 5 s): THE CLIP
+2026-12-22 21:46    Top-Clip übersprungen (nur 8 s): funny chat encounter
+2026-12-22 21:46    Top-Clip übersprungen (nur 11 s): AMP GETS PULLED OVER
+2026-12-22 21:46    Top-Clip übersprungen (nur 11 s): ron mail
+2026-12-22 21:46  Keine neuen Top-Clips - kein VOD-Ersatz, Lauf endet
+2026-12-22 21:46  Kein Video hat geklappt – heute keine neuen Clips.
