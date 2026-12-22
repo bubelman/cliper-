@@ -190,17 +190,26 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
         except Exception as fehler:
             ut = 0.0
             log(f"  Untertitel-Prüfung übersprungen ({fehler})")
-        if ut >= 0.25:
+        for anteil in (UNTEN_WEG, UNTEN_WEG2):
+            if ut < 0.25:
+                break
             # 21.12.: Kais AMP-Streams haben Live-Untertitel ganz unten (ca. 88-98 % der Höhe).
             # 127 Top-Clips flogen deshalb raus. Erst versuchen, den unteren Rand wegzuschneiden.
+            # 22.12.: zweiter Versuch mit UNTEN_WEG2, aber nur wenn danach noch ein Gesicht da ist.
             try:
                 ohne = master.with_name(master.stem + "_ohne_ut.mp4")
                 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(master),
-                                "-vf", f"crop=iw:trunc(ih*{UNTEN_WEG}/2)*2:0:0", "-c:v", "libx264",
+                                "-vf", f"crop=iw:trunc(ih*{anteil}/2)*2:0:0", "-c:v", "libx264",
                                 "-preset", "veryfast", "-crf", "17", "-c:a", "copy", str(ohne)], check=True)
                 ut2 = untertitel_anteil(ohne)
-                if ut2 < 0.25:
-                    log(f"  Untertitel unten weggeschnitten ({ut:.0%} -> {ut2:.0%}): {eintrag['titel'][:50]}")
+                gesicht_ok = True
+                if ut2 < 0.25 and anteil != UNTEN_WEG:
+                    b2 = analysiere_bild(wc, ohne, proben=8)
+                    gesicht_ok = bool(b2.get("facecam")) or b2.get("gesicht_x") is not None
+                    if not gesicht_ok:
+                        log(f"  Untertitel-Zuschnitt {anteil}: danach kein Gesicht mehr: {eintrag['titel'][:50]}")
+                if ut2 < 0.25 and gesicht_ok:
+                    log(f"  Untertitel unten weggeschnitten ({anteil}, {ut:.0%} -> {ut2:.0%}): {eintrag['titel'][:50]}")
                     shutil.move(str(ohne), str(master))
                     ut = ut2
                 else:
@@ -244,6 +253,10 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
 
 
 UNTEN_WEG = 0.84      # 21.12.: Anteil der Bildhöhe, der bleibt, wenn unten Live-Untertitel sind
+UNTEN_WEG2 = 0.74     # 22.12.: neu (vorher nur ein Versuch mit 0,84), zweiter Versuch, wenn die Untertitel
+                      # höher sitzen - seit 21.12. flogen trotz 0,84 noch 24 Top-Clips raus, Levin ja
+KAMERA_GESICHT_MIN = 0.6   # 22.12.: neu (vorher 0,3 = gleiche Grenze wie Gesicht gefunden), Levin ja
+KAMERA_HELL_MAX = 0.25     # 22.12.: neu (vorher keine Prüfung), Anteil fast weißer Pixel im Bild, Levin ja
 HOOK_TWITCH = False   # 11.12.: eigener Text statt Twitch-Titel (YouTube-Update 1.10.2026)
 HOOK_SEKUNDEN = 2.5   # 01.12. Levin „ja“ zum Hook-Text: kurze Zeile groß im Bild, nur am Anfang
 
@@ -445,6 +458,10 @@ def analysiere_bild(wc, video, proben=14, irl=False):
     if len(gross) >= gelesen * 0.3:
         ergebnis["gesicht_x"] = st.median(g[0] for g in gross)
         ergebnis["gesicht_y"] = st.median(g[1] for g in gross)
+    # 22.12.: für die Kamera-Stream-Prüfung (Gesicht oft genug da? Bild überbelichtet?)
+    ergebnis["gesicht_anteil"] = len(gross) / gelesen
+    import numpy as np
+    ergebnis["hell_anteil"] = st.median(float(np.mean(g >= 245)) for g in graue) if graue else 0.0
     return ergebnis
 
 
@@ -605,6 +622,15 @@ def bearbeite_clips(wc, irl=False):
             # 18.12. (Levin: „der neue Clip ist wieder nicht so gut“): Gaming-Kanal, keine
             # Facecam erkannt, Gesicht unten -> Ausschnitt hätte Spiel oben und Gesicht unten
             log(f"  Clip {nr}: Gesicht unten, keine Facecam erkannt -> wird aussortiert")
+            clip["ohne_gesicht"] = True
+            continue
+        elif bild["gesicht_x"] is not None and (bild.get("gesicht_anteil", 1.0) < KAMERA_GESICHT_MIN
+                                                or bild.get("hell_anteil", 0.0) > KAMERA_HELL_MAX):
+            # 22.12. (Levin ja zu Vorschlag 1): 13 von 13 Kai-IRL-Clips (21.+22.12.) haben die
+            # Prüfer aussortiert - Kai kaum/nicht zu sehen, von hinten, überbelichtet. Vorher
+            # reichte ein Gesicht in 30 % der Bilder, Helligkeit wurde nicht geprüft.
+            log(f"  Clip {nr}: Kamera-Stream, Gesicht nur in {bild.get('gesicht_anteil', 0):.0%} der Bilder, "
+                f"{bild.get('hell_anteil', 0):.0%} überbelichtet -> wird aussortiert")
             clip["ohne_gesicht"] = True
             continue
         elif bild["gesicht_x"] is not None:

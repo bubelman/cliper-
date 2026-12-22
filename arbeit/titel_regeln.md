@@ -55,3 +55,9 @@ Vorbild: YouTube-Clip 20.12. (Jynxzi „only rule for being happy“). Prüfer-N
 
 ## Prüfpunkt Reaktion (Levin 21.12.2026: „das ist auch gut“)
 Die Prüfer im 12-Uhr-Task geben zusätzlich eine sechste Note: **Reaktion** = Gibt es in den ersten 2 Sekunden (inklusive Cold Open) eine sichtbare, echte Reaktion (Lachen, Schreien, Schock, große Geste, Gesichtsausdruck)? Grund: Die besten Shorts hatten alle sofort eine (Jynxzi Ketchup-Chips 2.612, Kai Mackie-Memes 2.145). Der ruhige Talk-Clip vom 20.12. kam nicht über 7. Beim Cold Open lieber die Reaktion zeigen als einen ruhigen Satz.
+
+## Prüfpunkt „ohne Vorwissen verständlich“ strenger (Levin 22.12.2026: „mach bitte alles davon“)
+Die Prüfer im 12-Uhr-Task geben diese Note schon. Ab jetzt zählt sie stärker. Grund: Die 2 Shorts mit dem niedrigsten „Hängen geblieben“ waren leise Momente, die man nur mit Vorwissen versteht: Kai PC-Klick (1.275 Views, 38,7 %) und Speed mit dem Schuh (1.233 Views, 40,1 %). Die besten 3 versteht man sofort: Jynxzi isst zum ersten Mal Ketchup (4.593 Views, 50,4 %), Kai zeigt Anthony Mackie seine Memes (2.170, 53,9 %), GTA-6-Crash (1.863, 47,3 %).
+- Test: Kann man den Clip in einem Satz erklären, ohne den Streamer zu kennen („wer macht was mit welchem Ding“)? Wenn nicht: höchstens 6 Punkte für „verständlich“.
+- Leise Momente (Schweigen, kleine Geste, Rührung ohne Worte) und Insider (Chat-Witze, Leute, die man kennen muss) zählen nicht als verständlich.
+- Liegt „verständlich“ im Durchschnitt der 3 Prüfer unter 7, kann der Clip nicht über 9 kommen (dann zählt er höchstens als 9,0).
