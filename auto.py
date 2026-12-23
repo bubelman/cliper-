@@ -12,6 +12,11 @@ sys.path.insert(0, str(HIER))
 
 KANAELE = HIER / "kanaele.txt"
 ERLEDIGT = HIER / "arbeit" / "erledigte_videos.json"
+# 23.12.: neu (vorher wurden abgelehnte Top-Clips bei jedem Lauf neu geladen und geprüft:
+# 183 von 224 Ablehnungen in 7 Tagen waren Wiederholungen, z. B. „thats my what???“ 7x), Levin ja.
+# {url: {"grund": ..., "datum": "YYYY-MM-DD", "titel": ...}} - wird von speichern.py mitgespeichert.
+ABGELEHNT = HIER / "arbeit" / "abgelehnte_topclips.json"
+ABGELEHNT_TAGE = 14   # Top-Clips gibt es nur für 7 Tage, ältere Einträge fliegen raus
 ANZAHL = 20          # so viele Clips macht der Clipper pro Video
 BEHALTEN = 20        # 21.12. (Levin: „gerne mehr als nur 10 Clips pro Tag bewerten“): alle guten hochladen
 UNTERTITEL = False   # Untertitel automatisch einbrennen (True = an)
@@ -147,6 +152,26 @@ def untertitel_anteil(video, proben=16):
     return treffer / max(1, gelesen)
 
 
+def abgelehnte_laden():
+    try:
+        daten = json.loads(ABGELEHNT.read_text(encoding="utf-8")) if ABGELEHNT.exists() else {}
+    except Exception:
+        daten = {}
+    grenze = time.strftime("%Y-%m-%d", time.localtime(time.time() - ABGELEHNT_TAGE * 86400))
+    return {u: e for u, e in daten.items() if isinstance(e, dict) and e.get("datum", "") >= grenze}
+
+
+def abgelehnt_merken(eintrag, grund):
+    """23.12.: abgelehnten Top-Clip merken, damit spätere Läufe ihn nicht neu laden."""
+    try:
+        daten = abgelehnte_laden()
+        daten[eintrag["url"]] = {"grund": grund, "datum": time.strftime("%Y-%m-%d"),
+                                 "titel": eintrag.get("titel", "")[:60]}
+        ABGELEHNT.write_text(json.dumps(daten, indent=1, ensure_ascii=False), encoding="utf-8")
+    except Exception as fehler:
+        log(f"  Abgelehnten Clip nicht gemerkt ({fehler})")
+
+
 def clips_aus_top_clips(wc, kanal, liste, anzahl):
     """Lädt Top-Clips als Master, tippt sie mit Whisper ab und legt sie wie Clipper-Clips an."""
     clips, hoechste = [], max(1, liste[0]["views"])
@@ -174,6 +199,7 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
             # 01.12.: Hochkant-Clips von Twitch haben oft eingebrannte Untertitel und eigenes
             # Layout - Facecam oben/Spiel unten geht damit nicht
             log(f"  Top-Clip übersprungen (schon hochkant): {eintrag['titel'][:50]}")
+            abgelehnt_merken(eintrag, "hochkant")
             master.unlink(missing_ok=True)
             continue
         try:
@@ -183,6 +209,7 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
         if gesamt < 12.0:
             # 17.12.: Twitch-Clips unter 12 s ergaben 1-6-s-Clips (Levin 01.12.: mindestens ~12 s)
             log(f"  Top-Clip übersprungen (nur {gesamt:.0f} s): {eintrag['titel'][:50]}")
+            abgelehnt_merken(eintrag, f"nur {gesamt:.0f} s")
             master.unlink(missing_ok=True)
             continue
         try:
@@ -219,6 +246,7 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
         if ut >= 0.25:
             # 19.12.: 69 von 95 Clips flogen erst beim Einplanen raus, meist wegen fremder Untertitel
             log(f"  Top-Clip übersprungen (eingebrannte Untertitel, {ut:.0%} der Bilder): {eintrag['titel'][:50]}")
+            abgelehnt_merken(eintrag, f"Untertitel {ut:.0%}")
             master.unlink(missing_ok=True)
             continue
         woerter = []
@@ -1038,9 +1066,16 @@ def main(ausser=(), anzahl=None):
                 # 19.12. (Levin: „was machen andere besser“): große Clip-Kanäle posten Momente
                 # innerhalb von Stunden. Deshalb zuerst die Top-Clips der letzten 24 Stunden,
                 # danach die restlichen der Woche.
-                frisch = [k for k in top_clips(kanal, zeitraum="24hr") if k["url"] not in erledigt]
+                # 23.12.: früher abgelehnte Top-Clips gar nicht erst laden und auch nicht bei
+                # der Kanal-Reihenfolge („beste 5“) mitzählen (vorher nur erledigte), Levin ja
+                abgelehnt = abgelehnte_laden()
+                frisch = [k for k in top_clips(kanal, zeitraum="24hr")
+                          if k["url"] not in erledigt and k["url"] not in abgelehnt]
                 gesehen = {k["url"] for k in frisch}
-                woche = [k for k in top_clips(kanal) if k["url"] not in erledigt and k["url"] not in gesehen]
+                woche = [k for k in top_clips(kanal) if k["url"] not in erledigt
+                         and k["url"] not in abgelehnt and k["url"] not in gesehen]
+                if abgelehnt:
+                    log(f"{kanal}: früher abgelehnte Top-Clips übersprungen (gemerkt: {len(abgelehnt)})")
                 frisch = [dict(k, frisch=True) for k in frisch if k["views"] >= TOPCLIPS_MIN_VIEWS]
                 kandidaten = frisch + woche
                 log(f"{kanal}: {len(frisch)} frische Top-Clips (24 h) mit mind. {TOPCLIPS_MIN_VIEWS} Aufrufen")

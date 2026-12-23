@@ -5,7 +5,8 @@ import json, subprocess
 from pathlib import Path
 
 DATEIEN = ["clips/tiktok_links.json", "clips/vorschau.json", "arbeit/erledigte_videos.json",
-           "arbeit/stand.json", "arbeit/automatik_log.txt"]
+           "arbeit/stand.json", "arbeit/automatik_log.txt",
+           "arbeit/abgelehnte_topclips.json"]   # 23.12.: neu, abgelehnte Top-Clips (Levin ja)
 
 
 def git(*a):
