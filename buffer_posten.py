@@ -149,7 +149,16 @@ def main():
     m = """mutation($in: CreatePostInput!){ createPost(input:$in){
              ... on PostActionSuccess { post { id dueAt } }
              ... on MutationError { message } } }"""
+    try:
+        import titel_check          # 23.12.: Titel/Texte vor dem Posten aufräumen
+    except Exception:
+        titel_check = None
     for p in offen:
+        if titel_check:
+            try:
+                titel_check.putze(p)
+            except Exception as fehler:
+                print(f"Titel-Check übersprungen ({fehler})")
         cid = kanal.get(p["network"])
         if not cid:
             p["status"], p["fehler"] = "fehler", f"kein {p['network']}-Kanal in Buffer verbunden"

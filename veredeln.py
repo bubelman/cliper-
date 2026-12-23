@@ -170,6 +170,14 @@ def main():
     if not offen:
         print("nichts zu veredeln")
         return
+    # 23.12.: Titel/Texte aufräumen (falsche Zeichen, kaputte Hashtags), siehe titel_check.py
+    try:
+        import titel_check
+        for p in offen:
+            for w in titel_check.putze(p):
+                print(f"Titel-Check {p.get('id')}: {w}")
+    except Exception as fehler:
+        print(f"Titel-Check übersprungen ({fehler})")
     ARBEIT.mkdir(exist_ok=True)
     repo = os.environ.get("GITHUB_REPOSITORY", "bubelman/cliper-")
     tag = "veredelt-" + time.strftime("%Y%m%d-%H%M")

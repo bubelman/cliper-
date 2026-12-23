@@ -1,24 +1,33 @@
-# Titel, Beschreibung und Clip-Auswahl (Stand 17.12.2026)
+# Titel, Beschreibung und Clip-Auswahl (Stand 23.12.2026)
 
 Gilt für YouTube (12-Uhr-Clip), Instagram und TikTok. Alles auf Englisch.
+**Seit 23.12.2026 gelten die Abschnitte „Titel“ und „Beschreibung“ unten vor älteren Angaben in den Aufgaben-Texten** (z. B. „text = 4 Zeilen“ oder „höchstens 60 Zeichen“ im Abend-Task).
 Quellen: vidIQ „How to Write the Best Titles for YouTube Shorts“, clipspeed.ai „Viral Titles and Descriptions for Shorts 2026“.
 
-## Titel
-- Streamer-Name ganz vorne (das suchen die Leute) – die wichtigsten Wörter in den ersten 40 Zeichen, weil das Handy danach abschneidet.
-- Konkret: Name + was passiert + Spiel, Gast oder Zahl.
-- Neugier: zeigen, worum es geht, aber die Auflösung nicht verraten.
-  Gut: „Kai Cenat asked Marvel's president ONE question…“ – Schlecht: „Kai Cenat funny moment“.
-- Nur echte Fakten aus Transkript, Twitch-Titel und Standbildern. Kein Clickbait, das der Clip nicht einlöst.
-- Nicht jedes Mal dasselbe Muster (abwechseln: Frage, unfertiger Satz, Zahl, Gegensatz).
-- Keine Emojis, höchstens ein Wort in GROSSBUCHSTABEN.
-- YouTube: Kernsatz 30–60 Zeichen, danach 2–3 Hashtags (Streamer-Hashtag + #shorts, ggf. Spiel/Gast), zusammen höchstens 100 Zeichen.
-- Instagram/TikTok: Kernsatz höchstens 60 Zeichen.
+## Titel (neu 23.12.2026, Levin: „gucke so gut wie es geht nach und mache es dann so gut wie es geht“)
+Grundlage: eigene YouTube-Zahlen (Windsor, 23.12.) und Studien (vidIQ; overseeros.com: 32.203 Shorts, Titel-Formeln, und 18.436 Shorts, Titel-Länge).
+Eigene Zahlen: am besten laufen überraschende, konkrete Fakten: „Jynxzi has never eaten ketchup in his entire life…“ 5.372, „Kai Cenat shows Anthony Mackie a pile of his own memes“ 2.172. Ruhige Stimmungs-Titel liefen schlecht: „IShowSpeed watches Ronaldo's goodbye video in silence…“ 52.
 
-## Beschreibung (Feld „text“)
-1. Zeile: Titel ohne Hashtags (Name + Spiel/Gast als Suchbegriff).
-2. Zeile: ein kurzer Satz Einordnung, was vorher passiert ist – nur Fakten aus dem Clip.
-3. Zeile: die „ende“-Frage, damit Leute kommentieren.
-4. Zeile: 3–5 Hashtags, nicht mehr. YouTube: Streamer, Spiel/Gast, #shorts. Instagram: Streamer, Spiel/Gast, #twitch, #reels. TikTok: Streamer, Spiel/Gast, #twitch.
+1. **Die ersten 40 Zeichen entscheiden.** YouTube schneidet Shorts-Titel im Handy-Feed bei ca. 40 Zeichen ab. Streamer-Name + das Überraschende müssen da rein. Kernsatz (ohne Hashtags) ideal 25–45 Zeichen, höchstens 60. Studie: Titel mit 21–40 Zeichen hatten den höchsten Median (53.110 Views gegenüber 11.158 bei 81–100 Zeichen); die Studie sagt aber selbst, dass das je nach Kanal unterschiedlich ist.
+2. **Muster „Name + etwas Unerwartetes“.** Gute Signalwörter, nur wenn sie stimmen: never, first time, first ever, ONE, only, can't, almost, finally, lost, won. Beispiele: „Jynxzi has never eaten ketchup…“, „Speed vs Dele Alli came down to ONE goal…“.
+3. **Echte Zahl nach vorne, wenn es eine gibt** (Geld, Tore, Tage, Platz, Aufrufe): „Speed: first guy to find him won $250K…“. Studie: Titel mit Zahl hatten im Schnitt 1,19-mal so viele Views wie andere Titel desselben Kanals (nur beobachtet, kein Beweis). Nie eine Zahl erfinden.
+4. **Bekannter Gast oder großes Spiel in den Titel**, wenn er im Clip ist (Anthony Mackie, RDJ, Ronaldo, GTA 6).
+5. **Nicht verwenden:** ruhige Stimmungs-Titel („in silence“, „emotional moment“, „vibes“), Ja/Nein-Fragen („Is this the best…?“ lagen leicht unter dem Schnitt), „funny moment“, Clickbait, das der Clip nicht einlöst.
+6. Neugier statt Auflösung: zeigen, worum es geht, aber nicht verraten, wie es ausgeht. Ein „…“ am Ende ist ok, nicht bei jedem Clip.
+7. Höchstens ein Wort in GROSSBUCHSTABEN, keine Emojis, keine Anführungszeichen ohne Gegenstück, keine doppelten Leerzeichen.
+8. Muster abwechseln (Fakt, Zahl, Gegensatz, unfertiger Satz), nicht jeden Tag dasselbe.
+9. **YouTube:** Kernsatz, dann genau 2–3 Hashtags: Streamer-Hashtag, ein Thema-Hashtag (Spiel/Gast), #shorts am Ende (Levin 15.12.: Name und # gehören in den Titel). Höchstens 100 Zeichen. **Instagram/TikTok:** Feld „title“ nur Kernsatz ohne Hashtags, höchstens 60 Zeichen.
+10. Hashtags nur aus Kleinbuchstaben und Zahlen, echte Begriffe (#kaicenat, #ishowspeed, #jynxzi, #gta6, #fortnite, #ronaldo, #shorts). Keine Fantasie-Hashtags wie #shortsyoutube.
+
+## Beschreibung (Feld „text“, neu 23.12.2026)
+Studien: Bei Shorts klappt kaum jemand die Beschreibung auf; ein bis zwei Sätze mit dem Thema vorne und 3–5 Hashtags reichen. Instagram und TikTok lesen die Beschreibung als Suchtext: wichtige Suchbegriffe (Streamer-Name, Spiel, Gast) gehören in den ersten Satz. Instagram zeigt Reels mit mehr als 5 Hashtags schlechter.
+- **YouTube:** Zeile 1: ein Satz mit Streamer-Name + was passiert + Spiel/Gast (Suchbegriffe, nur Fakten). Zeile 2: 3 Hashtags (Streamer, Thema, #shorts).
+- **TikTok:** Zeile 1: ein Satz mit Streamer-Name + was passiert (Suchbegriffe). Zeile 2: die „ende“-Frage. Zeile 3: 3–4 Hashtags (Streamer, Thema, #twitch). Zusammen etwa 100–200 Zeichen.
+- **Instagram:** Zeile 1: ein Satz mit Streamer-Name + was passiert (Suchbegriffe). Zeile 2: die „ende“-Frage. Zeile 3: höchstens 5 Hashtags (Streamer, Thema, #twitch, #reels).
+- Nichts erfinden, was nicht im Clip zu sehen oder zu hören ist.
+
+## Titel-Check (automatisch seit 23.12.2026)
+titel_check.py räumt vor dem Veredeln und vor dem Posten jeden offenen Eintrag auf: falsche Anführungszeichen am Rand, doppelte Leerzeichen, Emojis im Titel, kaputte Hashtags (#shortsyoutube → #shorts), höchstens 3 Hashtags im YouTube-Titel und 5 in der Beschreibung, bei Instagram/TikTok keine Hashtags im Titel. Bitte trotzdem vor dem Commit selbst laufen lassen: `python titel_check.py`, und Warnungen (Kernsatz zu lang, Ja/Nein-Frage) beheben.
 
 ## Clip-Auswahl: nur richtig gute Clips
 Nicht nehmen (nächsten Kandidaten prüfen):
