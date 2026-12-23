@@ -39,16 +39,32 @@ Nicht nehmen (nächsten Kandidaten prüfen):
 Anfang: In Sekunde 1 muss schon etwas passieren (Reaktion, Spannung) – kein ruhiger Einstieg.
 Ende: Letzte Wörter im Transkript bilden einen fertigen Satz, die Pointe ist drin. Endet der Clip mitten im Satz oder vor der Reaktion → nicht nehmen.
 
-## Algorithmus (Recherche 17.12.2026)
-Alle drei Plattformen zeigen jeden Clip erst einer kleinen Testgruppe. Nur wenn die schaut, kommt die nächste, größere Gruppe.
-- YouTube Shorts: wichtigstes Signal „Viewed vs. Swiped Away“ (gut: 70–90 %), dann Ø angeschaut. Erste 1–2 Sekunden entscheiden.
-- Instagram Reels: Watch Time, Sends (per DM verschickt) und Likes – Sends zählen für neue Leute am meisten, Originalität wird belohnt.
-- TikTok: Komplett-angeschaut-Rate und Rewatches am stärksten, dann Shares und Saves.
-Folgen für die Auswahl:
-- Für jeden Clip fragen: Würde man den einem Freund schicken? (lustig, krass, unglaublich) – solche Clips zuerst.
-- Gaming-Action und klare Reaktionen vor langen Gesprächen (unsere Zahlen: Talk-Clips halten schlechter).
-- TikTok: eher kürzere Clips (15–22 s), damit mehr Leute bis zum Ende schauen und der Clip loopt.
-- Ende direkt nach der Pointe/Reaktion, damit der Clip sauber loopt.
+## Algorithmus (neu 23.12.2026, Levin: „guck dir zu allen Plattformen an, wie man am besten in den Algorithmus reinkommt“)
+Alle drei Plattformen zeigen jeden Clip zuerst einer kleinen Testgruppe. Nur wenn die schaut, kommt die nächste, größere Gruppe. Follower zählen dabei wenig.
+
+**YouTube Shorts**
+- Erster Test: bleibt jemand stehen oder wischt weiter („Viewed vs. Swiped away“, gut ab ca. 70 %). Danach: wie viel vom Clip geschaut wird, Wiederholungen (Loop), Shares, Kommentare.
+- **Seit 1.10.2026 neu:** YouTube gibt Kanälen weniger Reichweite, die vor allem fremde Clips ohne eigene Zutat hochladen. Kleine technische Änderungen, Vorlagen-Bearbeitung in Masse und nur Zuschnitt zählen laut YouTube nicht als eigen. Was zählt: eigene Einordnung, Storyline, Kommentar. Deshalb: Text oben und Cold Open müssen wirklich DIESEN Moment erklären bzw. erzählen (warum ist das besonders, was war vorher), nie allgemein und nie bei jedem Clip gleich formuliert.
+
+**TikTok**
+- Stärkste Signale: Watch-Time, Komplett-angeschaut-Rate, Wiederholungen, Shares. Dann Kommentare, Speichern, Follows. Likes zählen weniger.
+- Unter ca. 15 s zählt vor allem die Komplett-Rate, ab ca. 30 s mehr die gesamte Watch-Time. Für uns: TikTok bevorzugt 15–22 s, Ende direkt nach der Pointe, damit der Clip loopt.
+- TikTok ist auch eine Suchmaschine: Name + Thema im ersten Satz der Beschreibung (siehe „Beschreibung“).
+- Neues wird schnell belohnt: frische Momente (24 h) zuerst, wie schon im Clipper eingestellt.
+
+**Instagram Reels**
+- Von Adam Mosseri bestätigt: 1. Watch-Time/Komplett-Rate, 2. Likes pro Reichweite, 3. Sends (per DM verschickt) pro Reichweite. Sends sind für neue Leute das stärkste Signal.
+- Konten, die vor allem fremde Inhalte ohne deutliche Bearbeitung posten, werden Nicht-Followern nicht mehr empfohlen; identische Reposts werden durch das Original ersetzt.
+- Höchstens 5 Hashtags, Suchbegriffe im ersten Satz.
+- Unsere 8 Reels mit 0–1 View waren meist Filmszenen (Kai/Marvel): Filmszenen und fremde Musik deshalb weiter immer aussortieren.
+
+**Was wir daraus machen (gilt für alle)**
+1. Erste Sekunde: Cold Open mit Reaktion oder stärkstem Satz (siehe unten). Nie ruhig anfangen.
+2. Ende direkt nach Pointe/Reaktion, kein Auslaufen, damit der Clip loopt.
+3. „Würde man den einem Freund schicken?“ ist die wichtigste Auswahlfrage (Shares/Sends).
+4. Eigene Zutat bei JEDEM Clip: Text oben mit echter Einordnung dieses Moments + Endfrage. Ein Clip ohne Veredelung wird nie gepostet (buffer_posten.py hält ihn seit 23.12. automatisch zurück).
+5. Kein Clip doppelt auf derselben Plattform, keine Wasserzeichen anderer Apps.
+6. Frische Momente zuerst, regelmäßig posten (feste Uhrzeiten beibehalten).
 
 ## Cold Open, Ende und Text oben (Levin 21.12.2026: „es ist viel besser, kannst du das bei allen so machen“)
 Vorbild: YouTube-Clip 20.12. (Jynxzi „only rule for being happy“). Prüfer-Note vorher 5,5, mit Cold Open 6,5.

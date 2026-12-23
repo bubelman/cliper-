@@ -159,6 +159,12 @@ def main():
                 titel_check.putze(p)
             except Exception as fehler:
                 print(f"Titel-Check übersprungen ({fehler})")
+        # 23.12. (Algorithmus-Recherche): Instagram und YouTube bremsen Konten, die fremde Clips
+        # ohne eigene Bearbeitung posten. Deshalb nie den unveredelten Original-Clip posten.
+        if (p.get("oben") or p.get("ende")) and not p.get("veredelt"):
+            p["status"], p["fehler"] = "zurueck", "nicht veredelt (ohne eigene Texte nicht posten)"
+            print(f"{p.get('id')}: nicht veredelt - nicht gepostet")
+            continue
         cid = kanal.get(p["network"])
         if not cid:
             p["status"], p["fehler"] = "fehler", f"kein {p['network']}-Kanal in Buffer verbunden"
