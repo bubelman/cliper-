@@ -2168,7 +2168,9 @@
   "coldopen_genutzt": null,
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261221-1049/2026-12-21_jynxzi_01_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b2ac12b62a275bb1b0c71e8"
+  "buffer_id": "6b2ac12b62a275bb1b0c71e8",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DhTJskqtyb_/"
  },
  {
   "id": "2026-12-23_ishowspeed_02_30s0_yt",
@@ -2195,7 +2197,7 @@
  },
  {
   "id": "2026-12-21_ishowspeed_01_30s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261221-2208/2026-12-21_ishowspeed_01_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261223-1827/2026-12-21_ishowspeed_01_30s0.mp4",
   "text": "IShowSpeed gives $250K to the first fan who found him on a New York rooftop.\nWhat would you do with 250K?\n#ishowspeed #drsquatch #twitch #reels",
   "title": "IShowSpeed: the first guy to find him won $250K…",
   "oben": "This guy found Speed first. His prize",
@@ -2203,7 +2205,7 @@
   "ende": "What would you do with 250K?",
   "network": "instagram",
   "due": "2026-12-24T18:13:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "coldopen": [
    7.9,
    10.15
@@ -2211,11 +2213,19 @@
   "schnitt": [
    3.75,
    16.45
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   4.15,
+   6.4
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261221-2208/2026-12-21_ishowspeed_01_30s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b2c12b7921883d3dff37f0b"
  },
  {
   "id": "2026-12-23_ishowspeed_02_30s0",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-1115/2026-12-23_ishowspeed_02_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261223-1827/2026-12-23_ishowspeed_02_30s0.mp4",
   "text": "IShowSpeed plays EA FC as Bayern with Dele Alli sitting right next to him.\nWas that goal clean or lucky?\n#ishowspeed #delealli #eafc #twitch",
   "title": "IShowSpeed vs Dele Alli: ONE goal decided it…",
   "oben": "Speed vs Dele Alli. One goal to win it",
@@ -2223,10 +2233,18 @@
   "ende": "Was that goal clean or lucky?",
   "network": "tiktok",
   "due": "2026-12-24T20:37:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "coldopen": [
    9.19,
    10.68
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   9.19,
+   10.68
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-1115/2026-12-23_ishowspeed_02_30s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b2c12b8fed285a1a8f5f45b"
  }
 ]
