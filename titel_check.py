@@ -125,7 +125,7 @@ def putze(p):
         if neu != p["text"]:
             p["text"] = neu
         warn += w
-    for feld, maxi in (("oben", 60), ("ende", 45)):
+    for feld, maxi in (("oben", 60), ("mitte", 50), ("ende", 45)):
         if p.get(feld):
             p[feld] = _rand_putzen(re.sub(r"\s+", " ", _ohne_emoji(p[feld])))
             if len(p[feld]) > maxi:

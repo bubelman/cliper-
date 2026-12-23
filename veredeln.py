@@ -41,16 +41,38 @@ def esc(s):
              .replace("%", "\\%").replace(",", "\\,"))
 
 
-def text_filter(text, von, bis, y0=250):
+# 23.12. (Levin, B): Der Look der Texte wechselt von Clip zu Clip, damit es nicht nach
+# Massen-Vorlage aussieht (YouTube/Instagram bremsen seit 2026 Vorlagen-Bearbeitung in Masse).
+STILE = [
+    {"farbe": "white", "rand": "borderw=7:bordercolor=black"},
+    {"farbe": "0xFFE14D", "rand": "borderw=7:bordercolor=black"},
+    {"farbe": "white", "rand": "box=1:boxcolor=black@0.62:boxborderw=16"},
+    {"farbe": "black", "rand": "box=1:boxcolor=white@0.92:boxborderw=16"},
+    {"farbe": "0x8FF0FF", "rand": "borderw=7:bordercolor=black"},
+    {"farbe": "white", "rand": "box=1:boxcolor=0xE0245E@0.85:boxborderw=16"},
+]
+OBEN_Y = [210, 250, 300, 340]          # Höhe des oberen Texts (1920 hoch), wechselt mit
+MITTE_Y = 1380                         # zweiter Text im unteren Drittel
+MITTE_SEK = 2.8
+
+
+def stil_fuer(schluessel):
+    """Fester, aber pro Clip verschiedener Stil (gleicher Clip -> gleicher Look)."""
+    h = sum((i + 1) * ord(z) for i, z in enumerate(str(schluessel or "")))
+    return STILE[h % len(STILE)], OBEN_Y[(h // len(STILE)) % len(OBEN_Y)]
+
+
+def text_filter(text, von, bis, y0=250, stil=None):
     teile = zeilen(sauber(text).upper())
     if not teile:
         return []
+    stil = stil or STILE[0]
     groesse = 66 if max(len(x) for x in teile) <= 16 else 56
     aus = []
     for i, z in enumerate(teile):
-        y = y0 + i * (groesse + 14)
-        aus.append(f"drawtext=fontfile='{SCHRIFT}':text='{esc(z)}':fontsize={groesse}:fontcolor=white:"
-                   f"borderw=7:bordercolor=black:x=(w-text_w)/2:y={y}:enable='between(t,{von:.2f},{bis:.2f})'")
+        y = y0 + i * (groesse + 14 + (24 if "box=1" in stil["rand"] else 0))
+        aus.append(f"drawtext=fontfile='{SCHRIFT}':text='{esc(z)}':fontsize={groesse}:fontcolor={stil['farbe']}:"
+                   f"{stil['rand']}:x=(w-text_w)/2:y={y}:enable='between(t,{von:.2f},{bis:.2f})'")
     return aus
 
 
@@ -105,7 +127,7 @@ def satz_um(datei, spitze, d):
 COLD_MAX = 3.5
 
 
-def brenne(quelle, ziel, oben, ende, teaser=True, coldopen=None):
+def brenne(quelle, ziel, oben, ende, teaser=True, coldopen=None, mitte="", schluessel=""):
     d = dauer(quelle)
     filter_ = []
     # Cold Open: 1) vom Task gewählter Kernsatz (Feld "coldopen": [von, bis]),
@@ -126,10 +148,15 @@ def brenne(quelle, ziel, oben, ende, teaser=True, coldopen=None):
                 t_bis = t_von + TEASER_SEK
     t_len = (t_bis - t_von) if t_von is not None else 0.0
     d += t_len
+    stil, oben_y = stil_fuer(schluessel or Path(str(quelle)).name)
     if oben:
-        filter_ += text_filter(oben, 0, min(OBEN_SEK, d))
+        filter_ += text_filter(oben, 0, min(OBEN_SEK, d), oben_y, stil)
+    # 23.12. (Levin, A): zweiter kurzer Text in der Mitte, der die Geschichte weitererzählt
+    if mitte and d > OBEN_SEK + ENDE_SEK + MITTE_SEK + 1.0:
+        m_von = max(OBEN_SEK + 0.8, min(d * 0.45, d - ENDE_SEK - MITTE_SEK - 0.5))
+        filter_ += text_filter(mitte, m_von, m_von + MITTE_SEK, MITTE_Y, stil)
     if ende and d > OBEN_SEK + ENDE_SEK:
-        filter_ += text_filter(ende, d - ENDE_SEK, d + 1)
+        filter_ += text_filter(ende, d - ENDE_SEK, d + 1, oben_y, stil)
     if not filter_ and t_von is None:
         return False
     # Punch-In (14.12., Tutorials): kurzer Zoom 1,12x auf den Höhepunkt (und im Cold Open)
@@ -203,7 +230,8 @@ def main():
                 if r0.returncode != 0 or not kurz.exists():
                     raise RuntimeError("Zuschneiden fehlgeschlagen")
                 quelle = kurz
-            if not brenne(quelle, ziel, p.get("oben", ""), p.get("ende", ""), p.get("teaser", True) is not False, cold):
+            if not brenne(quelle, ziel, p.get("oben", ""), p.get("ende", ""), p.get("teaser", True) is not False, cold,
+                          p.get("mitte", ""), p.get("id", "")):
                 raise RuntimeError("ffmpeg fehlgeschlagen")
             p["teaser"] = bool(getattr(brenne, "teaser", False))
             p["coldopen_genutzt"] = getattr(brenne, "coldopen", None)

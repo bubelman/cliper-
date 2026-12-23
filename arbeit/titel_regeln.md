@@ -86,3 +86,9 @@ Die Prüfer im 12-Uhr-Task geben diese Note schon. Ab jetzt zählt sie stärker.
 - Test: Kann man den Clip in einem Satz erklären, ohne den Streamer zu kennen („wer macht was mit welchem Ding“)? Wenn nicht: höchstens 6 Punkte für „verständlich“.
 - Leise Momente (Schweigen, kleine Geste, Rührung ohne Worte) und Insider (Chat-Witze, Leute, die man kennen muss) zählen nicht als verständlich.
 - Liegt „verständlich“ im Durchschnitt der 3 Prüfer unter 7, kann der Clip nicht über 9 kommen (dann zählt er höchstens als 9,0).
+
+## Text in der Mitte und wechselnder Look (Levin 23.12.2026: A und B „das machen und nicht C“)
+Grund: YouTube (seit 1.10.2026) und Instagram geben Clip-Konten ohne eigene Zutat weniger Reichweite; Vorlagen-Bearbeitung in Masse zählt nicht. Eigene Geschichte zählt.
+- **Feld `mitte` (gilt für ALLE Einträge in buffer_plan.json, YouTube, Instagram und TikTok, auch wenn ein Aufgaben-Text das Feld nicht nennt):** ein zweiter kurzer englischer Text, höchstens 50 Zeichen, keine Emojis. Er erzählt die Geschichte weiter: was gerade passiert oder warum es besonders ist, z. B. „He's never tried ketchup in his life…“ oder „First guy to find him gets $250K“. Nur Fakten aus Transkript, twitch_titel und Standbildern, nichts erfinden. Er darf die Pointe NICHT verraten und nicht dasselbe sagen wie „oben“. veredeln.py zeigt ihn ca. 2,8 s lang in der Mitte des Clips im unteren Drittel.
+- **Look:** veredeln.py wählt pro Clip automatisch einen von 6 Text-Stilen (weiß, gelb, hellblau mit Rand; weiß auf dunkler, schwarz auf heller, weiß auf roter Fläche) und eine von 4 Höhen für den oberen Text. Dafür ist nichts zu tun.
+- Untertitel, Musik und Soundeffekte bleiben verboten. Der Text in der Mitte ist KEIN Untertitel: kein Mitschreiben des Gesagten, sondern eigene Einordnung.
