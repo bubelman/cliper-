@@ -2092,7 +2092,9 @@
   "coldopen_genutzt": null,
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261221-1049/2026-12-21_jynxzi_01_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b2974ba09c616b361aed63a"
+  "buffer_id": "6b2974ba09c616b361aed63a",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@fastclips122121233456/video/7722214760275512615"
  },
  {
   "id": "2026-12-21_ishowspeed_01_30s0_yt",
@@ -2170,7 +2172,7 @@
  },
  {
   "id": "2026-12-23_ishowspeed_02_30s0_yt",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-1115/2026-12-23_ishowspeed_02_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261223-1120/2026-12-23_ishowspeed_02_30s0.mp4",
   "text": "IShowSpeed vs Dele Alli in FIFA came down to ONE goal…\nSpeed played EA FC as Bayern with Dele Alli sitting right next to him.\nWas that goal clean or lucky?\n#ishowspeed #delealli #eafc #fifa #shorts",
   "title": "IShowSpeed vs Dele Alli in FIFA came down to ONE goal… #ishowspeed #delealli #shorts",
   "oben": "Speed vs Dele Alli. One goal to win it:",
@@ -2182,6 +2184,13 @@
   "coldopen": [
    9.19,
    10.68
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   9.19,
+   10.68
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-1115/2026-12-23_ishowspeed_02_30s0.mp4",
+  "veredelt": true
  }
 ]
