@@ -3592,3 +3592,21 @@
 2026-12-23 11:28    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
 2026-12-23 11:29    1 Clip(s) mit heiklem Inhalt aussortiert
 2026-12-23 11:29  Kein Clip hat die richtige Länge - heute keine neuen Clips.
+2026-12-23 19:51  kaicenat: 1 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-23 19:51  kaicenat: 15 neue Top-Clips (7d), beste 5 zusammen 11650 Aufrufe
+2026-12-23 19:51  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-23 19:51  ishowspeed: 28 neue Top-Clips (7d), beste 5 zusammen 705 Aufrufe
+2026-12-23 19:51  jynxzi: 1 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-23 19:51  jynxzi: 14 neue Top-Clips (7d), beste 5 zusammen 15404 Aufrufe
+2026-12-23 19:51    Top-Clip übersprungen (nur 8 s): a
+2026-12-23 19:51    Top-Clip übersprungen (nur 10 s): CANCELLED
+2026-12-23 19:51    Top-Clip übersprungen (eingebrannte Untertitel, 31% der Bilder): thats my what???
+2026-12-23 19:51    Top-Clip übersprungen (nur 5 s): THE CLIP
+2026-12-23 19:51    Top-Clip übersprungen (nur 8 s): funny chat encounter
+2026-12-23 19:52    Top-Clip 1: 214 Aufrufe – random sprays kai with silly string
+2026-12-23 19:52    Top-Clip übersprungen (nur 11 s): AMP GETS PULLED OVER
+2026-12-23 19:52    Top-Clip übersprungen (nur 11 s): ron mail
+2026-12-23 19:52  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-23 19:53    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-23 19:54    1 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-23 19:54  Kein Clip hat die richtige Länge - heute keine neuen Clips.
