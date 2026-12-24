@@ -39,7 +39,7 @@ VORSCHAU = HIER / "clips" / "vorschau.json"
 # nur wenn es zu wenige gibt, wie bisher aus dem VOD.
 TOPCLIPS = True
 TOPCLIPS_ZEITRAUM = "7d"     # 24hr, 7d, 30d
-TOPCLIPS_MIN = 1             # 16.12.: kein VOD mehr als Ersatz (Levin 02.12.: nur neue Top-Clips)
+TOPCLIPS_MIN = 1             # 16.12.: kein VOD mehr als Ersatz; 24.12.: Tonspur-Suche in neuen Streams nur, wenn kein Top-Clip mind. 65 Krass-Punkte hat (KRASS_VOD_GRENZE, Levin)
 TOPCLIPS_MAX_SEK = 70        # längere Clips überspringen
 # 17.12.: Speeds Twitch-Clips hatten meist nur 30-185 Aufrufe und waren Werbespots, Reuploads
 # oder sogar andere Streamer. Gute Läufe (Kai, Jynxzi) hatten 300 bis 165.000 Aufrufe.
@@ -81,7 +81,7 @@ def videos_seite(kanal):
     return f"https://www.twitch.tv/{kanal}/videos?filter=archives&sort=time"
 
 
-def neueste_videos(kanal, wie_viele=3, suche=None):
+def neueste_videos(kanal, wie_viele=3, suche=None, max_alter_tage=None):
     befehl = [sys.executable, "-m", "yt_dlp", "--flat-playlist", "-J",
               "--playlist-end", str(wie_viele), videos_seite(kanal)]
     ergebnis = subprocess.run(befehl, capture_output=True, text=True, encoding="utf-8",
@@ -99,6 +99,24 @@ def neueste_videos(kanal, wie_viele=3, suche=None):
             url = f"https://www.youtube.com/watch?v={url}"
         if suche and suche.lower() not in (e.get("title") or "").lower():
             continue
+        if max_alter_tage:
+            ts = e.get("timestamp") or e.get("release_timestamp")
+            if not ts and e.get("upload_date"):
+                try:
+                    ts = time.mktime(time.strptime(e["upload_date"], "%Y%m%d"))
+                except ValueError:
+                    ts = None
+            url_v = e.get("url") or e.get("webpage_url") or ""
+            if not ts and url_v.startswith("http"):
+                try:    # flache Liste ohne Datum: Datum einzeln abfragen (nur Metadaten)
+                    r = subprocess.run([sys.executable, "-m", "yt_dlp", "--skip-download", "--print",
+                                        "%(timestamp)s", url_v], capture_output=True, text=True, timeout=90)
+                    z = (r.stdout or "").strip().splitlines()
+                    ts = float(z[-1]) if z and z[-1].replace(".", "").isdigit() else None
+                except Exception:
+                    ts = None
+            if not ts or time.time() - float(ts) > max_alter_tage * 86400:
+                continue        # nur neue Streams, keine alten VODs (ohne Datum lieber nicht)
         if url:
             urls.append(url)
     return urls
@@ -1109,7 +1127,7 @@ def teste_varianten(wc):
                 ziel.unlink()
 
 
-def main(ausser=(), anzahl=None):
+def main(ausser=(), anzahl=None, vod=False):
     """Ein Durchgang mit einem Kanal. Gibt (kanal, anzahl_clips) zurück, sonst (None, 0)."""
     anzahl = anzahl or ANZAHL
     auftrag = None
@@ -1144,7 +1162,7 @@ def main(ausser=(), anzahl=None):
 
     versuche = 0
     ziel, irl = None, False
-    if TOPCLIPS and not (auftrag and (auftrag.get("suche") or auftrag.get("vod"))):
+    if TOPCLIPS and not vod and not (auftrag and (auftrag.get("suche") or auftrag.get("vod"))):
         # 17.12. (Levin: Ziel 100.000 Views): nicht mehr reihum nach Tag, sondern zuerst der
         # Kanal, dessen neue Top-Clips gerade am meisten gesehen werden (Summe der besten 5).
         # Vorher kam z. B. Speed dran, obwohl seine Twitch-Clips nur 30-95 Aufrufe hatten.
@@ -1202,7 +1220,9 @@ def main(ausser=(), anzahl=None):
 
     # 16.12.: Levin will nur neue Top-Clips, nie VOD-Clips. VOD nur noch bei Sonderauftrag
     # mit "suche" oder "vod" (ein VOD-Lauf dauerte 16.12. über 45 Minuten und war nutzlos).
-    nur_top = TOPCLIPS and not (auftrag and (auftrag.get("suche") or auftrag.get("vod")))
+    # 24.12. (Levin: „du kannst auch weiterhin die Tonspur runterladen und selbst gucken, wenn du
+    # nichts über 65 Punkte findest“): VOD-Suche als Ersatz, wenn kein Top-Clip krass genug ist.
+    nur_top = TOPCLIPS and not vod and not (auftrag and (auftrag.get("suche") or auftrag.get("vod")))
     if nur_top and not ziel:
         log("Keine neuen Top-Clips - kein VOD-Ersatz, Lauf endet")
     # Kandidaten der Reihe nach probieren: klappt ein Video nicht, nimm das nächste
@@ -1219,6 +1239,9 @@ def main(ausser=(), anzahl=None):
                     log(f"{kanal}: {len(urls)} Video(s) mit „{wort}“ im Titel gefunden")
                     if urls:
                         break
+            elif vod:
+                urls = neueste_videos(kanal, 3, max_alter_tage=VOD_MAX_ALTER_TAGE)
+                log(f"{kanal}: {len(urls)} neue Stream(s) der letzten {VOD_MAX_ALTER_TAGE} Tage für die Tonspur-Suche")
             else:
                 urls = neueste_videos(kanal)
         except Exception as fehler:
@@ -1238,9 +1261,9 @@ def main(ausser=(), anzahl=None):
             log(f"Clipper ist nicht fertig geworden (Phase: {wc.STATE.get('phase')}).")
             for z in wc.STATE.get("log", [])[-2:]:
                 log("   " + z)
-            if versuche >= 4:
+            if versuche >= (VOD_VERSUCHE if vod else 4):
                 break
-        if ziel or versuche >= 4:
+        if ziel or versuche >= (VOD_VERSUCHE if vod else 4):
             break
 
     if not ziel:
@@ -1340,7 +1363,11 @@ def main(ausser=(), anzahl=None):
     return kanal.lstrip("@"), len(wc.STATE["clips"])
 
 
-ZIEL_PRO_LAUF = 15   # 21.12. (Levin: „mehr als ein Streamer pro Lauf, auf jeden Fall“)
+ZIEL_PRO_LAUF = 15
+KRASS_VOD_GRENZE = 65     # 24.12. (Levin): darunter selbst in der Tonspur neuer Streams suchen
+VOD_ANZAHL = 8            # Clips aus der Tonspur-Suche (ein VOD-Lauf dauert lange)
+VOD_VERSUCHE = 2          # höchstens 2 Streams pro Lauf
+VOD_MAX_ALTER_TAGE = 3    # nur Streams der letzten 3 Tage, nie alte VODs   # 21.12. (Levin: „mehr als ein Streamer pro Lauf, auf jeden Fall“)
 
 
 def mehrere_kanaele():
@@ -1368,6 +1395,27 @@ def mehrere_kanaele():
             break       # Sonderauftrag: nur ein Durchgang
         if len(alle) < ZIEL_PRO_LAUF:
             log(f"Erst {len(alle)} Clips - fülle mit dem nächsten Kanal auf")
+    krass_max = max((c.get("krass", 0) or 0 for c in alle), default=0)
+    if krass_max < KRASS_VOD_GRENZE and not AUFTRAG.exists():
+        log(f"Kein Top-Clip mit mind. {KRASS_VOD_GRENZE} Krass-Punkten (bester: {krass_max}) "
+            f"- suche selbst in der Tonspur der neuesten Streams")
+        try:
+            kanal, n = main(anzahl=VOD_ANZAHL, vod=True)
+        except Exception as fehler:
+            kanal, n = None, 0
+            log(f"Tonspur-Suche abgebrochen ({fehler})")
+        if kanal:
+            benutzt.append(kanal + " (Tonspur)")
+            try:
+                import webclipper as wc
+                stand = json.loads(wc.STAND_DATEI.read_text(encoding="utf-8"))
+                for c in stand.get("clips", []):
+                    c.setdefault("kanal", kanal)
+                    c["quelle_art"] = "tonspur"
+                alle += stand.get("clips", [])
+                titel.append(stand.get("titel", kanal) + " (Tonspur)")
+            except Exception as fehler:
+                log(f"Stand nicht gelesen ({fehler})")
     if len(benutzt) > 1:
         import webclipper as wc
         stand = json.loads(wc.STAND_DATEI.read_text(encoding="utf-8"))
