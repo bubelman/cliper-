@@ -2148,7 +2148,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261221-2208/2026-12-21_ishowspeed_01_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b2ac12ad6281654a144f507"
+  "buffer_id": "6b2ac12ad6281654a144f507",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@fastclips122121233456/video/7722585849744887079"
  },
  {
   "id": "2026-12-21_jynxzi_01_30s0_ig",
@@ -2249,7 +2251,7 @@
  },
  {
   "id": "2026-12-23_jynxzi_03_20s0_yt",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-2153/2026-12-23_jynxzi_03_20s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261224-1117/2026-12-23_jynxzi_03_20s0.mp4",
   "text": "Jynxzi unboxes a PS5 Pro on stream that he ordered for GTA 6.\n#jynxzi #gta6 #shorts",
   "title": "Jynxzi bought a PS5 Pro just for GTA 6… #jynxzi #gta6 #shorts",
   "oben": "Why is Jynxzi screaming at a PS5 Pro box?",
@@ -2262,6 +2264,13 @@
   "coldopen": [
    3.3,
    5.2
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   3.3,
+   5.2
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-2153/2026-12-23_jynxzi_03_20s0.mp4",
+  "veredelt": true
  }
 ]
