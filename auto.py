@@ -44,6 +44,14 @@ TOPCLIPS_MAX_SEK = 70        # längere Clips überspringen
 # 17.12.: Speeds Twitch-Clips hatten meist nur 30-185 Aufrufe und waren Werbespots, Reuploads
 # oder sogar andere Streamer. Gute Läufe (Kai, Jynxzi) hatten 300 bis 165.000 Aufrufe.
 TOPCLIPS_MIN_VIEWS = 150
+# 24.12.: Kai und Jynxzi 150 -> 300, weil Prüfer-Noten 20.-24.12.: unter 300 Twitch-Aufrufen
+# 9 Clips, Ø 3,5, keiner genommen; ab 300 Aufrufen 7 Clips, Ø 5,4. Speed bleibt 150 (seine
+# genommenen Clips hatten nur 244 und 170 Aufrufe). Levin ja
+TOPCLIPS_MIN_VIEWS_KANAL = {"kaicenat": 300, "jynxzi": 300}
+
+
+def min_views(kanal):
+    return TOPCLIPS_MIN_VIEWS_KANAL.get(kanal.lstrip("@").lower(), TOPCLIPS_MIN_VIEWS)
 
 
 def log(text):
@@ -887,6 +895,41 @@ def sauberes_ende(c, quelle, teile):
     return teile
 
 
+def satz_ende(c, quelle, teile):
+    """24.12. (Levin ja): Clip darf nicht mitten im Satz enden. 16 von ca. 51 Clips seit 21.12.
+    endeten auf einem Wort ohne Satzende, die Prüfer sortierten sie aus bzw. gaben schlechte Noten.
+    Kürzt auf das letzte echte Satzende davor, wenn der lauteste Moment (Reaktion/Pointe) davor
+    liegt und mind. 12 s bleiben. Gibt die neuen Teile zurück oder None (= aussortieren)."""
+    woerter = [w for w in (c.get("woerter") or []) if len(w) == 3 and str(w[2]).strip()]
+    drin = [w for w in woerter if any(a <= w[0] < b for a, b in teile)]
+    if len(drin) < 3:
+        return teile                     # kein Transkript -> nicht prüfen
+    b_letzt = teile[-1][1]
+
+    def fertig(w):
+        t = str(w[2]).strip().rstrip("\"')»”")
+        return t[-1:] in ".!?" and not t.endswith("...")
+
+    if fertig(drin[-1]) and drin[-1][1] <= b_letzt + 0.05:
+        return teile
+    werte = [(t_, db) for t_, db in lautstaerke(quelle) if teile[0][0] <= t_ < b_letzt]
+    laut_t = max(werte, key=lambda x: x[1])[0] if werte else b_letzt
+    for i in range(len(drin) - 2, -1, -1):
+        w = drin[i]
+        if not fertig(w):
+            continue
+        neues = min(w[1] + 0.35, max(w[1] + 0.1, drin[i + 1][0] - 0.05))
+        if neues < laut_t + 1.0:
+            return None                  # Pointe/Reaktion käme erst danach -> nicht kürzen
+        neu = [(a, min(b, neues)) for a, b in teile if a < neues]
+        if sum(b - a for a, b in neu) < 12:
+            return None
+        log(f"  {c['datei']}: endete mitten im Satz („{drin[-1][2]}“) -> endet "
+            f"{b_letzt - neues:.1f} s früher nach „{w[2]}“")
+        return neu
+    return None
+
+
 def teste_varianten(wc):
     for i, c in enumerate(wc.STATE["clips"]):
         laenge, vor = VARIANTEN[i % len(VARIANTEN)]
@@ -957,6 +1000,20 @@ def teste_varianten(wc):
         if dauer < 12 and gesamt - start >= 12:
             ende = min(gesamt, start + 14.0)   # Levin 01.12.: mindestens ~12 s
             teile, dauer = [(start, ende)], ende - start
+        # 24.12. (Levin ja): nie mitten im Satz enden - kürzen oder aussortieren
+        try:
+            gekuerzt = satz_ende(c, quelle, teile)
+        except Exception as fehler:
+            log(f"  Satzende-Prüfung übersprungen ({fehler})")
+            gekuerzt = teile
+        if gekuerzt is None:
+            log(f"  {c['datei']}: endet mitten im Satz, kürzen geht nicht -> wird aussortiert")
+            c["satz_offen"] = True
+            continue
+        if gekuerzt != teile:
+            teile = gekuerzt
+            ende = teile[-1][1]
+            dauer = sum(b - a for a, b in teile)
         try:
             QB, QH = (int(x) for x in subprocess.run(
                 ["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width,height",
@@ -1076,9 +1133,10 @@ def main(ausser=(), anzahl=None):
                          and k["url"] not in abgelehnt and k["url"] not in gesehen]
                 if abgelehnt:
                     log(f"{kanal}: früher abgelehnte Top-Clips übersprungen (gemerkt: {len(abgelehnt)})")
-                frisch = [dict(k, frisch=True) for k in frisch if k["views"] >= TOPCLIPS_MIN_VIEWS]
+                frisch = [dict(k, frisch=True) for k in frisch if k["views"] >= min_views(kanal)]
+                woche = [k for k in woche if k["views"] >= min_views(kanal)]
                 kandidaten = frisch + woche
-                log(f"{kanal}: {len(frisch)} frische Top-Clips (24 h) mit mind. {TOPCLIPS_MIN_VIEWS} Aufrufen")
+                log(f"{kanal}: {len(frisch)} frische Top-Clips (24 h) mit mind. {min_views(kanal)} Aufrufen")
             except Exception as fehler:
                 log(f"{kanal}: Top-Clips nicht abrufbar ({fehler})")
                 continue
@@ -1094,10 +1152,10 @@ def main(ausser=(), anzahl=None):
                 continue
             # schwache Clips (unter 10 % des besten) gar nicht erst schneiden
             # frische Clips (24 h) bleiben immer drin, ältere nur ab 10 % des besten
-            grenze = max(TOPCLIPS_MIN_VIEWS, max(k["views"] for k in kandidaten) * 0.10)
+            grenze = max(min_views(kanal), max(k["views"] for k in kandidaten) * 0.10)
             kandidaten = [k for k in kandidaten if k.get("frisch") or k["views"] >= grenze]
             if not kandidaten:
-                log(f"{kanal}: keine Top-Clips mit mind. {TOPCLIPS_MIN_VIEWS} Aufrufen - nächster Kanal")
+                log(f"{kanal}: keine Top-Clips mit mind. {min_views(kanal)} Aufrufen - nächster Kanal")
                 continue
             irl = len(teile) > 1 and teile[1].lower() == "irl"
             clips = clips_aus_top_clips(wc, kanal, kandidaten, anzahl)
@@ -1211,7 +1269,10 @@ def main(ausser=(), anzahl=None):
             d = 0.0
         (gut if 12.0 <= d <= 32.5 and c.get("schnitt") else raus).append((c, d))
     for c, d in raus:
-        log(f"  {c.get('datei')}: {d:.1f} s - passt nicht (12-32 s), wird nicht hochgeladen")
+        if c.get("satz_offen"):
+            log(f"  {c.get('datei')}: endet mitten im Satz - wird nicht hochgeladen")
+        else:
+            log(f"  {c.get('datei')}: {d:.1f} s - passt nicht (12-32 s), wird nicht hochgeladen")
         (wc.AUSGABEORDNER / c.get("datei", "")).unlink(missing_ok=True)
     wc.STATE["clips"] = [c for c, _ in gut]
     if not wc.STATE["clips"]:
