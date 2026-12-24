@@ -180,6 +180,38 @@ def abgelehnt_merken(eintrag, grund):
         log(f"  Abgelehnten Clip nicht gemerkt ({fehler})")
 
 
+# 24.12. (Levin: „wir müssen mehr so wirklich krasse Sachen einfangen und nicht immer so random Sachen“)
+KRASS_WOERTER = ("no way", "oh my god", "omg", "what the", "wtf", "bro what", "let's go", "lets go", "yo ",
+                 "crazy", "insane", "are you serious", "i can't believe", "oh no", "nah", "wait wait",
+                 "what?", "what!", "holy", "stop", "run", "help", "dead", "i'm done", "ain't no way")
+KRASS_TITEL = ("insane", "crazy", "wtf", "no way", "omg", "!!", "?!", "😂", "😭", "💀", "🤯", "w ", " l ",
+               "first", "never", "almost", "lost", "won", "broke", "fight", "scam", "caught")
+
+
+def krass_punkte(eintrag, hoechste, werte_laut, woerter, nur_krass=False):
+    """Bewertung 0-100: wie krass ist der Moment? Twitch-Aufrufe (Zuschauer fanden ihn clip-würdig),
+    Lautstärke-Ausschlag (Schrei, Lachen, Schock), Reaktions-Wörter, Signale im Twitch-Titel.
+    Nur zum Sortieren, kein Ausschluss: ruhige, aber überraschende Momente können stark sein
+    (Ketchup-Clip 16.12., bester Short) - darum nie allein wegen „zu ruhig“ aussortieren."""
+    try:
+        dbs = sorted(db for _, db in werte_laut if db > -90)
+        spitze = max((sum(db for _, db in werte_laut[i:i + 5]) / 5 for i in range(max(1, len(werte_laut) - 4))),
+                     default=-90)
+        mitte = dbs[len(dbs) // 2] if dbs else -90
+        ausschlag = max(0.0, min(1.0, (spitze - mitte - 6) / 14))     # 6 dB -> 0, 20 dB -> 1
+    except Exception:
+        ausschlag = 0.0
+    text = " " + " ".join(w[2] for w in woerter if len(w) == 3).lower() + " "
+    reakt = min(1.0, sum(text.count(k) for k in KRASS_WOERTER) / 4)
+    titel = " " + (eintrag.get("titel") or "").lower() + " "
+    tsig = min(1.0, sum(k in titel for k in KRASS_TITEL) / 2 + (0.5 if sum(z.isupper() for z in eintrag.get("titel") or "") >= 6 else 0))
+    krass = 100 * (0.55 * ausschlag + 0.30 * reakt + 0.15 * tsig)
+    if nur_krass:
+        return round(krass)
+    sicht = 100 * eintrag["views"] / max(1, hoechste)
+    return round(0.5 * sicht + 0.5 * krass)
+
+
 def clips_aus_top_clips(wc, kanal, liste, anzahl):
     """Lädt Top-Clips als Master, tippt sie mit Whisper ab und legt sie wie Clipper-Clips an."""
     clips, hoechste = [], max(1, liste[0]["views"])
@@ -269,21 +301,23 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
         # Höhepunkt = lautester Moment; der Clip beginnt ein paar Sekunden davor,
         # damit man versteht, was passiert
         try:
-            laut = max(lautstaerke(master), key=lambda x: x[1])[0]
+            werte_laut = lautstaerke(master)
+            laut = max(werte_laut, key=lambda x: x[1])[0]
         except Exception:
-            laut = 0.0
+            werte_laut, laut = [], 0.0
         # 10.12.: Shorts-Leitfäden: Zuschauer wischen in den ersten ~2 s weg -> näher an den Höhepunkt starten
         hoch = max(0.0, min(laut - 5.0, gesamt - 15.0))
         ziel = wc.AUSGABEORDNER / f"clip_{nr:02d}.mp4"
         shutil.copy(master, ziel)
         clips.append({"nummer": nr, "datei": ziel.name, "start": 0, "start_text": "0:00",
                       "dauer": round(gesamt, 1),
-                      "punkte": round(60 + 40 * eintrag["views"] / hoechste),
+                      "punkte": krass_punkte(eintrag, hoechste, werte_laut, woerter),
+                      "krass": krass_punkte(eintrag, hoechste, werte_laut, woerter, nur_krass=True),
                       "views_twitch": eintrag["views"], "twitch_titel": eintrag["titel"],
                       "quelle": eintrag["url"],
                       "text": " ".join(w[2] for w in woerter)[:500],
                       "hoehepunkt": round(hoch, 2), "woerter": woerter})
-        log(f"  Top-Clip {nr}: {eintrag['views']} Aufrufe – {eintrag['titel'][:60]}")
+        log(f"  Top-Clip {nr}: {eintrag['views']} Aufrufe, krass {clips[-1].get('krass')} – {eintrag['titel'][:60]}")
     setze_hooks(clips)
     return clips
 
