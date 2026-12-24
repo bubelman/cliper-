@@ -1200,7 +1200,7 @@
   "due": "2026-12-10T20:37:00+01:00",
   "status": "geplant",
   "buffer_id": "6b199db2561d2f2d53401699",
-  "buffer_status": "unbekannt: [{\"message\": \"Post not found\", \"path\": [\"post\"], \"extensions\": {\"code\": \"NOT_FOUND\"}}]",
+  "buffer_status": "unbekannt: [{\"message\": \"HTTP 401: {\\\"errors\\\":[{\\\"message\\\":\\\"Access token is not valid\\\",\\\"extensions\\\":{\\\"code\\\":\\\"UNAUTHENTICATED\\\"}}]}\"}]",
   "buffer_fehler": "{'message': 'It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.'}"
  },
  {
@@ -2223,7 +2223,8 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261221-2208/2026-12-21_ishowspeed_01_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b2c12b7921883d3dff37f0b"
+  "buffer_id": "6b2c12b7921883d3dff37f0b",
+  "buffer_status": "unbekannt: [{\"message\": \"HTTP 401: {\\\"errors\\\":[{\\\"message\\\":\\\"Access token is not valid\\\",\\\"extensions\\\":{\\\"code\\\":\\\"UNAUTHENTICATED\\\"}}]}\"}]"
  },
  {
   "id": "2026-12-23_ishowspeed_02_30s0",
@@ -2275,7 +2276,7 @@
  },
  {
   "id": "2026-12-23_ishowspeed_02_30s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-1115/2026-12-23_ishowspeed_02_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261224-1827/2026-12-23_ishowspeed_02_30s0.mp4",
   "text": "IShowSpeed plays EA FC as Bayern with Dele Alli sitting right next to him.\nWas that goal clean or lucky?\n#ishowspeed #delealli #eafc #twitch #reels",
   "title": "IShowSpeed vs Dele Alli: ONE goal decided it…",
   "oben": "Speed vs Dele Alli. One goal to win it",
@@ -2283,15 +2284,23 @@
   "ende": "Was that goal clean or lucky?",
   "network": "instagram",
   "due": "2026-12-25T18:13:00+01:00",
-  "status": "offen",
+  "status": "fehler",
   "coldopen": [
    9.19,
    10.68
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   9.19,
+   10.68
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-1115/2026-12-23_ishowspeed_02_30s0.mp4",
+  "veredelt": true,
+  "fehler": "kein instagram-Kanal in Buffer verbunden"
  },
  {
   "id": "2026-12-23_jynxzi_03_20s0",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-2153/2026-12-23_jynxzi_03_20s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261224-1827/2026-12-23_jynxzi_03_20s0.mp4",
   "text": "Jynxzi unboxes a PS5 Pro on stream and looks for a note from the sender.\nReal reaction or acting?\n#jynxzi #ps5 #gta6 #twitch",
   "title": "Jynxzi thought a fan sent him a PS5 Pro…",
   "oben": "Who sent Jynxzi this PS5 Pro?",
@@ -2299,10 +2308,18 @@
   "ende": "Real reaction or acting?",
   "network": "tiktok",
   "due": "2026-12-25T20:37:00+01:00",
-  "status": "offen",
+  "status": "fehler",
   "coldopen": [
    3.3,
    5.2
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   3.3,
+   5.2
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-2153/2026-12-23_jynxzi_03_20s0.mp4",
+  "veredelt": true,
+  "fehler": "kein tiktok-Kanal in Buffer verbunden"
  }
 ]
