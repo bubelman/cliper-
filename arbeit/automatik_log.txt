@@ -3816,3 +3816,31 @@
 2026-12-24 11:27  ishowspeed: keine Top-Clips mit mind. 150 Aufrufen - nächster Kanal
 2026-12-24 11:27  Keine neuen Top-Clips - kein VOD-Ersatz, Lauf endet
 2026-12-24 11:27  Kein Video hat geklappt – heute keine neuen Clips.
+2026-12-24 13:42  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 10)
+2026-12-24 13:42  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-24 13:42  ishowspeed: 1 neue Top-Clips (7d), beste 5 zusammen 157 Aufrufe
+2026-12-24 13:42  jynxzi: früher abgelehnte Top-Clips übersprungen (gemerkt: 10)
+2026-12-24 13:42  jynxzi: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-24 13:42  jynxzi: 0 neue Top-Clips (7d), beste 5 zusammen 0 Aufrufe
+2026-12-24 13:42  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 10)
+2026-12-24 13:42  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-24 13:42  kaicenat: 0 neue Top-Clips (7d), beste 5 zusammen 0 Aufrufe
+2026-12-24 13:43    Untertitel unten weggeschnitten (0.84, 88% -> 0%): GTA 6 ENDING STREAMING BY ISHOWSPEED
+2026-12-24 13:43    Top-Clip 1: 157 Aufrufe, krass 49 – GTA 6 ENDING STREAMING BY ISHOWSPEED
+2026-12-24 13:43  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-24 13:44    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-24 13:44    2026-12-24_ishowspeed_05.mp4: leiser Anfang -> startet 2.0 s später beim lauten Moment
+2026-12-24 13:45    2026-12-24_ishowspeed_05.mp4: endete mitten im Satz („here“) -> endet 4.3 s früher nach „repairs.“
+2026-12-24 13:45    2026-12-24_ishowspeed_05_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 4.2-23.3 s, 0 Pausen raus, 19.0 s
+2026-12-24 13:45  Beste Clips: 2026-12-24_ishowspeed_05_30s0.mp4 (75 P.)
+2026-12-24 13:45  1 Clips fertig. Lade für TikTok hoch ...
+2026-12-24 13:45  Fertig. Claude plant die Clips am Abend ein.
+2026-12-24 13:45  Erst 1 Clips - fülle mit dem nächsten Kanal auf
+2026-12-24 13:45  jynxzi: früher abgelehnte Top-Clips übersprungen (gemerkt: 10)
+2026-12-24 13:45  jynxzi: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-24 13:45  jynxzi: 0 neue Top-Clips (7d), beste 5 zusammen 0 Aufrufe
+2026-12-24 13:45  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 10)
+2026-12-24 13:45  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-24 13:45  kaicenat: 0 neue Top-Clips (7d), beste 5 zusammen 0 Aufrufe
+2026-12-24 13:45  Keine neuen Top-Clips - kein VOD-Ersatz, Lauf endet
+2026-12-24 13:45  Kein Video hat geklappt – heute keine neuen Clips.
