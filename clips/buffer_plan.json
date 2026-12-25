@@ -2248,7 +2248,8 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-1115/2026-12-23_ishowspeed_02_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b2c12b8fed285a1a8f5f45b"
+  "buffer_id": "6b2c12b8fed285a1a8f5f45b",
+  "buffer_status": "unbekannt: [{\"message\": \"HTTP 401: {\\\"errors\\\":[{\\\"message\\\":\\\"Access token is not valid\\\",\\\"extensions\\\":{\\\"code\\\":\\\"UNAUTHENTICATED\\\"}}]}\"}]"
  },
  {
   "id": "2026-12-23_jynxzi_03_20s0_yt",
@@ -2284,7 +2285,7 @@
   "ende": "Was that goal clean or lucky?",
   "network": "instagram",
   "due": "2026-12-25T18:13:00+01:00",
-  "status": "offen",
+  "status": "fehler",
   "coldopen": [
    9.19,
    10.68
@@ -2295,7 +2296,8 @@
    10.68
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-1115/2026-12-23_ishowspeed_02_30s0.mp4",
-  "veredelt": true
+  "veredelt": true,
+  "fehler": "kein instagram-Kanal in Buffer verbunden"
  },
  {
   "id": "2026-12-23_jynxzi_03_20s0",
@@ -2307,7 +2309,7 @@
   "ende": "Real reaction or acting?",
   "network": "tiktok",
   "due": "2026-12-25T20:37:00+01:00",
-  "status": "offen",
+  "status": "fehler",
   "coldopen": [
    3.3,
    5.2
@@ -2318,11 +2320,12 @@
    5.2
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-2153/2026-12-23_jynxzi_03_20s0.mp4",
-  "veredelt": true
+  "veredelt": true,
+  "fehler": "kein tiktok-Kanal in Buffer verbunden"
  },
  {
   "id": "2026-12-24_jynxzi_17_30s0_yt",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261224-2057/2026-12-24_jynxzi_17_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261225-1150/2026-12-24_jynxzi_17_30s0.mp4",
   "text": "Jynxzi gets praised by chess grandmaster Hikaru during a streamer chess event.\n#jynxzi #chess #shorts",
   "title": "Jynxzi gets called amazing by Hikaru… #jynxzi #chess #shorts",
   "oben": "Chess GM Hikaru just told Jynxzi this",
@@ -2339,6 +2342,13 @@
   "schnitt": [
    8.45,
    21.6
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   10.0,
+   11.95
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261224-2057/2026-12-24_jynxzi_17_30s0.mp4",
+  "veredelt": true
  }
 ]
