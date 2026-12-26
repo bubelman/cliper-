@@ -2284,7 +2284,7 @@
   "mitte": "Speed is Bayern. Dele Alli is watching",
   "ende": "Was that goal clean or lucky?",
   "network": "instagram",
-  "due": "2026-12-26T18:13:00+01:00",
+  "due": "2026-12-26T21:23:00+01:00",
   "status": "offen",
   "coldopen": [
    9.19,
@@ -2376,5 +2376,41 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261224-2057/2026-12-24_jynxzi_16_30s0.mp4",
   "veredelt": true
+ },
+ {
+  "id": "2026-12-26_jynxzi_02_30s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261226-1103/2026-12-26_jynxzi_02_30s0.mp4",
+  "text": "Jynxzi plays Krillion on stream and needs a US state with an ocean coastline.\nWas New Hampshire a genius pick?\n#jynxzi #krillion #twitchclips #reels",
+  "title": "Jynxzi GAMBLES On New Hampshire In Krillion! 😭",
+  "oben": "Jynxzi hunts for the rarest answer possible...",
+  "mitte": "Name a US state with an ocean coastline",
+  "ende": "Was New Hampshire a genius pick?",
+  "network": "instagram",
+  "due": "2026-12-27T18:13:00+01:00",
+  "status": "offen",
+  "coldopen": [
+   3.79,
+   7.5
+  ]
+ },
+ {
+  "id": "2026-12-24_jynxzi_16_30s0",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261224-2057/2026-12-24_jynxzi_16_30s0.mp4",
+  "text": "Jynxzi loses it at his chat for sending fake answers in Krillion.\nWho's to blame, Jynxzi or chat?\n#jynxzi #krillion #twitchclips #streamer",
+  "title": "Jynxzi LOSES IT At His Chat In Krillion! 💀",
+  "oben": "Jynxzi's chat keeps ruining his game",
+  "mitte": "He needs real answers from his chat",
+  "ende": "Who's to blame, Jynxzi or chat?",
+  "network": "tiktok",
+  "due": "2026-12-27T20:37:00+01:00",
+  "status": "offen",
+  "coldopen": [
+   12.0,
+   15.05
+  ],
+  "schnitt": [
+   0.0,
+   15.1
+  ]
  }
 ]
