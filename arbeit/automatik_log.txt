@@ -4403,3 +4403,125 @@
 2026-12-25 23:59  Beste Clips: 2026-12-25_kaicenat_32_30s0.mp4 (100 P.), 2026-12-25_kaicenat_31_20s0.mp4 (75 P.), 2026-12-25_kaicenat_28_30s0.mp4 (73 P.), 2026-12-25_kaicenat_34_30s0.mp4 (72 P.), 2026-12-25_kaicenat_24_25s1.mp4 (71 P.), 2026-12-25_kaicenat_39_30s0.mp4 (69 P.), 2026-12-25_kaicenat_36_30s0.mp4 (68 P.), 2026-12-25_kaicenat_23_30s1.mp4 (66 P.), 2026-12-25_kaicenat_41_30s0.mp4 (63 P.), 2026-12-25_kaicenat_42_30s0.mp4 (59 P.), 2026-12-25_kaicenat_40_30s0.mp4 (56 P.), 2026-12-25_kaicenat_37_30s0.mp4 (54 P.), 2026-12-25_kaicenat_30_25s1.mp4 (53 P.)
 2026-12-25 23:59  13 Clips fertig. Lade für TikTok hoch ...
 2026-12-25 23:59  Fertig. Claude plant die Clips am Abend ein.
+2026-12-26 10:57  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 11)
+2026-12-26 10:57  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-26 10:57  kaicenat: 3 neue Top-Clips (7d), beste 5 zusammen 1034 Aufrufe
+2026-12-26 10:57  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 11)
+2026-12-26 10:57  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-26 10:57  ishowspeed: 3 neue Top-Clips (7d), beste 5 zusammen 530 Aufrufe
+2026-12-26 10:57  jynxzi: früher abgelehnte Top-Clips übersprungen (gemerkt: 11)
+2026-12-26 10:57  jynxzi: 4 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-26 10:57  jynxzi: 5 neue Top-Clips (7d), beste 5 zusammen 4417 Aufrufe
+2026-12-26 10:58    Top-Clip 1: 2552 Aufrufe, krass 8 – present
+2026-12-26 10:58    Untertitel unten weggeschnitten (0.84, 81% -> 0%): Jynxzi  got a one in a krillion
+2026-12-26 10:58    Top-Clip 2: 770 Aufrufe, krass 16 – Jynxzi  got a one in a krillion
+2026-12-26 10:59    Untertitel unten weggeschnitten (0.84, 56% -> 0%): hivise trolling jynxzi webcam on christmas
+2026-12-26 10:59    Top-Clip 3: 407 Aufrufe, krass 0 – hivise trolling jynxzi webcam on christmas
+2026-12-26 11:00    Top-Clip 4: 374 Aufrufe, krass 30 – brilliaaant
+2026-12-26 11:00    Untertitel unten weggeschnitten (0.84, 75% -> 0%): not real
+2026-12-26 11:00    Top-Clip 5: 314 Aufrufe, krass 12 – not real
+2026-12-26 11:00  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-26 11:00    Gesicht bei 0.44/0.51 liegt mitten im Bild -> keine Facecam
+2026-12-26 11:00    Clip 1: Gesicht unten, keine Facecam erkannt -> wird aussortiert
+2026-12-26 11:00    Clip 2: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-26 11:01    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-26 11:01    Clip 4: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-26 11:02    Clip 5: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-26 11:02    1 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-26 11:03    2026-12-26_jynxzi_02_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 1.7-28.0 s, 3 Pausen raus, 19.2 s
+2026-12-26 11:03    2026-12-26_jynxzi_04.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-26 11:03    2026-12-26_jynxzi_05_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 3.8-14.8 s, 0 Pausen raus, 10.9 s
+2026-12-26 11:03    2026-12-26_jynxzi_03_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 15.0-30.0 s, 0 Pausen raus, 15.0 s
+2026-12-26 11:03    2026-12-26_jynxzi_04.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-26 11:03    2026-12-26_jynxzi_05_30s0.mp4: 11.0 s - passt nicht (12-32 s), wird nicht hochgeladen
+2026-12-26 11:03  Beste Clips: 2026-12-26_jynxzi_02_30s0.mp4 (23 P.), 2026-12-26_jynxzi_03_30s0.mp4 (8 P.)
+2026-12-26 11:03  2 Clips fertig. Lade für TikTok hoch ...
+2026-12-26 11:04  Fertig. Claude plant die Clips am Abend ein.
+2026-12-26 11:04  Erst 2 Clips - fülle mit dem nächsten Kanal auf
+2026-12-26 11:04  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 11)
+2026-12-26 11:04  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-26 11:04  kaicenat: 3 neue Top-Clips (7d), beste 5 zusammen 1034 Aufrufe
+2026-12-26 11:04  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 11)
+2026-12-26 11:04  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-26 11:04  ishowspeed: 3 neue Top-Clips (7d), beste 5 zusammen 530 Aufrufe
+2026-12-26 11:04    Untertitel unten weggeschnitten (0.84, 38% -> 0%): Kai got scared
+2026-12-26 11:05    Top-Clip 1: 357 Aufrufe, krass 78 – Kai got scared
+2026-12-26 11:06    Untertitel unten weggeschnitten (0.84, 94% -> 0%): xmas song ❄️🎄
+2026-12-26 11:08    Top-Clip 2: 342 Aufrufe, krass 11 – xmas song ❄️🎄
+2026-12-26 11:09    Top-Clip 3: 335 Aufrufe, krass 40 – ikic
+2026-12-26 11:09  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-26 11:09    Clip 1: kein Gesicht -> wird aussortiert
+2026-12-26 11:10    Gesicht bei 0.47/0.32 liegt mitten im Bild -> keine Facecam
+2026-12-26 11:10    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-26 11:10    Clip 3: Kamera-Stream, Gesicht nur in 50% der Bilder, 3% überbelichtet -> wird aussortiert
+2026-12-26 11:10    2 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-26 11:11    2026-12-26_kaicenat_02_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 14.9-30.0 s, 0 Pausen raus, 15.1 s
+2026-12-26 11:11  Beste Clips: 2026-12-26_kaicenat_02_30s0.mp4 (53 P.)
+2026-12-26 11:11  1 Clips fertig. Lade für TikTok hoch ...
+2026-12-26 11:11  Fertig. Claude plant die Clips am Abend ein.
+2026-12-26 11:11  Erst 3 Clips - fülle mit dem nächsten Kanal auf
+2026-12-26 11:11  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 11)
+2026-12-26 11:11  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-26 11:11  ishowspeed: 3 neue Top-Clips (7d), beste 5 zusammen 530 Aufrufe
+2026-12-26 11:12    Untertitel unten weggeschnitten (0.84, 88% -> 0%): dpeed
+2026-12-26 11:13    Top-Clip 1: 213 Aufrufe, krass 45 – dpeed
+2026-12-26 11:14    Untertitel unten weggeschnitten (0.84, 94% -> 0%): king stream
+2026-12-26 11:17    Top-Clip 2: 164 Aufrufe, krass 0 – king stream
+2026-12-26 11:17    Untertitel unten weggeschnitten (0.84, 100% -> 0%): yessss
+2026-12-26 11:18    Top-Clip 3: 153 Aufrufe, krass 16 – yessss
+2026-12-26 11:18  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-26 11:18    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-26 11:19    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-26 11:20    Clip 3: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-26 11:21    1 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-26 11:21    2026-12-26_ishowspeed_03.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-26 11:22    2026-12-26_ishowspeed_02.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-26 11:22    2026-12-26_ishowspeed_03.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-26 11:22    2026-12-26_ishowspeed_02.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-26 11:22  Kein Clip hat die richtige Länge - heute keine neuen Clips.
+2026-12-26 11:22  Kein Top-Clip mit mind. 65 Krass-Punkten (bester: 16) - suche selbst in der Tonspur der neuesten Streams
+2026-12-26 11:22  kaicenat: 2 neue Stream(s) der letzten 3 Tage für die Tonspur-Suche
+2026-12-26 11:22  ishowspeed: 0 neue Stream(s) der letzten 3 Tage für die Tonspur-Suche
+2026-12-26 11:22  jynxzi: 3 neue Stream(s) der letzten 3 Tage für die Tonspur-Suche
+2026-12-26 11:22  Neues Video: https://www.twitch.tv/videos/2968823827
+2026-12-26 12:21  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-26 12:21    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-26 12:22    Clip 2: Kamera-Stream, Gesicht nur in 36% der Bilder, 0% überbelichtet -> wird aussortiert
+2026-12-26 12:22    Clip 3: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-26 12:23    Clip 4: Gesicht unten, keine Facecam erkannt -> wird aussortiert
+2026-12-26 12:23    Clip 5: Gesicht unten, keine Facecam erkannt -> wird aussortiert
+2026-12-26 12:23    Clip 6: Gesicht unten, keine Facecam erkannt -> wird aussortiert
+2026-12-26 12:23    Clip 7: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-26 12:24    Clip 8: Gesicht unten, keine Facecam erkannt -> wird aussortiert
+2026-12-26 12:24    Clip 9: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-26 12:25    Clip 10: Gesicht unten, keine Facecam erkannt -> wird aussortiert
+2026-12-26 12:25    Clip 11: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-26 12:26    Gesicht bei 0.02/0.75 bewegt sich nicht (2.2) -> kein echtes Gesicht
+2026-12-26 12:26    Clip 12: Gesicht unten, keine Facecam erkannt -> wird aussortiert
+2026-12-26 12:26    Gesicht bei 0.02/0.75 bewegt sich nicht (1.3) -> kein echtes Gesicht
+2026-12-26 12:26    Clip 13: Gesicht unten, keine Facecam erkannt -> wird aussortiert
+2026-12-26 12:26    Clip 14: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-26 12:27    Clip 15: Gesicht unten, keine Facecam erkannt -> wird aussortiert
+2026-12-26 12:28    Clip 16: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-26 12:29    Clip 17: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-26 12:30    Clip 18: Gesicht unten, keine Facecam erkannt -> wird aussortiert
+2026-12-26 12:30    Clip 19: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-26 12:31    Clip 20: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-26 12:32    10 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-26 12:33    2026-12-26_jynxzi_10_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 1.6-32.5 s, 5 Pausen raus, 25.5 s
+2026-12-26 12:34    2026-12-26_jynxzi_06_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 3.5-21.4 s, 2 Pausen raus, 16.3 s
+2026-12-26 12:35    2026-12-26_jynxzi_20_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 3.2-31.4 s, 0 Pausen raus, 28.2 s
+2026-12-26 12:36    2026-12-26_jynxzi_23_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 4.2-35.0 s, 4 Pausen raus, 26.1 s
+2026-12-26 12:37    2026-12-26_jynxzi_04.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-26 12:38    2026-12-26_jynxzi_19_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 4.3-34.3 s, 0 Pausen raus, 30.0 s
+2026-12-26 12:39    2026-12-26_jynxzi_22_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 1.8-32.8 s, 1 Pausen raus, 30.4 s
+2026-12-26 12:40    2026-12-26_jynxzi_14.mp4: ruhiger Schluss -> endet 4.9 s früher
+2026-12-26 12:40    2026-12-26_jynxzi_14_30s1.mp4: Variante 30s, 1s vor Höhepunkt, Schnitt 2.9-29.2 s, 5 Pausen raus, 21.1 s
+2026-12-26 12:41    2026-12-26_jynxzi_12_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 4.1-33.1 s, 4 Pausen raus, 22.1 s
+2026-12-26 12:41    2026-12-26_jynxzi_17.mp4: ruhiger Schluss -> endet 3.3 s früher
+2026-12-26 12:42    2026-12-26_jynxzi_17_30s0.mp4: Variante 30s, 0s vor Höhepunkt, Schnitt 4.3-31.7 s, 4 Pausen raus, 23.2 s
+2026-12-26 12:42    2026-12-26_jynxzi_04.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-26 12:42  Beste Clips: 2026-12-26_jynxzi_10_30s0.mp4 (100 P.), 2026-12-26_jynxzi_06_20s0.mp4 (98 P.), 2026-12-26_jynxzi_20_30s0.mp4 (89 P.), 2026-12-26_jynxzi_23_30s0.mp4 (79 P.), 2026-12-26_jynxzi_19_30s0.mp4 (77 P.), 2026-12-26_jynxzi_22_30s0.mp4 (77 P.), 2026-12-26_jynxzi_14_30s1.mp4 (75 P.), 2026-12-26_jynxzi_12_30s0.mp4 (72 P.), 2026-12-26_jynxzi_17_30s0.mp4 (66 P.)
+2026-12-26 12:42  9 Clips fertig. Lade für TikTok hoch ...
+2026-12-26 12:42  Fertig. Claude plant die Clips am Abend ein.
+2026-12-26 12:42  Lauf fertig: 12 Clips von jynxzi, kaicenat, jynxzi (Tonspur)
