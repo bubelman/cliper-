@@ -78,6 +78,12 @@ Vorbild: YouTube-Clip 20.12. (Jynxzi „only rule for being happy“). Prüfer-N
 - Das ist KEIN Automatismus: Ein Promi-Clip ohne echte Reaktion, ohne gutes Ende oder mit schlechtem Bild wird nicht genommen, nur weil ein Promi drin ist. Ein starker Clip ohne Promi schlägt einen schwachen Promi-Clip.
 - Nur zählen, was man im Clip sieht oder hört (Transkript, twitch_titel, Standbilder). Keinen Promi erfinden oder vermuten.
 
+## Speed-Clips mit wenig Twitch-Aufrufen: Minus-Punkt (Levin 26.12.2026: „mach alles“)
+Die 3 Speed-Shorts hatten im Schnitt 1.171 Views und 44,7 % hängen geblieben (Schuh 1.233, $250K 1.322, Dele Alli 958; Twitch-Aufrufe 244 und 170), Jynxzi-Shorts im Schnitt 2.500 Views und 50,7 %. Deshalb:
+- Hat ein IShowSpeed-Clip unter 300 Twitch-Aufrufen (views_twitch in arbeit/stand.json; fehlt der Wert, z. B. bei Tonspur-Clips, zählt er als unter 300), gibt es bei Prüfer-Noten −0,5 auf die Gesamtnote, nur für die Reihenfolge (nicht unter 0).
+- Er wird also nur genommen, wenn kein gleich guter Kai- oder Jynxzi-Clip da ist. Ein klar besserer Speed-Clip schlägt weiter einen schwachen Kai/Jynxzi-Clip.
+- Plus-Punkt (Promi) und Minus-Punkt (Speed unter 300) können zusammenkommen und heben sich dann auf.
+
 ## Prüfpunkt Reaktion (Levin 21.12.2026: „das ist auch gut“)
 Die Prüfer im 12-Uhr-Task geben zusätzlich eine sechste Note: **Reaktion** = Gibt es in den ersten 2 Sekunden (inklusive Cold Open) eine sichtbare, echte Reaktion (Lachen, Schreien, Schock, große Geste, Gesichtsausdruck)? Grund: Die besten Shorts hatten alle sofort eine (Jynxzi Ketchup-Chips 2.612, Kai Mackie-Memes 2.145). Der ruhige Talk-Clip vom 20.12. kam nicht über 7. Beim Cold Open lieber die Reaktion zeigen als einen ruhigen Satz.
 

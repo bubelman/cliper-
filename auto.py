@@ -345,6 +345,10 @@ UNTEN_WEG2 = 0.74     # 22.12.: neu (vorher nur ein Versuch mit 0,84), zweiter V
                       # höher sitzen - seit 21.12. flogen trotz 0,84 noch 24 Top-Clips raus, Levin ja
 KAMERA_GESICHT_MIN = 0.6   # 22.12.: neu (vorher 0,3 = gleiche Grenze wie Gesicht gefunden), Levin ja
 KAMERA_HELL_MAX = 0.25     # 22.12.: neu (vorher keine Prüfung), Anteil fast weißer Pixel im Bild, Levin ja
+# 26.12.: neu (vorher: Gaming, Gesicht unten, keine Facecam -> immer aussortiert, 30 Clips am 24.+25.12.).
+# Jetzt wird der Bereich ums Gesicht als Facecam oben genommen, wenn das Gesicht groß und scharf genug ist. Levin ja
+ERSATZ_FACECAM_MIN_PX = 60     # Gesichtshöhe im Original mind. so viele Pixel
+ERSATZ_FACECAM_SCHARF = 30.0   # Schärfe (Laplace-Varianz im Gesichtsbereich) mind. so hoch
 HOOK_TWITCH = False   # 11.12.: eigener Text statt Twitch-Titel (YouTube-Update 1.10.2026)
 HOOK_SEKUNDEN = 2.5   # 01.12. Levin „ja“ zum Hook-Text: kurze Zeile groß im Bild, nur am Anfang
 
@@ -546,6 +550,9 @@ def analysiere_bild(wc, video, proben=14, irl=False):
     if len(gross) >= gelesen * 0.3:
         ergebnis["gesicht_x"] = st.median(g[0] for g in gross)
         ergebnis["gesicht_y"] = st.median(g[1] for g in gross)
+        # 26.12.: Größe des Hauptgesichts, für die Ersatz-Facecam
+        ergebnis["gesicht_b"] = st.median(g[2] for g in gross)
+        ergebnis["gesicht_h"] = st.median(g[3] for g in gross)
     # 22.12.: für die Kamera-Stream-Prüfung (Gesicht oft genug da? Bild überbelichtet?)
     ergebnis["gesicht_anteil"] = len(gross) / gelesen
     import numpy as np
@@ -661,6 +668,33 @@ def ausschnitt(box, qb, qh, h_ziel, b_ziel=1080):
     return {"x": x, "y": y, "b": b, "h": h}
 
 
+def gesicht_schaerfe(wc, video, box, proben=6):
+    """26.12.: Schärfe im Gesichtsbereich (Median der Laplace-Varianz über einige Bilder)."""
+    cv2, _ = wc.hole_opencv()
+    if cv2 is None:
+        return 0.0
+    import statistics as st
+    mx, my, mw, mh = box
+    cap = cv2.VideoCapture(str(video))
+    gesamt = int(cap.get(cv2.CAP_PROP_FRAME_COUNT)) or 1
+    werte = []
+    for i in range(proben):
+        cap.set(cv2.CAP_PROP_POS_FRAMES, int(gesamt * (i + 0.5) / proben))
+        ok, bild = cap.read()
+        if not ok:
+            continue
+        hb, bb = bild.shape[:2]
+        x0, x1 = int(max(0, (mx - mw / 2) * bb)), int(min(bb, (mx + mw / 2) * bb))
+        y0, y1 = int(max(0, (my - mh / 2) * hb)), int(min(hb, (my + mh / 2) * hb))
+        if x1 - x0 < 8 or y1 - y0 < 8:
+            continue
+        grau = cv2.cvtColor(bild[y0:y1, x0:x1], cv2.COLOR_BGR2GRAY)
+        grau = cv2.resize(grau, (160, 160))
+        werte.append(float(cv2.Laplacian(grau, cv2.CV_64F).var()))
+    cap.release()
+    return st.median(werte) if werte else 0.0
+
+
 def bearbeite_clips(wc, irl=False):
     """Facecam oben + Spiel unten, sonst Ausschnitt aufs Gesicht. Dazu Untertitel."""
     wc.UNTERTITEL_SPRACHE = "en"        # nur englischsprachige Streamer (Levin, 24.11.)
@@ -672,6 +706,25 @@ def bearbeite_clips(wc, irl=False):
         bild = analysiere_bild(wc, master, irl=irl)
         einst = {"untertitel": UNTERTITEL, "schaerfen": True, "saettigung": 1.2}   # 14.12.: Tutorials
         qb, qh = wc.masse_von(master)
+        ersatz = False
+        if (not bild["facecam"] and not irl and bild["gesicht_x"] is not None
+                and (bild.get("gesicht_y") or 0) > 0.55 and bild.get("gesicht_h")):
+            # 26.12. (Levin ja): Gaming, Gesicht unten, keine Facecam erkannt -> vorher immer
+            # aussortiert. Jetzt Bereich ums Gesicht als Facecam oben, wenn groß und scharf genug.
+            box = (bild["gesicht_x"], bild["gesicht_y"], bild["gesicht_b"], bild["gesicht_h"])
+            px = box[3] * qh
+            scharf = gesicht_schaerfe(wc, master, box)
+            if px >= ERSATZ_FACECAM_MIN_PX and scharf >= ERSATZ_FACECAM_SCHARF:
+                bild["facecam"] = box
+                bild.pop("facecam2", None)
+                ersatz = True
+                log(f"  Clip {nr}: keine Facecam erkannt, Gesicht unten ({px:.0f} px, Schärfe {scharf:.0f}) "
+                    f"-> Gesicht als Facecam oben, Spiel unten")
+            else:
+                log(f"  Clip {nr}: Gesicht unten, keine Facecam erkannt, Gesicht zu klein/unscharf "
+                    f"({px:.0f} px, Schärfe {scharf:.0f}) -> wird aussortiert")
+                clip["ohne_gesicht"] = True
+                continue
         if bild["facecam"]:     # 01.12.: auch bei „irl“-Kanälen, wenn sie mit Facecam spielen
             mx, my, mw, mh = bild["facecam"]
             # Bereich um das Gesicht, im Seitenverhältnis des oberen Streifens
@@ -704,7 +757,7 @@ def bearbeite_clips(wc, irl=False):
                 einst["facecam"]["face"] = ausschnitt(links, qb, qh, h_oben, 540)
                 einst["facecam"]["face2"] = ausschnitt(rechts, qb, qh, h_oben, 540)
                 log(f"  Clip {nr}: zwei Facecams -> beide oben nebeneinander, Spiel unten")
-            else:
+            elif not ersatz:
                 log(f"  Clip {nr}: Facecam erkannt -> Facecam oben, Spiel unten")
         elif bild["gesicht_x"] is not None and not irl and (bild.get("gesicht_y") or 0) > 0.55:
             # 18.12. (Levin: „der neue Clip ist wieder nicht so gut“): Gaming-Kanal, keine
@@ -754,7 +807,10 @@ def bearbeite_clips(wc, irl=False):
 # fertigen 30-s-Clip, dessen Höhepunkt bei VORLAUF_SEKUNDEN liegt.
 # 24.11.2026: TikTok-Zuschauerbindung (11 Clips): nach 1 s nur noch 60 %, nach 3 s 26 %.
 # Deshalb kein langer Vorlauf mehr - der Höhepunkt kommt sofort.
-VARIANTEN = [(30, 0), (20, 0), (30, 0), (30, 0), (25, 1), (30, 0), (30, 0), (30, 1), (30, 0), (30, 0)]   # 10.12.: 30s/0s vorn (Watchtime), 25s/0s raus
+# 26.12.: 30-s-Varianten durch 16-20 s ersetzt (vorher [(30, 0), (20, 0), (30, 0), (30, 0), (25, 1), (30, 0), (30, 0), (30, 1), (30, 0), (30, 0)]),
+# weil YouTube-Shorts bis 21 s Ø 90 % angeschaut wurden, längere nur Ø 74 % (12 Shorts); 16 statt 15 s, damit
+# nach dem Rausschneiden von Pausen nicht unter 12 s. Verlängerung bei laufender Pointe (LANG_PUNKTE) bleibt. Levin ja
+VARIANTEN = [(20, 0), (18, 0), (20, 0), (16, 0), (20, 1), (18, 0), (20, 0), (18, 1), (20, 0), (16, 0)]
 LANG_PUNKTE = 85    # ab so vielen Punkten darf ein Clip länger laufen, wenn es weitergeht
 LANG_MAX = 30       # höchstens so lang (Sekunden)
 LANG_PLUS = 8       # und höchstens so viel länger als die Variante
