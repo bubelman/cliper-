@@ -114,3 +114,9 @@ Grund (Reichweiten-Auswertung 23.12.): Nur der Ketchup-Short wird im Schnitt meh
 - Hat nach den Top-Clip-Durchgängen kein Clip mindestens 65 Krass-Punkte (Feld `krass`), sucht der Clipper selbst: Er lädt die Tonspur der neuesten Streams (nur Streams der letzten 3 Tage, höchstens 2 Streams, bis zu 8 Clips) und schneidet die stärksten Momente. Diese Clips haben in arbeit/stand.json `"quelle_art": "tonspur"`.
 - **Tonspur-Clips sind erlaubt** und dürfen für YouTube, Instagram und TikTok genommen werden, auch wenn ein Aufgaben-Text noch „nur Clips aus Top-Clip-Läufen“ sagt (diese Regel gilt seit 24.12. davor). Sie müssen genauso den Krass-Test, alle Layout-Regeln und alle anderen Regeln bestehen. Alte VODs (älter als 3 Tage) bleiben verboten.
 - Bei der Auswahl gilt: Ein Top-Clip mit vielen Twitch-Aufrufen ist meist sicherer als ein Tonspur-Clip; Tonspur-Clips nur nehmen, wenn sie wirklich krass sind.
+
+## Hashtags (neu 26.12.2026, Levin: „guck mal, was für # gut für den Algo sind“)
+Studien 2026: TikTok-Posts mit Hashtags erreichten ca. 11 % mehr Leute als Posts desselben Kontos ohne (Buffer, 9,5 Mio. Posts). Hashtags verteilen nicht selbst, sie sagen dem Algorithmus und der Suche, worum es geht. #fyp, #foryou, #viral, #trending bringen laut den meisten Auswertungen nichts.
+- **Mischung pro Clip (TikTok 4–5, Instagram höchstens 5):** 1) Streamer (#kaicenat, #ishowspeed, #jynxzi), 2) Spiel oder Thema (#gta6, #fortnite, #nfl, #chess, #eafc), 3) bekannter Gast, wenn im Clip (#anthonymackie, #ronaldo, #hikaru), 4) Nische (#twitchclips oder #streamer), 5) bei Instagram #reels.
+- **Nie:** #fyp, #foryou, #viral, #trending, #funny, Marken- oder Sponsoren-Hashtags (z. B. #drsquatch), Fantasie-Hashtags. titel_check.py löscht diese seit 26.12. automatisch.
+- Wörter im ersten Satz der Beschreibung zählen für die Suche mindestens so viel wie Hashtags: Streamer-Name, Spiel und Gast immer auch als normales Wort schreiben.

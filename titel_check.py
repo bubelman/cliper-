@@ -25,6 +25,10 @@ MAX_TAGS_TITEL = 3
 MAX_TAGS_TEXT = 5      # Instagram erlaubt seit Dez. 2025 höchstens 5
 ERSETZE = {"#shortsyoutube": "#shorts", "#youtubeshorts": "#shorts", "#short": "#shorts",
            "#shortsvideo": "#shorts", "#shortsfeed": "#shorts"}
+# 26.12.: Hashtags, die nichts bringen (Studien 2026: #fyp/#viral sagen dem Algorithmus nichts)
+# oder Werbung für fremde Marken sind (z. B. Speeds Sponsor #drsquatch am 22.-24.12.)
+NUTZLOS = {"#fyp", "#foryou", "#foryoupage", "#fy", "#viral", "#trending", "#explore", "#explorepage",
+           "#drsquatch", "#ad", "#sponsored", "#funny", "#lol", "#xyzbca"}
 RAND = " \t|-–—:;,"
 ANF = "\"'“”„‚‘’«»`´"
 
@@ -39,7 +43,7 @@ def _tags(teil):
     for t in re.findall(r"#[^\s#]+", teil):
         t = "#" + re.sub(r"[^a-z0-9]", "", t[1:].lower())
         t = ERSETZE.get(t, t)
-        if len(t) > 2 and t not in aus:
+        if len(t) > 2 and t not in aus and t not in NUTZLOS:
             aus.append(t)
     return aus
 
