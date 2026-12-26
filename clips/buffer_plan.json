@@ -2285,7 +2285,7 @@
   "ende": "Was that goal clean or lucky?",
   "network": "instagram",
   "due": "2026-12-26T18:13:00+01:00",
-  "status": "fehler",
+  "status": "offen",
   "coldopen": [
    9.19,
    10.68
@@ -2296,8 +2296,7 @@
    10.68
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-1115/2026-12-23_ishowspeed_02_30s0.mp4",
-  "veredelt": true,
-  "fehler": "kein instagram-Kanal in Buffer verbunden"
+  "veredelt": true
  },
  {
   "id": "2026-12-23_jynxzi_03_20s0",
@@ -2309,7 +2308,7 @@
   "ende": "Real reaction or acting?",
   "network": "tiktok",
   "due": "2026-12-26T20:37:00+01:00",
-  "status": "fehler",
+  "status": "offen",
   "coldopen": [
    3.3,
    5.2
@@ -2320,8 +2319,7 @@
    5.2
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-2153/2026-12-23_jynxzi_03_20s0.mp4",
-  "veredelt": true,
-  "fehler": "kein tiktok-Kanal in Buffer verbunden"
+  "veredelt": true
  },
  {
   "id": "2026-12-24_jynxzi_17_30s0_yt",
