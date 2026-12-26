@@ -4525,3 +4525,50 @@
 2026-12-26 12:42  9 Clips fertig. Lade für TikTok hoch ...
 2026-12-26 12:42  Fertig. Claude plant die Clips am Abend ein.
 2026-12-26 12:42  Lauf fertig: 12 Clips von jynxzi, kaicenat, jynxzi (Tonspur)
+2026-12-26 18:05  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 11)
+2026-12-26 18:05  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-26 18:05  kaicenat: 0 neue Top-Clips (7d), beste 5 zusammen 0 Aufrufe
+2026-12-26 18:05  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 11)
+2026-12-26 18:05  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-26 18:05  ishowspeed: 2 neue Top-Clips (7d), beste 5 zusammen 326 Aufrufe
+2026-12-26 18:05  jynxzi: früher abgelehnte Top-Clips übersprungen (gemerkt: 11)
+2026-12-26 18:05  jynxzi: 1 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-26 18:05  jynxzi: 3 neue Top-Clips (7d), beste 5 zusammen 954 Aufrufe
+2026-12-26 18:06    Untertitel unten weggeschnitten (0.84, 88% -> 0%): BEST
+2026-12-26 18:06    Top-Clip 1: 337 Aufrufe, krass 0 – BEST
+2026-12-26 18:06    Untertitel unten weggeschnitten (0.84, 88% -> 0%): clippp
+2026-12-26 18:07    Top-Clip 2: 315 Aufrufe, krass 16 – clippp
+2026-12-26 18:08    Top-Clip 3: 302 Aufrufe, krass 2 – Team8s dont listen
+2026-12-26 18:08  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-26 18:08    Gesicht bei 0.62/0.47 liegt mitten im Bild -> keine Facecam
+2026-12-26 18:08    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-26 18:08    Gesicht bei 0.43/0.59 liegt mitten im Bild -> keine Facecam
+2026-12-26 18:08    Clip 2: keine Facecam erkannt, Gesicht unten (324 px, Schärfe 84) -> Gesicht als Facecam oben, Spiel unten
+2026-12-26 18:09    Clip 3: keine Facecam erkannt, Gesicht unten (278 px, Schärfe 297) -> Gesicht als Facecam oben, Spiel unten
+2026-12-26 18:10    2026-12-26_jynxzi_25_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 45.0-60.0 s, 0 Pausen raus, 15.0 s
+2026-12-26 18:10    2026-12-26_jynxzi_24.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-26 18:11    2026-12-26_jynxzi_26.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-26 18:11    2026-12-26_jynxzi_24.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-26 18:11    2026-12-26_jynxzi_26.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-26 18:11  Beste Clips: 2026-12-26_jynxzi_25_20s0.mp4 (55 P.)
+2026-12-26 18:11  1 Clips fertig. Lade für TikTok hoch ...
+2026-12-26 18:11  Fertig. Claude plant die Clips am Abend ein.
+2026-12-26 18:11  Erst 1 Clips - fülle mit dem nächsten Kanal auf
+2026-12-26 18:11  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 11)
+2026-12-26 18:11  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-26 18:11  kaicenat: 0 neue Top-Clips (7d), beste 5 zusammen 0 Aufrufe
+2026-12-26 18:11  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 11)
+2026-12-26 18:11  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-26 18:11  ishowspeed: 2 neue Top-Clips (7d), beste 5 zusammen 326 Aufrufe
+2026-12-26 18:11    Top-Clip übersprungen (nur 10 s): Speed découvre Hulk - extrait du live original
+2026-12-26 18:12    Top-Clip 1: 160 Aufrufe, krass 0 – ghost
+2026-12-26 18:12  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-26 18:12    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-26 18:13    2026-12-26_ishowspeed_01.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-26 18:13    2026-12-26_ishowspeed_01.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-26 18:13  Kein Clip hat die richtige Länge - heute keine neuen Clips.
+2026-12-26 18:13  Kein Top-Clip mit mind. 65 Krass-Punkten (bester: 16) - suche selbst in der Tonspur der neuesten Streams
+2026-12-26 18:13  kaicenat: 2 neue Stream(s) der letzten 3 Tage für die Tonspur-Suche
+2026-12-26 18:13  ishowspeed: 0 neue Stream(s) der letzten 3 Tage für die Tonspur-Suche
+2026-12-26 18:13  jynxzi: 3 neue Stream(s) der letzten 3 Tage für die Tonspur-Suche
+2026-12-26 18:13  Kein Video hat geklappt – heute keine neuen Clips.
