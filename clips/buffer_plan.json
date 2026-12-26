@@ -2285,7 +2285,7 @@
   "ende": "Was that goal clean or lucky?",
   "network": "instagram",
   "due": "2026-12-26T18:13:00+01:00",
-  "status": "offen",
+  "status": "fehler",
   "coldopen": [
    9.19,
    10.68
@@ -2296,7 +2296,8 @@
    10.68
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-1115/2026-12-23_ishowspeed_02_30s0.mp4",
-  "veredelt": true
+  "veredelt": true,
+  "fehler": "kein instagram-Kanal in Buffer verbunden"
  },
  {
   "id": "2026-12-23_jynxzi_03_20s0",
@@ -2308,7 +2309,7 @@
   "ende": "Real reaction or acting?",
   "network": "tiktok",
   "due": "2026-12-26T20:37:00+01:00",
-  "status": "offen",
+  "status": "fehler",
   "coldopen": [
    3.3,
    5.2
@@ -2319,7 +2320,8 @@
    5.2
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-2153/2026-12-23_jynxzi_03_20s0.mp4",
-  "veredelt": true
+  "veredelt": true,
+  "fehler": "kein tiktok-Kanal in Buffer verbunden"
  },
  {
   "id": "2026-12-24_jynxzi_17_30s0_yt",
@@ -2351,7 +2353,7 @@
  },
  {
   "id": "2026-12-24_jynxzi_16_30s0_yt",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261224-2057/2026-12-24_jynxzi_16_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261226-1159/2026-12-24_jynxzi_16_30s0.mp4",
   "text": "Jynxzi loses it at his chat for sending fake answers in Krillion.\n#jynxzi #krillion #shorts",
   "title": "Jynxzi loses it at his chat in Krillion #jynxzi #krillion #shorts",
   "oben": "Jynxzi's chat keeps ruining his game",
@@ -2368,6 +2370,13 @@
   "schnitt": [
    0.0,
    15.1
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   12.0,
+   15.05
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261224-2057/2026-12-24_jynxzi_16_30s0.mp4",
+  "veredelt": true
  }
 ]
