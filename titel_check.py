@@ -70,8 +70,23 @@ def _trenne(s):
     return s[:m.start()], _tags(s[m.start():])
 
 
+# 26.12. (Vorbild große Clip-Kanäle): 1-2 Emojis am Titel-Ende sind erlaubt
+EMOJIS_OK = ["😭", "💀", "🤣", "😂", "🔥", "👀", "😮", "🤯", "😳", "💰", "🎄", "♟️", "♟", "⚽", "🏀", "🏈", "🎮", "❤️", "💔", "🥶", "😱"]
+
+
+def _end_emojis(s):
+    """Erlaubte Emojis aus dem Titel holen (höchstens 2, in Reihenfolge)."""
+    gefunden = []
+    for e in sorted(EMOJIS_OK, key=len, reverse=True):
+        if e in s and e not in gefunden and not any(e in g for g in gefunden):
+            gefunden.append((s.index(e), e))
+    gefunden = [e for _, e in sorted(x for x in gefunden if isinstance(x, tuple))]
+    return gefunden[:2]
+
+
 def putze_titel(titel, network):
     warn = []
+    emo = _end_emojis(titel or "")
     t = _ohne_emoji(titel or "").replace("\u00a0", " ")
     kern, tags = _trenne(t)
     kern = _rand_putzen(re.sub(r"\s+", " ", kern))
@@ -85,10 +100,11 @@ def putze_titel(titel, network):
             tags = tags[:MAX_TAGS_TITEL - 1] + ["#shorts"]
     else:
         tags = []          # Instagram/TikTok: Hashtags gehören in die Beschreibung
-    neu = (kern + (" " + " ".join(tags) if tags else "")).strip()
+    kern_e = (kern + (" " + "".join(emo) if emo else "")).strip()
+    neu = (kern_e + (" " + " ".join(tags) if tags else "")).strip()
     while len(neu) > TITEL_MAX and len(tags) > 1:
         tags.pop(-2 if tags[-1] == "#shorts" else -1)
-        neu = (kern + " " + " ".join(tags)).strip()
+        neu = (kern_e + " " + " ".join(tags)).strip()
     if len(kern) > KERN_MAX:
         warn.append(f"Kernsatz {len(kern)} Zeichen (max. {KERN_MAX}, Ziel {KERN_ZIEL})")
     if kern.endswith("?") and re.match(r"(?i)^(is|are|does|do|did|can|will|would|was|has)\b", kern):

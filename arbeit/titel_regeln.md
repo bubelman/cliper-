@@ -120,3 +120,24 @@ Studien 2026: TikTok-Posts mit Hashtags erreichten ca. 11 % mehr Leute als Posts
 - **Mischung pro Clip (TikTok 4–5, Instagram höchstens 5):** 1) Streamer (#kaicenat, #ishowspeed, #jynxzi), 2) Spiel oder Thema (#gta6, #fortnite, #nfl, #chess, #eafc), 3) bekannter Gast, wenn im Clip (#anthonymackie, #ronaldo, #hikaru), 4) Nische (#twitchclips oder #streamer), 5) bei Instagram #reels.
 - **Nie:** #fyp, #foryou, #viral, #trending, #funny, Marken- oder Sponsoren-Hashtags (z. B. #drsquatch), Fantasie-Hashtags. titel_check.py löscht diese seit 26.12. automatisch.
 - Wörter im ersten Satz der Beschreibung zählen für die Suche mindestens so viel wie Hashtags: Streamer-Name, Spiel und Gast immer auch als normales Wort schreiben.
+
+## Was erfolgreiche Clip-Kanäle besser machen (Recherche 26.12.2026, Levin: „bei erfolgreichen Clips gucken, was die besser gemacht haben als wir, und das einbauen“)
+Angeschaut: YouTube-Suche „kai cenat“ und „jynxzi“, 22.–26.12.2026. Die stärksten Shorts:
+- „Kai Cenat Reacts To The Viral Duke Dennis Santa Clip! 🤣“ (Snickerly) 7,1 Mio., 14 s
+- „Kai Cenat DESTROYED Agent's Gingerbread House! 😭💀“ (ClipMadeHim) 5,5 Mio., 16 s
+- „Victoria Justice Had Kai Cenat CONFUSED About Ray! 😂🥀“ (ClipMadeHim) 3,7 Mio., 15 s
+- „Duke Dennis Violated Kai Cenat & Agent! 👀🤣“ (Snickerly) 2,8 Mio., 17 s
+- „Kai Cenat Almost Burnt Down His Entire Room! 😭“ (Zylok) 1,7 Mio., 21 s
+- „Jynxzi PANICS When HiVise Almost Leaks His Phone Number 😭“ 244.000 nach 1 Tag
+- „Jynxzi Explains to GothamChess Why Clash Royale Is Harder Than Chess! 💀😭“ 183.000 nach 11 h
+Schwächer: lange Clips (40–46 s: 85.000–540.000) und ruhige Titel.
+
+**Was wir daraus übernehmen (gilt ab 26.12. für Titel auf allen Plattformen, vor älteren Titel-Regeln):**
+1. **Titel als Satz in Title Case mit Ausrufezeichen:** „Kai Cenat DESTROYED Agent's Gingerbread House!“ statt „…“. Jedes Hauptwort groß, Ende mit „!“ (Fragen nur, wenn es wirklich eine Frage ist).
+2. **Genau EIN Kraft-Wort in GROSSBUCHSTABEN:** z. B. DESTROYED, PANICS, CONFUSED, ROASTED, VIOLATED, EXPOSED, LOSES IT, CAN'T BELIEVE. Nur wenn es zum Clip passt.
+3. **1–2 Emojis am Titel-Ende:** 😭 💀 🤣 😂 👀 🔥 (passend zur Stimmung; 😭💀 bei lustig/krass). titel_check.py lässt höchstens 2 erlaubte Emojis am Ende stehen. Im eingebrannten Text im Video weiter KEINE Emojis (Schrift kann sie nicht).
+4. **Zweiter Name rein:** Wer macht etwas mit dem Streamer? „Duke Dennis Violated Kai Cenat & Agent!“, „… to GothamChess …“, „Victoria Justice Had Kai Cenat CONFUSED …“. Bekannte Leute aus dem Clip immer nennen.
+5. **Handlung statt Zustand:** Vergangenheit oder Präsens mit starkem Verb (Destroyed, Finds Out, Almost Burnt Down, Panics, Explains). Kein „watches“, „talks about“, „in silence“.
+6. **Kurz:** Fast alle Hits 14–21 s. Unsere 15–20-s-Regel passt.
+7. **Schnell und saisonal:** Die Hits waren 1–5 Tage alt und griffen das Thema der Woche auf (Weihnachten, Secret Santa). Frische Clips zum aktuellen Thema bevorzugen.
+8. **Beschreibung:** Titel-Satz + wenige Hashtags (Streamer, Gast, Thema) reicht, so machen es die großen Kanäle auch.
