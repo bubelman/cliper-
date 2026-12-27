@@ -149,3 +149,6 @@ Schwächer: lange Clips (40–46 s: 85.000–540.000) und ruhige Titel.
 - **Titel:** die Dummheit konkret benennen, mit Kraft-Wort: „Kai Cenat ACCIDENTALLY …!“, „Speed FORGOT …!“, „Jynxzi BLUNDERED …!“. Nicht gemein oder beleidigend formulieren, nur beschreiben, was passiert ist.
 - **Frage am Ende:** passt gut als Meinungs-Frage, z. B. „Dumbest move of the year?“, „Would you have noticed?“.
 - Der Clipper (auto.py) erkennt seit 27.12. auch Wörter wie „accidentally“, „why did I“, „my bad“, „I forgot“ im Gesagten und „fail/dumb/blunder“ im Twitch-Titel und gibt dafür Krass-Punkte.
+
+## Kein #shorts mehr (Levin 27.12.2026: „#shorts, das meine ich“)
+- YouTube-Titel: Satz + höchstens 2 Hashtags (Streamer + Gast/Thema), **kein #shorts**. Beschreibung: ebenfalls ohne #shorts. YouTube erkennt Shorts selbst am Format. Grund: Auswertung von 17.280 Shorts – ohne Hashtags im Titel ca. doppelt so viele Views im Mittel (29.743 vs. 14.247 mit #Shorts), nur beobachtet. Gilt vor allen älteren Regeln, die „#shorts am Ende“ sagen. titel_check.py entfernt #shorts seit 27.12. automatisch.

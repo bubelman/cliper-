@@ -92,12 +92,9 @@ def putze_titel(titel, network):
     kern = _rand_putzen(re.sub(r"\s+", " ", kern))
     kern = kern.replace("...", "…")
     if network == "youtube":
-        if "#shorts" in tags:
-            tags.remove("#shorts")
-            tags.append("#shorts")
-        tags = tags[-MAX_TAGS_TITEL:] if len(tags) > MAX_TAGS_TITEL else tags
-        if "#shorts" not in tags and tags:
-            tags = tags[:MAX_TAGS_TITEL - 1] + ["#shorts"]
+        # 27.12. (Levin: „#shorts, das meine ich“): kein #shorts mehr im Titel. Studie 17.280 Shorts:
+        # ohne Hashtags im Titel ca. doppelt so viele Views im Mittel; YouTube erkennt Shorts selbst.
+        tags = [x for x in tags if x != "#shorts"][:2]
     else:
         tags = []          # Instagram/TikTok: Hashtags gehören in die Beschreibung
     kern_e = (kern + (" " + "".join(emo) if emo else "")).strip()
@@ -112,7 +109,7 @@ def putze_titel(titel, network):
     return neu, warn
 
 
-def putze_text(text):
+def putze_text(text, network=""):
     warn = []
     zeilen = [re.sub(r"[ \t]+", " ", z).strip() for z in (text or "").replace("\r", "").split("\n")]
     zeilen = [_rand_putzen(z) for z in zeilen if z.strip()]
@@ -120,7 +117,7 @@ def putze_text(text):
     for z in zeilen:
         kern, t = _trenne(z)
         for x in t:
-            if x not in tags:
+            if x not in tags and not (network == "youtube" and x == "#shorts"):
                 tags.append(x)
         if kern.strip():
             rest.append(kern.strip())
@@ -141,7 +138,7 @@ def putze(p):
             p["title"] = neu
         warn += w
     if p.get("text"):
-        neu, w = putze_text(p["text"])
+        neu, w = putze_text(p["text"], p.get("network", ""))
         if neu != p["text"]:
             p["text"] = neu
         warn += w
