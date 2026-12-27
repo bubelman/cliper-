@@ -2287,7 +2287,7 @@
   "ende": "Was that goal clean or lucky?",
   "network": "instagram",
   "due": "2026-12-28T13:23:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "coldopen": [
    9.19,
    10.68
@@ -2298,7 +2298,8 @@
    10.68
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-1115/2026-12-23_ishowspeed_02_30s0.mp4",
-  "veredelt": true
+  "veredelt": true,
+  "buffer_id": "6b3158d37b4f623d928d048c"
  },
  {
   "id": "2026-12-23_jynxzi_03_20s0",
@@ -2322,7 +2323,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-2153/2026-12-23_jynxzi_03_20s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b311ac4e1a66c0620c77029"
+  "buffer_id": "6b311ac4e1a66c0620c77029",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@fastclips122121233456/video/7724018650797067553"
  },
  {
   "id": "2026-12-24_jynxzi_17_30s0_yt",
@@ -2402,7 +2405,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261226-1103/2026-12-26_jynxzi_02_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b311ac57b4f623d927334ac"
+  "buffer_id": "6b311ac57b4f623d927334ac",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DhdcxkROqF1/"
  },
  {
   "id": "2026-12-24_jynxzi_16_30s0",
@@ -2459,7 +2464,7 @@
  },
  {
   "id": "2026-12-27_jynxzi_02_18s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261227-1114/2026-12-27_jynxzi_02_18s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261227-1827/2026-12-27_jynxzi_02_18s0.mp4",
   "text": "Jynxzi trash talks his opponent in a chess game on stream, then blunders.\nDumbest blunder of the year?\n#jynxzi #chess #twitchclips #reels",
   "title": "Jynxzi Trash Talks, Then BLUNDERS In Chess! 😭",
   "oben": "Jynxzi thinks this chess game is already won...",
@@ -2467,7 +2472,7 @@
   "ende": "Dumbest blunder of the year?",
   "network": "instagram",
   "due": "2026-12-27T21:23:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "coldopen": [
    16.17,
    18.3
@@ -2475,11 +2480,19 @@
   "schnitt": [
    0.0,
    18.5
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   16.17,
+   18.3
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261227-1114/2026-12-27_jynxzi_02_18s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b3158d465381f754b4fe8be"
  },
  {
   "id": "2026-12-23_jynxzi_03_20s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-2153/2026-12-23_jynxzi_03_20s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261227-1827/2026-12-23_jynxzi_03_20s0.mp4",
   "text": "Jynxzi unboxes the PS5 Pro he ordered for GTA 6 on stream.\nWould you buy a PS5 Pro for GTA 6?\n#jynxzi #ps5 #gta6 #twitchclips #reels",
   "title": "Jynxzi SCREAMS At His New PS5 Pro For GTA 6! 😭",
   "oben": "Why is Jynxzi screaming at a PS5 Pro box?",
@@ -2487,15 +2500,23 @@
   "ende": "Would you buy a PS5 Pro for GTA 6?",
   "network": "instagram",
   "due": "2026-12-28T18:13:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "coldopen": [
    3.3,
    5.2
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   3.3,
+   5.2
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-2153/2026-12-23_jynxzi_03_20s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b3158d5becfa98201939c14"
  },
  {
   "id": "2026-12-26_jynxzi_06_20s0",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261226-1242/2026-12-26_jynxzi_06_20s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261227-1827/2026-12-26_jynxzi_06_20s0.mp4",
   "text": "Jynxzi rates his viewers' Christmas presents on stream and gets an AI picture of himself.\nFunny gift or too far?\n#jynxzi #christmas #twitchclips #streamer",
   "title": "Jynxzi Gets AI Pics Of Himself And LOSES IT! 💀",
   "oben": "Jynxzi rates his viewers' Christmas gifts...",
@@ -2503,10 +2524,18 @@
   "ende": "Funny gift or too far?",
   "network": "tiktok",
   "due": "2026-12-28T17:17:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "coldopen": [
    11.4,
    15.3
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   11.4,
+   15.3
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261226-1242/2026-12-26_jynxzi_06_20s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b3158d6463a1e367880543c"
  }
 ]
