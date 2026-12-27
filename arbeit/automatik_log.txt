@@ -4723,3 +4723,73 @@
 2026-12-27 11:09  Fertig. Claude plant die Clips am Abend ein.
 2026-12-27 11:09  Erst 7 Clips - fülle mit dem nächsten Kanal auf
 2026-12-27 11:09  Lauf fertig: 7 Clips von jynxzi, ishowspeed, kaicenat
+2026-12-27 11:11  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 12)
+2026-12-27 11:11  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-27 11:11  ishowspeed: 5 neue Top-Clips (7d), beste 5 zusammen 1022 Aufrufe
+2026-12-27 11:11  jynxzi: früher abgelehnte Top-Clips übersprungen (gemerkt: 12)
+2026-12-27 11:11  jynxzi: 2 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-27 11:11  jynxzi: 3 neue Top-Clips (7d), beste 5 zusammen 6018 Aufrufe
+2026-12-27 11:11  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 12)
+2026-12-27 11:11  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-27 11:11  kaicenat: 1 neue Top-Clips (7d), beste 5 zusammen 376 Aufrufe
+2026-12-27 11:11    Untertitel unten weggeschnitten (0.84, 50% -> 6%): hikaru blundermura
+2026-12-27 11:11    Top-Clip 1: 5156 Aufrufe, krass 15 – hikaru blundermura
+2026-12-27 11:12    Untertitel unten weggeschnitten (0.84, 38% -> 0%): junko
+2026-12-27 11:13    Top-Clip 2: 550 Aufrufe, krass 62 – junko
+2026-12-27 11:13  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-27 11:13    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-27 11:13    Clip 2: keine Facecam erkannt, Gesicht unten (220 px, Schärfe 56) -> Gesicht als Facecam oben, Spiel unten
+2026-12-27 11:14    2026-12-27_jynxzi_01.mp4: ruhiger Schluss -> endet 2.9 s früher
+2026-12-27 11:14    2026-12-27_jynxzi_01_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 19.8-32.0 s, 0 Pausen raus, 12.2 s
+2026-12-27 11:14    2026-12-27_jynxzi_02.mp4: ruhiger Schluss -> endet 5.9 s früher
+2026-12-27 11:14    2026-12-27_jynxzi_02_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 4.1-24.1 s, 0 Pausen raus, 20.0 s
+2026-12-27 11:14  Beste Clips: 2026-12-27_jynxzi_01_20s0.mp4 (57 P.), 2026-12-27_jynxzi_02_18s0.mp4 (37 P.)
+2026-12-27 11:14  2 Clips fertig. Lade für TikTok hoch ...
+2026-12-27 11:14  Fertig. Claude plant die Clips am Abend ein.
+2026-12-27 11:14  Erst 2 Clips - fülle mit dem nächsten Kanal auf
+2026-12-27 11:15  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 12)
+2026-12-27 11:15  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-27 11:15  ishowspeed: 5 neue Top-Clips (7d), beste 5 zusammen 1024 Aufrufe
+2026-12-27 11:15  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 12)
+2026-12-27 11:15  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-27 11:15  kaicenat: 1 neue Top-Clips (7d), beste 5 zusammen 376 Aufrufe
+2026-12-27 11:15    Untertitel unten weggeschnitten (0.84, 88% -> 0%): street fight
+2026-12-27 11:16    Top-Clip 1: 304 Aufrufe, krass 45 – street fight
+2026-12-27 11:17    Untertitel unten weggeschnitten (0.84, 100% -> 0%): speed finds a spider dog
+2026-12-27 11:19    Top-Clip 2: 201 Aufrufe, krass 15 – speed finds a spider dog
+2026-12-27 11:20    Untertitel unten weggeschnitten (0.84, 100% -> 0%): IShowSpeed Scores Against Dele Alli
+2026-12-27 11:20    Top-Clip 3: 187 Aufrufe, krass 52 – IShowSpeed Scores Against Dele Alli
+2026-12-27 11:21    Untertitel unten weggeschnitten (0.84, 81% -> 0%): speed
+2026-12-27 11:21    Top-Clip 4: 180 Aufrufe, krass 14 – speed
+2026-12-27 11:22    Top-Clip 5: 152 Aufrufe, krass 62 – lu shower
+2026-12-27 11:22  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-27 11:22    Clip 1: Kamera-Stream, Gesicht nur in 50% der Bilder, 5% überbelichtet -> wird aussortiert
+2026-12-27 11:22    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-27 11:23    Clip 3: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-27 11:23    Clip 4: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-27 11:24    Clip 5: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-27 11:25    1 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-27 11:25    2026-12-27_ishowspeed_03.mp4: leiser Anfang -> startet 1.7 s später beim lauten Moment
+2026-12-27 11:25    2026-12-27_ishowspeed_03_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 8.4-30.0 s, 0 Pausen raus, 21.6 s
+2026-12-27 11:26    2026-12-27_ishowspeed_05.mp4: endete mitten im Satz („Close“) -> endet 0.1 s früher nach „bro.“
+2026-12-27 11:26    2026-12-27_ishowspeed_05_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 19.1-36.6 s, 0 Pausen raus, 17.5 s
+2026-12-27 11:26    2026-12-27_ishowspeed_02.mp4: leiser Anfang -> startet 1.6 s später beim lauten Moment
+2026-12-27 11:27    2026-12-27_ishowspeed_02_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 5.3-30.0 s, 0 Pausen raus, 24.7 s
+2026-12-27 11:28    2026-12-27_ishowspeed_04_16s0.mp4: Variante 16s, 0s vor Höhepunkt, Schnitt 4.7-30.0 s, 0 Pausen raus, 24.6 s
+2026-12-27 11:28  Beste Clips: 2026-12-27_ishowspeed_03_20s0.mp4 (57 P.), 2026-12-27_ishowspeed_05_18s0.mp4 (56 P.), 2026-12-27_ishowspeed_02_20s0.mp4 (41 P.), 2026-12-27_ishowspeed_04_16s0.mp4 (36 P.)
+2026-12-27 11:28  4 Clips fertig. Lade für TikTok hoch ...
+2026-12-27 11:28  Fertig. Claude plant die Clips am Abend ein.
+2026-12-27 11:28  Erst 6 Clips - fülle mit dem nächsten Kanal auf
+2026-12-27 11:28  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 12)
+2026-12-27 11:28  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-27 11:28  kaicenat: 1 neue Top-Clips (7d), beste 5 zusammen 381 Aufrufe
+2026-12-27 11:28    Untertitel unten weggeschnitten (0.84, 69% -> 0%): panties
+2026-12-27 11:28    Top-Clip 1: 381 Aufrufe, krass 70 – panties
+2026-12-27 11:28  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-27 11:28    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-27 11:29    2026-12-27_kaicenat_01_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 8.8-23.2 s, 0 Pausen raus, 14.5 s
+2026-12-27 11:29  Beste Clips: 2026-12-27_kaicenat_01_20s0.mp4 (85 P.)
+2026-12-27 11:29  1 Clips fertig. Lade für TikTok hoch ...
+2026-12-27 11:29  Fertig. Claude plant die Clips am Abend ein.
+2026-12-27 11:29  Erst 7 Clips - fülle mit dem nächsten Kanal auf
+2026-12-27 11:29  Lauf fertig: 7 Clips von jynxzi, ishowspeed, kaicenat
