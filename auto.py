@@ -201,9 +201,15 @@ def abgelehnt_merken(eintrag, grund):
 # 24.12. (Levin: „wir müssen mehr so wirklich krasse Sachen einfangen und nicht immer so random Sachen“)
 KRASS_WOERTER = ("no way", "oh my god", "omg", "what the", "wtf", "bro what", "let's go", "lets go", "yo ",
                  "crazy", "insane", "are you serious", "i can't believe", "oh no", "nah", "wait wait",
-                 "what?", "what!", "holy", "stop", "run", "help", "dead", "i'm done", "ain't no way")
+                 "what?", "what!", "holy", "stop", "run", "help", "dead", "i'm done", "ain't no way",
+                 # 27.12. (Levin: „wenn die was Dummes machen, das geht eigentlich immer gut“)
+                 "why did i", "what did i just", "i'm so dumb", "i'm stupid", "my bad", "accidentally",
+                 "oops", "i forgot", "bruh", "i messed up", "i'm trash", "how did i", "that was dumb",
+                 "i broke", "i fell", "i'm an idiot", "i threw", "i blundered")
 KRASS_TITEL = ("insane", "crazy", "wtf", "no way", "omg", "!!", "?!", "😂", "😭", "💀", "🤯", "w ", " l ",
-               "first", "never", "almost", "lost", "won", "broke", "fight", "scam", "caught")
+               "first", "never", "almost", "lost", "won", "broke", "fight", "scam", "caught",
+               "fail", "dumb", "stupid", "bruh", "blunder", "accident", "oops", "forgot", "fell", "throw",
+               "throws", "threw", "idiot", "worst", "mistake", "bad")
 
 
 def krass_punkte(eintrag, hoechste, werte_laut, woerter, nur_krass=False):

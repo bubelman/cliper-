@@ -141,3 +141,11 @@ Schwächer: lange Clips (40–46 s: 85.000–540.000) und ruhige Titel.
 6. **Kurz:** Fast alle Hits 14–21 s. Unsere 15–20-s-Regel passt.
 7. **Schnell und saisonal:** Die Hits waren 1–5 Tage alt und griffen das Thema der Woche auf (Weihnachten, Secret Santa). Frische Clips zum aktuellen Thema bevorzugen.
 8. **Beschreibung:** Titel-Satz + wenige Hashtags (Streamer, Gast, Thema) reicht, so machen es die großen Kanäle auch.
+
+## Dumme Aktionen (Levin 27.12.2026: „wenn die was Dummes machen, das geht eigentlich auch immer gut“)
+- **Eigene Kategorie im Krass-Test:** Der Streamer macht etwas Dummes – Fail, peinlicher Fehler, dumme Entscheidung, etwas aus Versehen kaputt gemacht, offensichtliche Sache nicht gecheckt, Patzer im Spiel (z. B. Dame weggestellt), sich selbst reingelegt. Solche Momente bestehen den Krass-Test und kommen bei der Auswahl nach vorne, wenn die Dummheit in 1–2 Sekunden klar zu sehen ist und eine echte Reaktion folgt (er merkt es, lacht, rastet aus, Chat/Freunde lachen ihn aus).
+- Beispiele aus den Daten: „Jynxzi Blundered His Queen in Chess… and Still Won 😭“, „Kai Cenat Almost Burnt Down His Entire Room! 😭“ (1,7 Mio.).
+- **Cold Open:** bei dummen Aktionen den Moment der Erkenntnis oder die Reaktion vorne zeigen, die Aktion selbst bleibt im Clip.
+- **Titel:** die Dummheit konkret benennen, mit Kraft-Wort: „Kai Cenat ACCIDENTALLY …!“, „Speed FORGOT …!“, „Jynxzi BLUNDERED …!“. Nicht gemein oder beleidigend formulieren, nur beschreiben, was passiert ist.
+- **Frage am Ende:** passt gut als Meinungs-Frage, z. B. „Dumbest move of the year?“, „Would you have noticed?“.
+- Der Clipper (auto.py) erkennt seit 27.12. auch Wörter wie „accidentally“, „why did I“, „my bad“, „I forgot“ im Gesagten und „fail/dumb/blunder“ im Twitch-Titel und gibt dafür Krass-Punkte.
