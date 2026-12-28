@@ -5045,3 +5045,55 @@
 2026-12-28 13:04  kaicenat: 0 neue Stream(s) der letzten 3 Tage für die Tonspur-Suche
 2026-12-28 13:04  ishowspeed: 0 neue Stream(s) der letzten 3 Tage für die Tonspur-Suche
 2026-12-28 13:04  Kein Video hat geklappt – heute keine neuen Clips.
+2026-12-28 14:09  jynxzi: früher abgelehnte Top-Clips übersprungen (gemerkt: 14)
+2026-12-28 14:10  jynxzi: 0 ältere Top-Clips (30 Tage) zum Auffüllen
+2026-12-28 14:10  jynxzi: 1 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-28 14:10  jynxzi: 1 neue Top-Clips (7d), beste 5 zusammen 309 Aufrufe
+2026-12-28 14:10  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 14)
+2026-12-28 14:10  kaicenat: 0 ältere Top-Clips (30 Tage) zum Auffüllen
+2026-12-28 14:10  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-28 14:10  kaicenat: 0 neue Top-Clips (7d), beste 5 zusammen 0 Aufrufe
+2026-12-28 14:10  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 14)
+2026-12-28 14:10  ishowspeed: 4 ältere Top-Clips (30 Tage) zum Auffüllen
+2026-12-28 14:10  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-28 14:10  ishowspeed: 4 neue Top-Clips (7d), beste 5 zusammen 16506 Aufrufe
+2026-12-28 14:10    Untertitel unten weggeschnitten (0.84, 81% -> 0%): god bless americaaa
+2026-12-28 14:12    Top-Clip 1: 5754 Aufrufe, krass 51 – god bless americaaa
+2026-12-28 14:12    Untertitel unten weggeschnitten (0.84, 75% -> 6%): Damn speed
+2026-12-28 14:13    Top-Clip 2: 5532 Aufrufe, krass 72 – Damn speed
+2026-12-28 14:13    Untertitel unten weggeschnitten (0.84, 69% -> 0%): speed
+2026-12-28 14:14    Top-Clip 3: 3153 Aufrufe, krass 41 – speed
+2026-12-28 14:14    Untertitel unten weggeschnitten (0.84, 69% -> 0%): gt6 3
+2026-12-28 14:14    Top-Clip 4: 2067 Aufrufe, krass 0 – gt6 3
+2026-12-28 14:14  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-28 14:14    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-28 14:15    Clip 2: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-28 14:16    Clip 3: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-28 14:16    Clip 4: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-28 14:17    2026-12-28_ishowspeed_05.mp4: leiser Anfang -> startet 0.8 s später beim lauten Moment
+2026-12-28 14:17    2026-12-28_ishowspeed_05_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 20.1-45.0 s, 1 Pausen raus, 24.2 s
+2026-12-28 14:18    2026-12-28_ishowspeed_04.mp4: leiser Anfang -> startet 1.9 s später beim lauten Moment
+2026-12-28 14:18    2026-12-28_ishowspeed_04.mp4: endete mitten im Satz („Thank“) -> endet 1.5 s früher nach „one.“
+2026-12-28 14:18    2026-12-28_ishowspeed_04_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 9.9-27.9 s, 0 Pausen raus, 18.0 s
+2026-12-28 14:19    2026-12-28_ishowspeed_06_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 0.2-30.0 s, 3 Pausen raus, 27.4 s
+2026-12-28 14:19    2026-12-28_ishowspeed_07_16s0.mp4: Variante 16s, 0s vor Höhepunkt, Schnitt 4.7-13.7 s, 0 Pausen raus, 9.1 s
+2026-12-28 14:19    2026-12-28_ishowspeed_07_16s0.mp4: 9.1 s - passt nicht (12-32 s), wird nicht hochgeladen
+2026-12-28 14:19  Beste Clips: 2026-12-28_ishowspeed_05_20s0.mp4 (84 P.), 2026-12-28_ishowspeed_04_18s0.mp4 (76 P.), 2026-12-28_ishowspeed_06_20s0.mp4 (48 P.)
+2026-12-28 14:19  3 Clips fertig. Lade für TikTok hoch ...
+2026-12-28 14:19  Fertig. Claude plant die Clips am Abend ein.
+2026-12-28 14:19  Erst 3 Clips - fülle mit dem nächsten Kanal auf
+2026-12-28 14:19  jynxzi: früher abgelehnte Top-Clips übersprungen (gemerkt: 14)
+2026-12-28 14:19  jynxzi: 0 ältere Top-Clips (30 Tage) zum Auffüllen
+2026-12-28 14:19  jynxzi: 1 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-28 14:19  jynxzi: 1 neue Top-Clips (7d), beste 5 zusammen 313 Aufrufe
+2026-12-28 14:20  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 14)
+2026-12-28 14:20  kaicenat: 0 ältere Top-Clips (30 Tage) zum Auffüllen
+2026-12-28 14:20  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-28 14:20  kaicenat: 0 neue Top-Clips (7d), beste 5 zusammen 0 Aufrufe
+2026-12-28 14:20    Untertitel unten weggeschnitten (0.84, 31% -> 0%): .
+2026-12-28 14:21    Top-Clip 1: 313 Aufrufe, krass 32 – .
+2026-12-28 14:21  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-28 14:22    Clip 1: keine Facecam erkannt, Gesicht unten (248 px, Schärfe 300) -> Gesicht als Facecam oben, Spiel unten
+2026-12-28 14:23    2026-12-28_jynxzi_24.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-28 14:23    2026-12-28_jynxzi_24.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-28 14:23  Kein Clip hat die richtige Länge - heute keine neuen Clips.
