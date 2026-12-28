@@ -244,6 +244,11 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
     for eintrag in liste:
         if len(clips) >= anzahl:
             break
+        if heikel(eintrag.get("titel") or ""):
+            # 28.12. (Levin ja): heikler Twitch-Titel -> gar nicht laden (vorher nur Transkript geprüft)
+            log(f"  Top-Clip übersprungen (heikler Titel): {eintrag['titel'][:50]}")
+            abgelehnt_merken(eintrag, "heikler Titel")
+            continue
         nr = len(clips) + 1
         master = wc.master_pfad(nr)
         if master.exists():
@@ -957,7 +962,9 @@ def knall_start(c, datei, start, ende):
 
 HEIKEL = ("nigga", "nigger", "faggot", "retard", "pussy", "dick", "cock", "porn", "onlyfans",
           "only fans", "blowjob", "titties", "boobs", "horny", "kill yourself", "kys", "rape",
-          "naked", "nudes", "cum ")
+          "naked", "nudes", "cum ",
+          # 28.12. (Levin ja): Prüfer sortierten „panties“ (Kai, 85 P.) u. ä. als anzüglich aus
+          "panties", "sugar mama", "thong", "twerk", "strip club")
 
 
 def heikel(text):
@@ -1009,7 +1016,7 @@ def sauberes_ende(c, quelle, teile):
     return teile
 
 
-def satz_ende(c, quelle, teile):
+def satz_ende(c, quelle, teile, gesamt=None):
     """24.12. (Levin ja): Clip darf nicht mitten im Satz enden. 16 von ca. 51 Clips seit 21.12.
     endeten auf einem Wort ohne Satzende, die Prüfer sortierten sie aus bzw. gaben schlechte Noten.
     Kürzt auf das letzte echte Satzende davor, wenn der lauteste Moment (Reaktion/Pointe) davor
@@ -1034,13 +1041,42 @@ def satz_ende(c, quelle, teile):
             continue
         neues = min(w[1] + 0.35, max(w[1] + 0.1, drin[i + 1][0] - 0.05))
         if neues < laut_t + 1.0:
-            return None                  # Pointe/Reaktion käme erst danach -> nicht kürzen
+            break                        # Pointe/Reaktion käme erst danach -> nicht kürzen
         neu = [(a, min(b, neues)) for a, b in teile if a < neues]
         if sum(b - a for a, b in neu) < 12:
-            return None
+            break
         log(f"  {c['datei']}: endete mitten im Satz („{drin[-1][2]}“) -> endet "
             f"{b_letzt - neues:.1f} s früher nach „{w[2]}“")
         return neu
+    # 28.12. (Levin ja): Kürzen geht nicht -> bis zum nächsten Satzende verlängern
+    # (vorher: aussortieren, 30 Clips in 7 Tagen). Nur innerhalb des Grund-Clips, höchstens 32 s.
+    return satz_verlaengern(c, teile, woerter, drin[-1], fertig, gesamt)
+
+
+SATZ_MAX_SEK = 32.0      # 28.12.: Verlängerung bis zum Satzende höchstens bis 32 s Clip-Länge
+
+
+def satz_verlaengern(c, teile, woerter, letztes, fertig, gesamt):
+    """Verlängert das letzte Stück bis kurz nach dem nächsten Satzende. None, wenn das nicht geht."""
+    davor = sum(b - a for a, b in teile[:-1])
+    a_letzt, b_letzt = teile[-1]
+    rest = [w for w in woerter if w[0] >= letztes[0]]
+    for j, w in enumerate(rest):
+        if not fertig(w):
+            continue
+        naechstes = rest[j + 1][0] if j + 1 < len(rest) else None
+        neues = w[1] + 0.35 if naechstes is None else min(w[1] + 0.35, max(w[1] + 0.1, naechstes - 0.05))
+        if gesamt:
+            if w[1] > gesamt:
+                return None              # Satzende liegt nicht mehr im Grund-Clip
+            neues = min(neues, gesamt)
+        if davor + neues - a_letzt > SATZ_MAX_SEK:
+            return None
+        if neues <= b_letzt:
+            return teile
+        log(f"  {c['datei']}: endete mitten im Satz („{letztes[2]}“) -> endet "
+            f"{neues - b_letzt:.1f} s später nach „{w[2]}“")
+        return teile[:-1] + [(a_letzt, neues)]
     return None
 
 
@@ -1116,7 +1152,7 @@ def teste_varianten(wc):
             teile, dauer = [(start, ende)], ende - start
         # 24.12. (Levin ja): nie mitten im Satz enden - kürzen oder aussortieren
         try:
-            gekuerzt = satz_ende(c, quelle, teile)
+            gekuerzt = satz_ende(c, quelle, teile, gesamt)
         except Exception as fehler:
             log(f"  Satzende-Prüfung übersprungen ({fehler})")
             gekuerzt = teile

@@ -23,6 +23,10 @@ jobs:
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
+        with:
+          # 28.12. (Levin ja): neuesten Stand von main holen, nicht den Stand beim Start.
+          # Vorher machte ein wartender Lauf dieselben Clips noch mal (27.12. 7 Clips doppelt).
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
