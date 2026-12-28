@@ -2299,7 +2299,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-1115/2026-12-23_ishowspeed_02_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b3158d37b4f623d928d048c"
+  "buffer_id": "6b3158d37b4f623d928d048c",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dhffk2BBPOd/"
  },
  {
   "id": "2026-12-23_jynxzi_03_20s0",
@@ -2572,7 +2574,7 @@
  },
  {
   "id": "2026-12-28_ishowspeed_01_20s0_yt",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261228-1056/2026-12-28_ishowspeed_01_20s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261228-1333/2026-12-28_ishowspeed_01_20s0.mp4",
   "text": "IShowSpeed spots someone in a Ghostface mask at the window during his IRL stream.\n#ishowspeed #ghostface",
   "title": "IShowSpeed FINDS Ghostface At The Window! 😭👀 #ishowspeed #ghostface",
   "oben": "Speed spots someone at the window",
@@ -2590,6 +2592,13 @@
   "schnitt": [
    0.0,
    14.0
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   7.75,
+   9.35
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261228-1056/2026-12-28_ishowspeed_01_20s0.mp4",
+  "veredelt": true
  }
 ]
