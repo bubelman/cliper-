@@ -2548,7 +2548,7 @@
   "id": "2026-12-27_jynxzi_02_18s0_yt",
   "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261228-1148/2026-12-27_jynxzi_02_18s0.mp4",
   "text": "Jynxzi trash talks his opponent in a chess game on stream, then blunders right after.\n#jynxzi #chess",
-  "title": "Jynxzi Trash Talks, Then BLUNDERS Instantly! 😭💀 #jynxzi #chess",
+  "title": "Jynxzi Trash Talks, Then BLUNDERS Instantly! 😭💀",
   "oben": "Jynxzi was trash talking mid-game",
   "mitte": "He even called check first",
   "ende": "Rate this blunder 1-10",
@@ -2570,13 +2570,14 @@
    18.25
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261227-1114/2026-12-27_jynxzi_02_18s0.mp4",
-  "veredelt": true
+  "veredelt": true,
+  "title_vorher": "Jynxzi Trash Talks, Then BLUNDERS Instantly! 😭💀 #jynxzi #chess"
  },
  {
   "id": "2026-12-28_ishowspeed_01_20s0_yt",
   "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261228-1333/2026-12-28_ishowspeed_01_20s0.mp4",
   "text": "IShowSpeed spots someone in a Ghostface mask at the window during his IRL stream.\n#ishowspeed #ghostface",
-  "title": "IShowSpeed FINDS Ghostface At The Window! 😭👀 #ishowspeed #ghostface",
+  "title": "IShowSpeed FINDS Ghostface At The Window! 😭👀",
   "oben": "Speed spots someone at the window",
   "mitte": "Nobody knows who is under that mask",
   "ende": "Funny or creepy?",
@@ -2599,6 +2600,63 @@
    9.35
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261228-1056/2026-12-28_ishowspeed_01_20s0.mp4",
-  "veredelt": true
+  "veredelt": true,
+  "title_vorher": "IShowSpeed FINDS Ghostface At The Window! 😭👀 #ishowspeed #ghostface"
+ },
+ {
+  "id": "2026-12-24_jynxzi_16_30s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261224-2057/2026-12-24_jynxzi_16_30s0.mp4",
+  "text": "Jynxzi loses it at his chat for sending fake answers in Krillion on stream.\nWho's to blame, Jynxzi or chat?\n#jynxzi #krillion #twitchclips #reels",
+  "title": "Jynxzi LOSES IT At His Chat In Krillion! 💀",
+  "oben": "Jynxzi's chat keeps ruining his game",
+  "mitte": "He needs real answers from his chat",
+  "ende": "Who's to blame, Jynxzi or chat?",
+  "network": "instagram",
+  "due": "2026-12-28T21:23:00+01:00",
+  "status": "offen",
+  "coldopen": [
+   12.0,
+   15.05
+  ],
+  "schnitt": [
+   0.0,
+   15.1
+  ]
+ },
+ {
+  "id": "2026-12-26_jynxzi_06_20s0_ig",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261226-1242/2026-12-26_jynxzi_06_20s0.mp4",
+  "text": "Jynxzi rates his viewers' Christmas gifts on stream and gets AI pictures of himself.\nFunny gift or too far?\n#jynxzi #christmas #twitchclips #reels",
+  "title": "Jynxzi ROASTS The AI Pics His Chat Sent Him! 💀",
+  "oben": "Jynxzi rates his viewers' Christmas gifts...",
+  "mitte": "Chat sent him AI pics of himself",
+  "ende": "Funny gift or too far?",
+  "network": "instagram",
+  "due": "2026-12-29T18:13:00+01:00",
+  "status": "offen",
+  "coldopen": [
+   11.4,
+   15.3
+  ]
+ },
+ {
+  "id": "2026-12-27_jynxzi_02_18s0",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261227-1114/2026-12-27_jynxzi_02_18s0.mp4",
+  "text": "Jynxzi trash talks his opponent in a chess game on stream, then blunders right after.\nRate this blunder 1-10\n#jynxzi #chess #twitchclips #streamer",
+  "title": "Jynxzi Trash Talks, Then BLUNDERS In Chess! 😭",
+  "oben": "Jynxzi was trash talking mid-game",
+  "mitte": "He even called check first",
+  "ende": "Rate this blunder 1-10",
+  "network": "tiktok",
+  "due": "2026-12-29T17:17:00+01:00",
+  "status": "offen",
+  "coldopen": [
+   16.15,
+   18.25
+  ],
+  "schnitt": [
+   0.0,
+   18.3
+  ]
  }
 ]
