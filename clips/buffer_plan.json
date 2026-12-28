@@ -2518,7 +2518,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261223-2153/2026-12-23_jynxzi_03_20s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b3158d5becfa98201939c14"
+  "buffer_id": "6b3158d5becfa98201939c14",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DhgCHP_hQ9T/"
  },
  {
   "id": "2026-12-26_jynxzi_06_20s0",
@@ -2542,7 +2544,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261226-1242/2026-12-26_jynxzi_06_20s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b3158d6463a1e367880543c"
+  "buffer_id": "6b3158d6463a1e367880543c",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@fastclips122121233456/video/7724389752392142119"
  },
  {
   "id": "2026-12-27_jynxzi_02_18s0_yt",
@@ -2605,7 +2609,7 @@
  },
  {
   "id": "2026-12-24_jynxzi_16_30s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261224-2057/2026-12-24_jynxzi_16_30s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261228-1829/2026-12-24_jynxzi_16_30s0.mp4",
   "text": "Jynxzi loses it at his chat for sending fake answers in Krillion on stream.\nWho's to blame, Jynxzi or chat?\n#jynxzi #krillion #twitchclips #reels",
   "title": "Jynxzi LOSES IT At His Chat In Krillion! 💀",
   "oben": "Jynxzi's chat keeps ruining his game",
@@ -2613,7 +2617,7 @@
   "ende": "Who's to blame, Jynxzi or chat?",
   "network": "instagram",
   "due": "2026-12-28T21:23:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "coldopen": [
    12.0,
    15.05
@@ -2621,11 +2625,19 @@
   "schnitt": [
    0.0,
    15.1
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   12.0,
+   14.2
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261224-2057/2026-12-24_jynxzi_16_30s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b32aab9bea3262700f724eb"
  },
  {
   "id": "2026-12-26_jynxzi_06_20s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261226-1242/2026-12-26_jynxzi_06_20s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261228-1829/2026-12-26_jynxzi_06_20s0.mp4",
   "text": "Jynxzi rates his viewers' Christmas gifts on stream and gets AI pictures of himself.\nFunny gift or too far?\n#jynxzi #christmas #twitchclips #reels",
   "title": "Jynxzi ROASTS The AI Pics His Chat Sent Him! 💀",
   "oben": "Jynxzi rates his viewers' Christmas gifts...",
@@ -2633,15 +2645,23 @@
   "ende": "Funny gift or too far?",
   "network": "instagram",
   "due": "2026-12-29T18:13:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "coldopen": [
    11.4,
    15.3
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   11.4,
+   13.6
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261226-1242/2026-12-26_jynxzi_06_20s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b32aaba308dc3a0c638c39a"
  },
  {
   "id": "2026-12-27_jynxzi_02_18s0",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261227-1114/2026-12-27_jynxzi_02_18s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261228-1829/2026-12-27_jynxzi_02_18s0.mp4",
   "text": "Jynxzi trash talks his opponent in a chess game on stream, then blunders right after.\nRate this blunder 1-10\n#jynxzi #chess #twitchclips #streamer",
   "title": "Jynxzi Trash Talks, Then BLUNDERS In Chess! 😭",
   "oben": "Jynxzi was trash talking mid-game",
@@ -2649,7 +2669,7 @@
   "ende": "Rate this blunder 1-10",
   "network": "tiktok",
   "due": "2026-12-29T17:17:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "coldopen": [
    16.15,
    18.25
@@ -2657,6 +2677,14 @@
   "schnitt": [
    0.0,
    18.3
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   16.15,
+   18.25
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261227-1114/2026-12-27_jynxzi_02_18s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b32aabcfc98c3714244e8ca"
  }
 ]
