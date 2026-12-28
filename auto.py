@@ -39,6 +39,9 @@ VORSCHAU = HIER / "clips" / "vorschau.json"
 # nur wenn es zu wenige gibt, wie bisher aus dem VOD.
 TOPCLIPS = True
 TOPCLIPS_ZEITRAUM = "7d"     # 24hr, 7d, 30d
+ALT_AUFFUELLEN_BIS = 8       # 28.12.: unter so vielen neuen Top-Clips mit 30-Tage-Clips auffüllen (Levin)
+ALT_FAKTOR = 3               # ältere Clips brauchen 3x so viele Aufrufe wie neue (nur die wirklich starken)
+ALT_MAX = 10                 # höchstens so viele ältere Clips pro Kanal und Lauf
 TOPCLIPS_MIN = 1             # 16.12.: kein VOD mehr als Ersatz; 24.12.: Tonspur-Suche in neuen Streams nur, wenn kein Top-Clip mind. 65 Krass-Punkte hat (KRASS_VOD_GRENZE, Levin)
 TOPCLIPS_MAX_SEK = 70        # längere Clips überspringen
 # 17.12.: Speeds Twitch-Clips hatten meist nur 30-185 Aufrufe und waren Werbespots, Reuploads
@@ -1285,7 +1288,17 @@ def main(ausser=(), anzahl=None, vod=False):
                     log(f"{kanal}: früher abgelehnte Top-Clips übersprungen (gemerkt: {len(abgelehnt)})")
                 frisch = [dict(k, frisch=True) for k in frisch if k["views"] >= min_views(kanal)]
                 woche = [k for k in woche if k["views"] >= min_views(kanal)]
-                kandidaten = frisch + woche
+                # 28.12. (Levin: „du kannst auch aus alten Streams Clips nehmen“): reicht die Woche
+                # nicht, kommen die besten noch nicht benutzten Top-Clips der letzten 30 Tage dazu.
+                monat = []
+                if len(frisch) + len(woche) < ALT_AUFFUELLEN_BIS:
+                    schon = gesehen | {k["url"] for k in woche}
+                    monat = [dict(k, alt=True) for k in top_clips(kanal, zeitraum="30d")
+                             if k["url"] not in erledigt and k["url"] not in abgelehnt
+                             and k["url"] not in schon and k["views"] >= min_views(kanal) * ALT_FAKTOR]
+                    monat = monat[:ALT_MAX]
+                    log(f"{kanal}: {len(monat)} ältere Top-Clips (30 Tage) zum Auffüllen")
+                kandidaten = frisch + woche + monat
                 log(f"{kanal}: {len(frisch)} frische Top-Clips (24 h) mit mind. {min_views(kanal)} Aufrufen")
             except Exception as fehler:
                 log(f"{kanal}: Top-Clips nicht abrufbar ({fehler})")
@@ -1338,7 +1351,7 @@ def main(ausser=(), anzahl=None, vod=False):
                     if urls:
                         break
             elif vod:
-                urls = neueste_videos(kanal, 3, max_alter_tage=VOD_MAX_ALTER_TAGE)
+                urls = neueste_videos(kanal, 8, max_alter_tage=VOD_MAX_ALTER_TAGE)   # 28.12.: 3 → 8 Streams ansehen
                 log(f"{kanal}: {len(urls)} neue Stream(s) der letzten {VOD_MAX_ALTER_TAGE} Tage für die Tonspur-Suche")
             else:
                 urls = neueste_videos(kanal)
@@ -1465,7 +1478,7 @@ ZIEL_PRO_LAUF = 15
 KRASS_VOD_GRENZE = 65     # 24.12. (Levin): darunter selbst in der Tonspur neuer Streams suchen
 VOD_ANZAHL = 8            # Clips aus der Tonspur-Suche (ein VOD-Lauf dauert lange)
 VOD_VERSUCHE = 2          # höchstens 2 Streams pro Lauf
-VOD_MAX_ALTER_TAGE = 3    # nur Streams der letzten 3 Tage, nie alte VODs   # 21.12. (Levin: „mehr als ein Streamer pro Lauf, auf jeden Fall“)
+VOD_MAX_ALTER_TAGE = 21   # 28.12. (Levin: „aus alten Streams“): 3 → 21 Tage   # 21.12. (Levin: „mehr als ein Streamer pro Lauf, auf jeden Fall“)
 
 
 def mehrere_kanaele():

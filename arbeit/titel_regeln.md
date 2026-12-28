@@ -177,3 +177,9 @@ Quellen: TeamYouTube 1.10.2026 (Originalität), OverseerOS (2 Shorts/Tag: Median
 
 ## Keine Hashtags im YouTube-Titel (Levin 28.12.2026: „dann mach beides“; gilt vor allen älteren Angaben, auch vor dem Aufgaben-Text)
 YouTube-Titel = nur der Satz mit Emojis, KEINE Hashtags (auch nicht Streamer-Name als Hashtag). Alle Hashtags (Streamer, Gast/Thema, höchstens 5, kein #shorts) stehen in der letzten Zeile der Beschreibung. titel_check.py verschiebt Hashtags aus dem Titel automatisch in die Beschreibung. Grund: Die großen Clip-Kanäle (5–29 Mio. Views) haben fast nie Hashtags im Titel; Studie: Titel ohne Hashtags ca. doppelt so viele Views. Der Streamer-Name steht ja schon ausgeschrieben im Satz.
+
+## Ältere Clips erlaubt (Levin 28.12.2026: „du kannst auch aus alten Streams Clips nehmen“; ersetzt „nur neue Twitch-Top-Clips, nie alte VOD-Clips“)
+Grund: Über die Feiertage gibt es kaum neue Clips (Kai kein Stream seit 3 Tagen, Speed fast nur auf YouTube, bester Krass-Wert heute 48). Jetzt gilt:
+- Gibt es pro Kanal weniger als 8 neue Top-Clips (7 Tage), kommen die besten noch nicht benutzten Top-Clips der letzten 30 Tage dazu (Feld „alt“: true). Sie brauchen 3-mal so viele Twitch-Aufrufe wie neue Clips, damit nur wirklich starke Momente reinkommen.
+- Die Tonspur-Suche (wenn kein Clip mind. 65 Krass-Punkte hat) schaut jetzt in die letzten 8 Streams der letzten 21 Tage statt nur 3 Tage.
+- Für den 12-Uhr-Clip zählt weiter: der krasseste Moment gewinnt, egal wie alt. Ältere Clips sind erlaubt, aber kein Thema, das schon vorbei ist und ohne Vorwissen keinen Sinn mehr ergibt (z. B. „morgen kommt …“). Ein Moment, den FastClips schon gepostet hat, nie doppelt.
