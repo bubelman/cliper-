@@ -2435,7 +2435,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261224-2057/2026-12-24_jynxzi_16_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b311ac6becfa9820179ba4a"
+  "buffer_id": "6b311ac6becfa9820179ba4a",
+  "buffer_status": "sent",
+  "link": "https://www.tiktok.com/@fastclips122121233456/video/7724070187586145575?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
  },
  {
   "id": "2026-12-26_jynxzi_06_20s0_yt",
@@ -2488,7 +2490,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261227-1114/2026-12-27_jynxzi_02_18s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b3158d465381f754b4fe8be"
+  "buffer_id": "6b3158d465381f754b4fe8be",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dhdxt5pBY_6/"
  },
  {
   "id": "2026-12-23_jynxzi_03_20s0_ig",
@@ -2540,7 +2544,7 @@
  },
  {
   "id": "2026-12-27_jynxzi_02_18s0_yt",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261227-1114/2026-12-27_jynxzi_02_18s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261228-1148/2026-12-27_jynxzi_02_18s0.mp4",
   "text": "Jynxzi trash talks his opponent in a chess game on stream, then blunders right after.\n#jynxzi #chess",
   "title": "Jynxzi Trash Talks, Then BLUNDERS Instantly! 😭💀 #jynxzi #chess",
   "oben": "Jynxzi was trash talking mid-game",
@@ -2557,6 +2561,13 @@
   "schnitt": [
    0.0,
    18.3
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   16.15,
+   18.25
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261227-1114/2026-12-27_jynxzi_02_18s0.mp4",
+  "veredelt": true
  }
 ]
