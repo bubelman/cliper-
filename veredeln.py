@@ -124,7 +124,7 @@ def satz_um(datei, spitze, d):
     return None
 
 
-COLD_MAX = 3.5
+COLD_MAX = 2.2   # 28.12.: 3,5 → 2,2 (Kurven aller Shorts: Neustart nach dem Cold Open ist der erste große Abfall; Recherche: Teaser max. ~2 s)
 
 
 def brenne(quelle, ziel, oben, ende, teaser=True, coldopen=None, mitte="", schluessel=""):
@@ -138,7 +138,7 @@ def brenne(quelle, ziel, oben, ende, teaser=True, coldopen=None, mitte="", schlu
         if coldopen and len(coldopen) == 2:
             a, b = max(0.0, float(coldopen[0])), min(d, float(coldopen[1]))
             if 0.8 <= b - a <= 4.5 and a >= 1.5:
-                t_von, t_bis = a, b
+                t_von, t_bis = a, min(b, a + COLD_MAX)   # 28.12.: auch geplante Cold Opens höchstens COLD_MAX
         if t_von is None and spitze is not None and spitze >= 3.5:
             satz = satz_um(quelle, spitze, d)
             if satz and satz[0] >= 2.0:
@@ -153,7 +153,9 @@ def brenne(quelle, ziel, oben, ende, teaser=True, coldopen=None, mitte="", schlu
         filter_ += text_filter(oben, 0, min(OBEN_SEK, d), oben_y, stil)
     # 23.12. (Levin, A): zweiter kurzer Text in der Mitte, der die Geschichte weitererzählt
     if mitte and d > OBEN_SEK + ENDE_SEK + MITTE_SEK + 1.0:
-        m_von = max(OBEN_SEK + 0.8, min(d * 0.45, d - ENDE_SEK - MITTE_SEK - 0.5))
+        # 28.12.: früher bei ~45 %; Kurven aller 13 Shorts fallen am stärksten zwischen 4 und 8 s,
+        # direkt nachdem der obere Text weg ist -> Text in der Mitte schließt jetzt direkt an (4,2 s).
+        m_von = min(OBEN_SEK + 0.2, d - ENDE_SEK - MITTE_SEK - 0.5)
         filter_ += text_filter(mitte, m_von, m_von + MITTE_SEK, MITTE_Y, stil)
     if ende and d > OBEN_SEK + ENDE_SEK:
         filter_ += text_filter(ende, d - ENDE_SEK, d + 1, oben_y, stil)
