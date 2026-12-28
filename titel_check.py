@@ -3,7 +3,7 @@
 Räumt Titel und Beschreibungen in clips/buffer_plan.json auf, bevor sie gepostet werden:
 - falsche Anführungszeichen und Zeichen am Anfang/Ende weg (22.12.: „… #shorts“ mit Anführungszeichen am Ende)
 - doppelte Leerzeichen, Emojis im Titel weg
-- nur saubere Hashtags (Kleinbuchstaben, nur Buchstaben/Zahlen), keine doppelten, höchstens 3 im Titel und 5 in der Beschreibung
+- nur saubere Hashtags (Kleinbuchstaben, nur Buchstaben/Zahlen), keine doppelten, YouTube-Titel ohne Hashtags (28.12.), höchstens 5 in der Beschreibung
 - Schreibfehler-Hashtags wie #shortsyoutube werden zu #shorts
 Was sich nicht automatisch reparieren lässt, wird als Warnung ausgegeben (Kernsatz zu lang usw.).
 
@@ -94,7 +94,9 @@ def putze_titel(titel, network):
     if network == "youtube":
         # 27.12. (Levin: „#shorts, das meine ich“): kein #shorts mehr im Titel. Studie 17.280 Shorts:
         # ohne Hashtags im Titel ca. doppelt so viele Views im Mittel; YouTube erkennt Shorts selbst.
-        tags = [x for x in tags if x != "#shorts"][:2]
+        # 28.12. (Levin: „dann mach beides“): gar keine Hashtags mehr im YouTube-Titel; putze()
+        # verschiebt sie in die Beschreibung. Vorher: [x for x in tags if x != "#shorts"][:2]
+        tags = []
     else:
         tags = []          # Instagram/TikTok: Hashtags gehören in die Beschreibung
     kern_e = (kern + (" " + "".join(emo) if emo else "")).strip()
@@ -131,6 +133,15 @@ def putze_text(text, network=""):
 def putze(p):
     """Eintrag aus buffer_plan.json aufräumen. Gibt eine Liste von Warnungen zurück."""
     warn = []
+    if p.get("title") and p.get("network") == "youtube":
+        # 28.12.: Hashtags aus dem YouTube-Titel in die Beschreibung (letzte Zeile) übernehmen
+        _, t_tags = _trenne(_ohne_emoji(p["title"]).replace("\u00a0", " "))
+        t_tags = [x for x in t_tags if x != "#shorts"]
+        if t_tags:
+            _, d_tags = _trenne((p.get("text") or "").replace("\n", " "))
+            fehlt = [x for x in t_tags if x not in d_tags]
+            if fehlt:
+                p["text"] = ((p.get("text") or "").rstrip() + " " + " ".join(fehlt)).strip()
     if p.get("title"):
         neu, w = putze_titel(p["title"], p.get("network", ""))
         if neu != p["title"]:
