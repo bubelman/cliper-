@@ -1293,7 +1293,7 @@ def main(ausser=(), anzahl=None, vod=False):
                 monat = []
                 if len(frisch) + len(woche) < ALT_AUFFUELLEN_BIS:
                     schon = gesehen | {k["url"] for k in woche}
-                    monat = [dict(k, alt=True) for k in top_clips(kanal, zeitraum="30d")
+                    monat = [dict(k, alt=True) for k in top_clips(kanal, wie_viele=120, zeitraum="30d")   # 28.12.: 40 → 120, die besten 40 waren bei Kai und Jynxzi schon alle benutzt
                              if k["url"] not in erledigt and k["url"] not in abgelehnt
                              and k["url"] not in schon and k["views"] >= min_views(kanal) * ALT_FAKTOR]
                     monat = monat[:ALT_MAX]
