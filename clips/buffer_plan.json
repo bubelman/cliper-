@@ -2537,5 +2537,26 @@
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261226-1242/2026-12-26_jynxzi_06_20s0.mp4",
   "veredelt": true,
   "buffer_id": "6b3158d6463a1e367880543c"
+ },
+ {
+  "id": "2026-12-27_jynxzi_02_18s0_yt",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261227-1114/2026-12-27_jynxzi_02_18s0.mp4",
+  "text": "Jynxzi trash talks his opponent in a chess game on stream, then blunders right after.\n#jynxzi #chess",
+  "title": "Jynxzi Trash Talks, Then BLUNDERS Instantly! 😭💀 #jynxzi #chess",
+  "oben": "Jynxzi was trash talking mid-game",
+  "mitte": "He even called check first",
+  "ende": "Rate this blunder 1-10",
+  "network": "youtube",
+  "due": "2026-12-28T12:00:00+01:00",
+  "status": "manuell",
+  "pruefer_note": 6.4,
+  "coldopen": [
+   16.15,
+   18.25
+  ],
+  "schnitt": [
+   0.0,
+   18.3
+  ]
  }
 ]
