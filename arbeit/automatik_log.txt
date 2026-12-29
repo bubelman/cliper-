@@ -5453,3 +5453,81 @@
 2026-12-29 13:00  16 Clips fertig. Lade für TikTok hoch ...
 2026-12-29 13:01  Fertig. Claude plant die Clips am Abend ein.
 2026-12-29 13:01  Lauf fertig: 20 Clips von jynxzi, ishowspeed, kaicenat (Tonspur)
+2026-12-29 13:02  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 17)
+2026-12-29 13:02  kaicenat: 0 ältere Top-Clips (30 Tage) zum Auffüllen
+2026-12-29 13:02  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-29 13:02  kaicenat: 0 neue Top-Clips (7d), beste 5 zusammen 0 Aufrufe
+2026-12-29 13:02  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 17)
+2026-12-29 13:02  ishowspeed: 0 ältere Top-Clips (30 Tage) zum Auffüllen
+2026-12-29 13:02  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-29 13:02  ishowspeed: 1 neue Top-Clips (7d), beste 5 zusammen 156 Aufrufe
+2026-12-29 13:02  jynxzi: früher abgelehnte Top-Clips übersprungen (gemerkt: 17)
+2026-12-29 13:02  jynxzi: 0 ältere Top-Clips (30 Tage) zum Auffüllen
+2026-12-29 13:02  jynxzi: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-29 13:02  jynxzi: 0 neue Top-Clips (7d), beste 5 zusammen 0 Aufrufe
+2026-12-29 13:03    Untertitel unten weggeschnitten (0.84, 100% -> 0%): Speed sad that Ronaldo retired
+2026-12-29 13:04    Top-Clip 1: 156 Aufrufe, krass 0 – Speed sad that Ronaldo retired
+2026-12-29 13:04  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-29 13:04    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 13:05    2026-12-29_ishowspeed_04_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 9.4-30.0 s, 0 Pausen raus, 20.6 s
+2026-12-29 13:05  Beste Clips: 2026-12-29_ishowspeed_04_20s0.mp4 (50 P.)
+2026-12-29 13:05  1 Clips fertig. Lade für TikTok hoch ...
+2026-12-29 13:06  Fertig. Claude plant die Clips am Abend ein.
+2026-12-29 13:06  Erst 1 Clips - fülle mit dem nächsten Kanal auf
+2026-12-29 13:06  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 17)
+2026-12-29 13:06  kaicenat: 0 ältere Top-Clips (30 Tage) zum Auffüllen
+2026-12-29 13:06  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-29 13:06  kaicenat: 0 neue Top-Clips (7d), beste 5 zusammen 0 Aufrufe
+2026-12-29 13:06  jynxzi: früher abgelehnte Top-Clips übersprungen (gemerkt: 17)
+2026-12-29 13:06  jynxzi: 0 ältere Top-Clips (30 Tage) zum Auffüllen
+2026-12-29 13:06  jynxzi: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-29 13:06  jynxzi: 0 neue Top-Clips (7d), beste 5 zusammen 0 Aufrufe
+2026-12-29 13:06  Keine neuen Top-Clips - kein VOD-Ersatz, Lauf endet
+2026-12-29 13:06  Kein Video hat geklappt – heute keine neuen Clips.
+2026-12-29 13:06  Kein Top-Clip mit mind. 65 Krass-Punkten (bester: 0) - suche selbst in der Tonspur der neuesten Streams
+2026-12-29 13:06  kaicenat: 8 neue Stream(s) der letzten 21 Tage für die Tonspur-Suche
+2026-12-29 13:06  Neues Video: https://www.twitch.tv/videos/2964358650
+2026-12-29 14:53  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-29 14:53    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 14:54    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 14:56    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 14:57    Clip 4: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 14:59    Clip 5: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 15:00    Clip 6: Kamera-Stream, Gesicht nur in 43% der Bilder, 19% überbelichtet -> wird aussortiert
+2026-12-29 15:01    Clip 7: Kamera-Stream, Gesicht nur in 57% der Bilder, 27% überbelichtet -> wird aussortiert
+2026-12-29 15:01    Clip 8: Kamera-Stream, Gesicht nur in 57% der Bilder, 7% überbelichtet -> wird aussortiert
+2026-12-29 15:01    Clip 9: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 15:02    Clip 10: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 15:04    Clip 11: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 15:06    Clip 12: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 15:07    Clip 13: Kamera-Stream, Gesicht nur in 50% der Bilder, 1% überbelichtet -> wird aussortiert
+2026-12-29 15:07    Clip 14: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 15:09    Clip 15: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 15:10    Clip 16: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 15:12    Clip 17: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 15:13    Clip 18: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 15:15    Clip 19: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 15:17    Clip 20: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-29 15:18    9 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-29 15:19    2026-12-29_kaicenat_51.mp4: endete mitten im Satz („this“) -> endet 0.1 s früher nach „town?“
+2026-12-29 15:19    2026-12-29_kaicenat_51_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 1.5-22.1 s, 0 Pausen raus, 20.6 s
+2026-12-29 15:20    2026-12-29_kaicenat_57_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 1.6-19.6 s, 0 Pausen raus, 18.0 s
+2026-12-29 15:22    2026-12-29_kaicenat_56_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 1.9-21.7 s, 0 Pausen raus, 19.8 s
+2026-12-29 15:23    2026-12-29_kaicenat_44.mp4: endete mitten im Satz („K“) -> endet 0.1 s früher nach „chest.“
+2026-12-29 15:23    2026-12-29_kaicenat_44_16s0.mp4: Variante 16s, 0s vor Höhepunkt, Schnitt 3.2-19.9 s, 0 Pausen raus, 16.7 s
+2026-12-29 15:24    2026-12-29_kaicenat_45.mp4: endete mitten im Satz („elbow“) -> endet 2.4 s später nach „baggie.“
+2026-12-29 15:25    2026-12-29_kaicenat_45_20s1.mp4: Variante 20s, 1s vor Höhepunkt, Schnitt 6.4-30.0 s, 0 Pausen raus, 23.6 s
+2026-12-29 15:26    2026-12-29_kaicenat_54_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 2.1-20.8 s, 0 Pausen raus, 18.7 s
+2026-12-29 15:27    2026-12-29_kaicenat_58.mp4: endete mitten im Satz („Yeah,“) -> endet 0.1 s früher nach „you.“
+2026-12-29 15:27    2026-12-29_kaicenat_58_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 4.2-24.5 s, 0 Pausen raus, 20.3 s
+2026-12-29 15:28    2026-12-29_kaicenat_55.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-29 15:29    2026-12-29_kaicenat_50_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 3.2-23.2 s, 0 Pausen raus, 20.0 s
+2026-12-29 15:30    2026-12-29_kaicenat_59.mp4: endete mitten im Satz („look“) -> endet 0.8 s früher nach „it.“
+2026-12-29 15:30    2026-12-29_kaicenat_59_16s0.mp4: Variante 16s, 0s vor Höhepunkt, Schnitt 6.9-20.2 s, 0 Pausen raus, 13.3 s
+2026-12-29 15:31    2026-12-29_kaicenat_60.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-29 15:31    2026-12-29_kaicenat_55.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-29 15:31    2026-12-29_kaicenat_60.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-29 15:31  Beste Clips: 2026-12-29_kaicenat_51_20s0.mp4 (100 P.), 2026-12-29_kaicenat_57_18s0.mp4 (92 P.), 2026-12-29_kaicenat_56_20s0.mp4 (87 P.), 2026-12-29_kaicenat_44_16s0.mp4 (86 P.), 2026-12-29_kaicenat_45_20s1.mp4 (82 P.), 2026-12-29_kaicenat_54_18s0.mp4 (78 P.), 2026-12-29_kaicenat_58_20s0.mp4 (76 P.), 2026-12-29_kaicenat_50_20s0.mp4 (73 P.), 2026-12-29_kaicenat_59_16s0.mp4 (72 P.)
+2026-12-29 15:31  9 Clips fertig. Lade für TikTok hoch ...
+2026-12-29 15:32  Fertig. Claude plant die Clips am Abend ein.
+2026-12-29 15:32  Lauf fertig: 10 Clips von ishowspeed, kaicenat (Tonspur)
