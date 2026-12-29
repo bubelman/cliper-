@@ -2633,7 +2633,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261224-2057/2026-12-24_jynxzi_16_30s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b32aab9bea3262700f724eb"
+  "buffer_id": "6b32aab9bea3262700f724eb",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DhgWgnyTozE/"
  },
  {
   "id": "2026-12-26_jynxzi_06_20s0_ig",
@@ -2689,7 +2691,7 @@
  },
  {
   "id": "2026-12-28_ishowspeed_13_20s0_yt",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261228-2359/2026-12-28_ishowspeed_13_20s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261229-1153/2026-12-28_ishowspeed_13_20s0.mp4",
   "text": "IShowSpeed reacts when Niko Bellic from GTA IV shows up in a GTA 6 cutscene.\n#ishowspeed #gta6 #nikobellic",
   "title": "IShowSpeed SPOTS Niko Bellic in GTA 6! 😭🔥",
   "oben": "Wait… who just showed up in GTA 6?",
@@ -2706,6 +2708,13 @@
   "schnitt": [
    5.7,
    24.4
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   17.15,
+   18.55
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261228-2359/2026-12-28_ishowspeed_13_20s0.mp4",
+  "veredelt": true
  }
 ]
