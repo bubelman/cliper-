@@ -2659,7 +2659,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261226-1242/2026-12-26_jynxzi_06_20s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b32aaba308dc3a0c638c39a"
+  "buffer_id": "6b32aaba308dc3a0c638c39a",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DhinCXeBVx9/"
  },
  {
   "id": "2026-12-27_jynxzi_02_18s0",
@@ -2750,7 +2752,7 @@
  },
  {
   "id": "2026-12-29_kaicenat_67_20s0",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261229-1553/2026-12-29_kaicenat_67_20s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261229-1828/2026-12-29_kaicenat_67_20s0.mp4",
   "text": "Kai Cenat finally beats Malenia in Elden Ring on stream after more than 431 deaths.\nWas 431 deaths worth it?\n#kaicenat #eldenring #malenia #twitchclips #streamer",
   "title": "Kai Cenat FINALLY Beats Malenia After 431 Deaths! 😭🔥",
   "oben": "431 deaths on this one boss... this is the try",
@@ -2758,15 +2760,23 @@
   "ende": "Was 431 deaths worth it?",
   "network": "tiktok",
   "due": "2026-12-29T20:37:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "coldopen": [
    4.6,
    6.2
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   4.6,
+   6.2
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261229-1553/2026-12-29_kaicenat_67_20s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b33fcc3816c717eb73ebd2f"
  },
  {
   "id": "2026-12-29_ishowspeed_09_18s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261229-1626/2026-12-29_ishowspeed_09_18s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261229-1828/2026-12-29_ishowspeed_09_18s0.mp4",
   "text": "IShowSpeed gets banned from a Houston mall on stream after his fans showed up.\nWas banning him fair?\n#ishowspeed #houston #twitchclips #reels",
   "title": "IShowSpeed Gets BANNED From A Houston Mall! 😭",
   "oben": "Speed showed up at a Houston mall...",
@@ -2774,7 +2784,7 @@
   "ende": "Was banning him fair?",
   "network": "instagram",
   "due": "2026-12-29T21:23:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "coldopen": [
    13.35,
    15.6
@@ -2782,11 +2792,19 @@
   "schnitt": [
    5.0,
    24.4
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   8.35,
+   10.55
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261229-1626/2026-12-29_ishowspeed_09_18s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b33fcc3929979eff7616db0"
  },
  {
   "id": "2026-12-29_kaicenat_67_20s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261229-1553/2026-12-29_kaicenat_67_20s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261229-1828/2026-12-29_kaicenat_67_20s0.mp4",
   "text": "Kai Cenat finally beats Malenia in Elden Ring on stream after more than 431 deaths.\nWas 431 deaths worth it?\n#kaicenat #eldenring #malenia #twitchclips #reels",
   "title": "Kai Cenat FINALLY Beats Malenia After 431 Deaths! 😭🔥",
   "oben": "431 deaths on this one boss... this is the try",
@@ -2794,15 +2812,23 @@
   "ende": "Was 431 deaths worth it?",
   "network": "instagram",
   "due": "2026-12-30T18:13:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "coldopen": [
    4.6,
    6.2
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   4.6,
+   6.2
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261229-1553/2026-12-29_kaicenat_67_20s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b33fcc4929979eff7616de6"
  },
  {
   "id": "2026-12-29_ishowspeed_09_18s0",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261229-1626/2026-12-29_ishowspeed_09_18s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261229-1828/2026-12-29_ishowspeed_09_18s0.mp4",
   "text": "IShowSpeed gets banned from a Houston mall on stream after his fans showed up.\nWas banning him fair?\n#ishowspeed #houston #twitchclips #streamer",
   "title": "IShowSpeed Gets BANNED From A Houston Mall! 😭",
   "oben": "Speed showed up at a Houston mall...",
@@ -2810,7 +2836,7 @@
   "ende": "Was banning him fair?",
   "network": "tiktok",
   "due": "2026-12-30T17:17:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "coldopen": [
    13.35,
    15.6
@@ -2818,11 +2844,19 @@
   "schnitt": [
    5.0,
    24.4
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   8.35,
+   10.55
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261229-1626/2026-12-29_ishowspeed_09_18s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b33fcc58c7ad6599fe3fa71"
  },
  {
   "id": "2026-12-29_ishowspeed_06_20s0",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261229-1626/2026-12-29_ishowspeed_06_20s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261229-1828/2026-12-29_ishowspeed_06_20s0.mp4",
   "text": "IShowSpeed gets jump scared by a waiter serving Turkish coffee on stream.\nRate this waiter 1-10\n#ishowspeed #turkey #twitchclips #streamer",
   "title": "IShowSpeed Gets JUMP SCARED By A Turkish Waiter! 😭",
   "oben": "Speed just wanted a Turkish coffee...",
@@ -2830,7 +2864,7 @@
   "ende": "Rate this waiter 1-10",
   "network": "tiktok",
   "due": "2026-12-30T20:37:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "coldopen": [
    19.1,
    21.0
@@ -2838,6 +2872,14 @@
   "schnitt": [
    2.0,
    21.9
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   17.1,
+   19.0
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261229-1626/2026-12-29_ishowspeed_06_20s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b33fcc6816c717eb73ebf5f"
  }
 ]
