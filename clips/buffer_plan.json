@@ -2686,5 +2686,26 @@
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261227-1114/2026-12-27_jynxzi_02_18s0.mp4",
   "veredelt": true,
   "buffer_id": "6b32aabcfc98c3714244e8ca"
+ },
+ {
+  "id": "2026-12-28_ishowspeed_13_20s0_yt",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261228-2359/2026-12-28_ishowspeed_13_20s0.mp4",
+  "text": "IShowSpeed reacts when Niko Bellic from GTA IV shows up in a GTA 6 cutscene.\n#ishowspeed #gta6 #nikobellic",
+  "title": "IShowSpeed SPOTS Niko Bellic in GTA 6! 😭🔥",
+  "oben": "Wait… who just showed up in GTA 6?",
+  "mitte": "Now he is tied up with the cartels",
+  "ende": "Real Niko or a lookalike?",
+  "network": "youtube",
+  "due": "2026-12-29T12:00:00+01:00",
+  "status": "manuell",
+  "pruefer_note": 6.5,
+  "coldopen": [
+   3.9,
+   5.7
+  ],
+  "schnitt": [
+   5.7,
+   24.4
+  ]
  }
 ]
