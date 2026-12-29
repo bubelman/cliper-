@@ -41,7 +41,8 @@ TOPCLIPS = True
 TOPCLIPS_ZEITRAUM = "7d"     # 24hr, 7d, 30d
 ALT_AUFFUELLEN_BIS = 8       # 28.12.: unter so vielen neuen Top-Clips mit 30-Tage-Clips auffüllen (Levin)
 ALT_FAKTOR = 3               # ältere Clips brauchen 3x so viele Aufrufe wie neue (nur die wirklich starken)
-ALT_MAX = 10                 # höchstens so viele ältere Clips pro Kanal und Lauf
+ALT_MAX = 10                 # höchstens so viele ältere Clips pro Kanal, Zeitraum und Lauf
+ALT_ZEITRAEUME = ["30d", "all"]   # 29.12. (Levin: „dann nimm alte Streams“): immer dazu, auch Allzeit-Top-Clips
 TOPCLIPS_MIN = 1             # 16.12.: kein VOD mehr als Ersatz; 24.12.: Tonspur-Suche in neuen Streams nur, wenn kein Top-Clip mind. 65 Krass-Punkte hat (KRASS_VOD_GRENZE, Levin)
 TOPCLIPS_MAX_SEK = 70        # längere Clips überspringen
 # 17.12.: Speeds Twitch-Clips hatten meist nur 30-185 Aufrufe und waren Werbespots, Reuploads
@@ -1290,15 +1291,27 @@ def main(ausser=(), anzahl=None, vod=False):
                 woche = [k for k in woche if k["views"] >= min_views(kanal)]
                 # 28.12. (Levin: „du kannst auch aus alten Streams Clips nehmen“): reicht die Woche
                 # nicht, kommen die besten noch nicht benutzten Top-Clips der letzten 30 Tage dazu.
+                # 29.12. (Levin: „dann nimm alte Streams“): ältere Top-Clips kommen IMMER dazu, nicht
+                # nur zum Auffüllen, und zusätzlich die meistgesehenen Clips aller Zeiten (range=all).
+                # Vorher nur 30 Tage und nur bei weniger als 8 neuen Clips; die neuen hatten über die
+                # Feiertage nur 700-2.700 Aufrufe und keiner kam über Prüfer-Note 6,5.
                 monat = []
-                if len(frisch) + len(woche) < ALT_AUFFUELLEN_BIS:
-                    schon = gesehen | {k["url"] for k in woche}
-                    monat = [dict(k, alt=True) for k in top_clips(kanal, wie_viele=120, zeitraum="30d")   # 28.12.: 40 → 120, die besten 40 waren bei Kai und Jynxzi schon alle benutzt
-                             if k["url"] not in erledigt and k["url"] not in abgelehnt
-                             and k["url"] not in schon and k["views"] >= min_views(kanal) * ALT_FAKTOR]
-                    monat = monat[:ALT_MAX]
-                    log(f"{kanal}: {len(monat)} ältere Top-Clips (30 Tage) zum Auffüllen")
-                kandidaten = frisch + woche + monat
+                schon = gesehen | {k["url"] for k in woche}
+                for bereich in ALT_ZEITRAEUME:
+                    try:
+                        liste_alt = top_clips(kanal, wie_viele=120, zeitraum=bereich)   # 28.12.: 40 → 120
+                    except Exception as fehler:
+                        log(f"{kanal}: ältere Top-Clips ({bereich}) nicht abrufbar ({fehler})")
+                        continue
+                    neu_alt = [dict(k, alt=True) for k in liste_alt
+                               if k["url"] not in erledigt and k["url"] not in abgelehnt
+                               and k["url"] not in schon and k["views"] >= min_views(kanal) * ALT_FAKTOR]
+                    neu_alt = neu_alt[:ALT_MAX]
+                    schon |= {k["url"] for k in neu_alt}
+                    monat += neu_alt
+                    log(f"{kanal}: {len(neu_alt)} ältere Top-Clips ({bereich}) dazu")
+                # stärkste zuerst: frische (24 h) bleiben vorne, danach Woche und alte nach Aufrufen
+                kandidaten = frisch + sorted(woche + monat, key=lambda k: k["views"], reverse=True)
                 log(f"{kanal}: {len(frisch)} frische Top-Clips (24 h) mit mind. {min_views(kanal)} Aufrufen")
             except Exception as fehler:
                 log(f"{kanal}: Top-Clips nicht abrufbar ({fehler})")

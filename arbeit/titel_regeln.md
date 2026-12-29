@@ -183,3 +183,9 @@ Grund: Über die Feiertage gibt es kaum neue Clips (Kai kein Stream seit 3 Tagen
 - Gibt es pro Kanal weniger als 8 neue Top-Clips (7 Tage), kommen die besten noch nicht benutzten Top-Clips der letzten 30 Tage dazu (Feld „alt“: true). Sie brauchen 3-mal so viele Twitch-Aufrufe wie neue Clips, damit nur wirklich starke Momente reinkommen.
 - Die Tonspur-Suche (wenn kein Clip mind. 65 Krass-Punkte hat) schaut jetzt in die letzten 8 Streams der letzten 21 Tage statt nur 3 Tage.
 - Für den 12-Uhr-Clip zählt weiter: der krasseste Moment gewinnt, egal wie alt. Ältere Clips sind erlaubt, aber kein Thema, das schon vorbei ist und ohne Vorwissen keinen Sinn mehr ergibt (z. B. „morgen kommt …“). Ein Moment, den FastClips schon gepostet hat, nie doppelt.
+
+## Alte Streams immer mitnehmen (Levin 29.12.2026: „dann nimm alte Streams“; gilt vor „Ältere Clips erlaubt“ vom 28.12.)
+Grund: Die neuen Clips über die Feiertage hatten nur 700–2.700 Twitch-Aufrufe; am 29.12. kam kein Clip über Prüfer-Note 6,5.
+- Der Clipper (auto.py) nimmt jetzt bei JEDEM Lauf zusätzlich die besten noch nicht benutzten Top-Clips der letzten 30 Tage UND die meistgesehenen Clips aller Zeiten (Twitch „all“), je höchstens 10 pro Kanal, mit mindestens 3-mal so vielen Aufrufen wie neue Clips (Feld „alt“: true). Vorher nur 30 Tage und nur, wenn es weniger als 8 neue Clips gab.
+- Reihenfolge: frische Clips (24 h) zuerst, danach alle anderen nach Twitch-Aufrufen.
+- Für den 12-Uhr-Clip zählen alte Clips genauso wie neue; „zeit jünger als 5 Tage“ im Aufgaben-Text gilt nur für den Zeitpunkt, an dem der Clip geschnitten wurde, nicht für das Alter des Streams. Weiter verboten: ein Moment, den FastClips schon gepostet hat, und Themen, die ohne Vorwissen keinen Sinn mehr ergeben.
