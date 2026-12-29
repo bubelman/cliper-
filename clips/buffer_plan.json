@@ -2687,7 +2687,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261227-1114/2026-12-27_jynxzi_02_18s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b32aabcfc98c3714244e8ca"
+  "buffer_id": "6b32aabcfc98c3714244e8ca",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@fastclips122121233456/video/7724760794948324647"
  },
  {
   "id": "2026-12-28_ishowspeed_13_20s0_yt",
@@ -2719,7 +2721,7 @@
  },
  {
   "id": "2026-12-28_jynxzi_28_20s0_yt",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261228-2338/2026-12-28_jynxzi_28_20s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261229-1620/2026-12-28_jynxzi_28_20s0.mp4",
   "text": "Jynxzi and his friends celebrate at the casino when the roulette ball lands on black.\n#jynxzi #casino #roulette",
   "title": "Jynxzi SCREAMS When the Roulette Ball Lands on Black! 😭🔥",
   "oben": "Black or red… he needs black",
@@ -2737,6 +2739,13 @@
   "schnitt": [
    0.0,
    22.6
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   21.0,
+   22.6
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261228-2338/2026-12-28_jynxzi_28_20s0.mp4",
+  "veredelt": true
  }
 ]
