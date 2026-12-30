@@ -5978,3 +5978,219 @@
 2026-12-29 23:12  Fertig. Claude plant die Clips am Abend ein.
 2026-12-29 23:12  Erst 12 Clips - fülle mit dem nächsten Kanal auf
 2026-12-29 23:12  Lauf fertig: 12 Clips von kaicenat, jynxzi, ishowspeed
+2026-12-30 10:51  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 30)
+2026-12-30 10:51  ishowspeed: 0 ältere Top-Clips (30d) dazu
+2026-12-30 10:51  ishowspeed: 10 ältere Top-Clips (all) dazu
+2026-12-30 10:51  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-30 10:51  ishowspeed: 14 neue Top-Clips (7d), beste 5 zusammen 334574 Aufrufe
+2026-12-30 10:51  jynxzi: früher abgelehnte Top-Clips übersprungen (gemerkt: 30)
+2026-12-30 10:51  jynxzi: 0 ältere Top-Clips (30d) dazu
+2026-12-30 10:51  jynxzi: 10 ältere Top-Clips (all) dazu
+2026-12-30 10:51  jynxzi: 3 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-30 10:51  jynxzi: 14 neue Top-Clips (7d), beste 5 zusammen 389153 Aufrufe
+2026-12-30 10:51  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 30)
+2026-12-30 10:51  kaicenat: 0 ältere Top-Clips (30d) dazu
+2026-12-30 10:51  kaicenat: 10 ältere Top-Clips (all) dazu
+2026-12-30 10:51  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-30 10:51  kaicenat: 16 neue Top-Clips (7d), beste 5 zusammen 1737638 Aufrufe
+2026-12-30 10:51    Top-Clip 1: 370897 Aufrufe, krass 16 – NICKI MINAJ
+2026-12-30 10:52    Top-Clip 2: 357082 Aufrufe, krass 78 – LMAO W PRANK
+2026-12-30 10:52    Untertitel unten weggeschnitten (0.84, 100% -> 0%): D:
+2026-12-30 10:53    Top-Clip 3: 346701 Aufrufe, krass 55 – D:
+2026-12-30 10:56    Top-Clip 4: 344486 Aufrufe, krass 55 – Kai gets shot with a paintball gun
+2026-12-30 10:56    Top-Clip 5: 318472 Aufrufe, krass 55 – mss
+2026-12-30 10:57    Top-Clip 6: 307909 Aufrufe, krass 37 – wutt
+2026-12-30 10:59    Top-Clip 7: 304266 Aufrufe, krass 15 – jesus
+2026-12-30 10:59    Top-Clip übersprungen (nur 11 s): KAi meets a fan. 
+2026-12-30 10:59    Top-Clip 8: 297749 Aufrufe, krass 40 – Kai has banned streamer on stream
+2026-12-30 11:00    Top-Clip 9: 284587 Aufrufe, krass 8 – Boyz Night
+2026-12-30 11:00  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-30 11:00    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-30 11:01    Clip 2: kein Gesicht -> wird aussortiert
+2026-12-30 11:02    Clip 3: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 11:02    Clip 4: kein Gesicht -> wird aussortiert
+2026-12-30 11:02    Gesicht bei 0.43/0.46 liegt mitten im Bild -> keine Facecam
+2026-12-30 11:02    Clip 5: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 11:03    3 feste Gesichter -> Kamera-Szene, keine Facecam
+2026-12-30 11:04    Clip 6: Sprecher-Wechsel bei 34s, 39s, 47s
+2026-12-30 11:04    Clip 6: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-30 11:05    Clip 7: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2026-12-30 11:06    Clip 8: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-30 11:07    Clip 9: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 11:08    3 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-30 11:08    2026-12-30_kaicenat_03_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 7.5-31.0 s, 4 Pausen raus, 12.1 s
+2026-12-30 11:09    2026-12-30_kaicenat_05.mp4: endete mitten im Satz („mean,“) -> endet 0.2 s früher nach „know.“
+2026-12-30 11:09    2026-12-30_kaicenat_05_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 12.2-40.3 s, 6 Pausen raus, 18.0 s
+2026-12-30 11:09    2026-12-30_kaicenat_06.mp4: leiser Anfang -> startet 0.5 s später beim lauten Moment
+2026-12-30 11:10    2026-12-30_kaicenat_06_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 40.2-59.4 s, 1 Pausen raus, 18.5 s
+2026-12-30 11:10    2026-12-30_kaicenat_08.mp4: endete mitten im Satz („I“) -> endet 0.1 s früher nach „aware.“
+2026-12-30 11:11    2026-12-30_kaicenat_08_16s0.mp4: Variante 16s, 0s vor Höhepunkt, Schnitt 20.1-35.7 s, 3 Pausen raus, 13.9 s
+2026-12-30 11:11    2026-12-30_kaicenat_07_20s1.mp4: Variante 20s, 1s vor Höhepunkt, Schnitt 4.3-26.0 s, 0 Pausen raus, 21.7 s
+2026-12-30 11:12    2026-12-30_kaicenat_01_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 42.4-57.5 s, 0 Pausen raus, 15.1 s
+2026-12-30 11:12  Beste Clips: 2026-12-30_kaicenat_03_20s0.mp4 (74 P.), 2026-12-30_kaicenat_05_18s0.mp4 (70 P.), 2026-12-30_kaicenat_06_20s0.mp4 (60 P.), 2026-12-30_kaicenat_08_16s0.mp4 (60 P.), 2026-12-30_kaicenat_07_20s1.mp4 (48 P.), 2026-12-30_kaicenat_01_18s0.mp4 (58 P.)
+2026-12-30 11:12  6 Clips fertig. Lade für TikTok hoch ...
+2026-12-30 11:13  Fertig. Claude plant die Clips am Abend ein.
+2026-12-30 11:13  Erst 6 Clips - fülle mit dem nächsten Kanal auf
+2026-12-30 11:13  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 31)
+2026-12-30 11:13  ishowspeed: 0 ältere Top-Clips (30d) dazu
+2026-12-30 11:13  ishowspeed: 10 ältere Top-Clips (all) dazu
+2026-12-30 11:13  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-30 11:13  ishowspeed: 14 neue Top-Clips (7d), beste 5 zusammen 334574 Aufrufe
+2026-12-30 11:13  jynxzi: früher abgelehnte Top-Clips übersprungen (gemerkt: 31)
+2026-12-30 11:13  jynxzi: 0 ältere Top-Clips (30d) dazu
+2026-12-30 11:13  jynxzi: 10 ältere Top-Clips (all) dazu
+2026-12-30 11:13  jynxzi: 3 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2026-12-30 11:13  jynxzi: 14 neue Top-Clips (7d), beste 5 zusammen 389214 Aufrufe
+2026-12-30 11:13    Untertitel unten weggeschnitten (0.84, 44% -> 0%): Penis acid
+2026-12-30 11:13    Top-Clip 1: 2080 Aufrufe, krass 19 – Penis acid
+2026-12-30 11:14    Untertitel unten weggeschnitten (0.84, 44% -> 0%): check on ron
+2026-12-30 11:14    Top-Clip 2: 726 Aufrufe, krass 58 – check on ron
+2026-12-30 11:14    Top-Clip 3: 365 Aufrufe, krass 0 – title
+2026-12-30 11:14    Top-Clip übersprungen (nur 5 s): nude
+2026-12-30 11:15    Untertitel unten weggeschnitten (0.84, 62% -> 19%): quote of the day
+2026-12-30 11:16    Top-Clip 4: 192161 Aufrufe, krass 25 – quote of the day
+2026-12-30 11:16    Top-Clip 5: 187009 Aufrufe, krass 55 – Jynxzi get sh!t on by charlieworley and right hook the face 
+2026-12-30 11:17    Untertitel unten weggeschnitten (0.74, 31% -> 0%): junko grenade slam on charles 
+2026-12-30 11:18    Top-Clip 6: 167998 Aufrufe, krass 28 – junko grenade slam on charles 
+2026-12-30 11:19    Untertitel unten weggeschnitten (0.74, 69% -> 6%): "you can spit on me"
+2026-12-30 11:20    Top-Clip 7: 161977 Aufrufe, krass 52 – "you can spit on me"
+2026-12-30 11:20    Top-Clip übersprungen (nur 5 s): Garron is crazy-meaty
+2026-12-30 11:20    Top-Clip 8: 140911 Aufrufe, krass 38 – toes
+2026-12-30 11:20    Top-Clip 9: 136048 Aufrufe, krass 49 – case food package 
+2026-12-30 11:20  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-30 11:21    Clip 1: keine Facecam erkannt, Gesicht unten (265 px, Schärfe 238) -> Gesicht als Facecam oben, Spiel unten
+2026-12-30 11:21    Clip 2: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 11:22    Clip 3: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 11:22    Clip 4: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 11:23    Clip 5: keine Facecam erkannt, Gesicht unten (188 px, Schärfe 64) -> Gesicht als Facecam oben, Spiel unten
+2026-12-30 11:23    Clip 6: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 11:24    Clip 7: keine Facecam erkannt, Gesicht unten (272 px, Schärfe 149) -> Gesicht als Facecam oben, Spiel unten
+2026-12-30 11:25    Clip 8: Sprecher-Wechsel bei 16s, 18s
+2026-12-30 11:25    Clip 8: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-30 11:26    Gesicht bei 0.59/0.47 liegt mitten im Bild -> keine Facecam
+2026-12-30 11:26    Clip 9: Sprecher-Wechsel bei 6s, 9s, 20s
+2026-12-30 11:26    Clip 9: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-30 11:27    1 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-30 11:27    2026-12-30_jynxzi_05.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-30 11:27    2026-12-30_jynxzi_06.mp4: leiser Anfang -> startet 1.0 s später beim lauten Moment
+2026-12-30 11:28    2026-12-30_jynxzi_06_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 12.3-26.0 s, 0 Pausen raus, 13.7 s
+2026-12-30 11:29    2026-12-30_jynxzi_07.mp4: endete mitten im Satz („Thank“) -> endet 0.1 s früher nach „me.“
+2026-12-30 11:29    2026-12-30_jynxzi_07_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 0.7-21.1 s, 1 Pausen raus, 19.9 s
+2026-12-30 11:29    2026-12-30_jynxzi_08.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-30 11:30    2026-12-30_jynxzi_09.mp4: endete mitten im Satz („like“) -> endet 6.3 s später nach „suck.“
+2026-12-30 11:30    2026-12-30_jynxzi_09_20s1.mp4: Variante 20s, 1s vor Höhepunkt, Schnitt 7.6-34.3 s, 4 Pausen raus, 21.9 s
+2026-12-30 11:31    2026-12-30_jynxzi_01_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 3.0-18.4 s, 0 Pausen raus, 15.4 s
+2026-12-30 11:31    2026-12-30_jynxzi_02.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-30 11:31    2026-12-30_jynxzi_03.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-30 11:31    2026-12-30_jynxzi_05.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-30 11:31    2026-12-30_jynxzi_08.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-30 11:31    2026-12-30_jynxzi_02.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-30 11:31    2026-12-30_jynxzi_03.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-30 11:31  Beste Clips: 2026-12-30_jynxzi_06_18s0.mp4 (4053 P.), 2026-12-30_jynxzi_07_20s0.mp4 (3920 P.), 2026-12-30_jynxzi_09_20s1.mp4 (3295 P.), 2026-12-30_jynxzi_01_18s0.mp4 (59 P.)
+2026-12-30 11:31  4 Clips fertig. Lade für TikTok hoch ...
+2026-12-30 11:31  Fertig. Claude plant die Clips am Abend ein.
+2026-12-30 11:31  Erst 10 Clips - fülle mit dem nächsten Kanal auf
+2026-12-30 11:31  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 33)
+2026-12-30 11:31  ishowspeed: 0 ältere Top-Clips (30d) dazu
+2026-12-30 11:31  ishowspeed: 10 ältere Top-Clips (all) dazu
+2026-12-30 11:31  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2026-12-30 11:31  ishowspeed: 14 neue Top-Clips (7d), beste 5 zusammen 334576 Aufrufe
+2026-12-30 11:32    Untertitel unten weggeschnitten (0.84, 100% -> 0%): what the hell was that speed HUH
+2026-12-30 11:32    Top-Clip 1: 70746 Aufrufe, krass 40 – what the hell was that speed HUH
+2026-12-30 11:32    Top-Clip 2: 70675 Aufrufe, krass 40 – tv channels
+2026-12-30 11:33    Untertitel unten weggeschnitten (0.84, 100% -> 0%): Speed Meet The Tallest Person in Africa
+2026-12-30 11:34    Top-Clip 3: 66994 Aufrufe, krass 39 – Speed Meet The Tallest Person in Africa
+2026-12-30 11:36    Top-Clip 4: 64283 Aufrufe, krass 37 – Ishowspeed excited over shower scene
+2026-12-30 11:37    Untertitel unten weggeschnitten (0.84, 100% -> 0%): unbanned !!!! ft cuffem 
+2026-12-30 11:37    Top-Clip 5: 61878 Aufrufe, krass 71 – unbanned !!!! ft cuffem 
+2026-12-30 11:37  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-30 11:37    Gesicht bei 0.56/0.04 bewegt sich nicht (0.4) -> kein echtes Gesicht
+2026-12-30 11:37    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 11:38    Clip 2: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 11:38    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-30 11:39    Clip 4: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 11:40    Clip 5: Sprecher-Wechsel bei 6s, 8s, 12s, 17s, 21s, 24s
+2026-12-30 11:40    Clip 5: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-30 11:41    1 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-30 11:41    2026-12-30_ishowspeed_03.mp4: endete mitten im Satz („How“) -> endet 3.9 s früher nach „Yes!“
+2026-12-30 11:42    2026-12-30_ishowspeed_03_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 4.9-21.0 s, 1 Pausen raus, 15.7 s
+2026-12-30 11:42    2026-12-30_ishowspeed_04.mp4: ruhiger Schluss -> endet 2.5 s früher
+2026-12-30 11:42    2026-12-30_ishowspeed_04.mp4: endete mitten im Satz („up.“) -> endet 2.6 s früher nach „handsome.“
+2026-12-30 11:42    2026-12-30_ishowspeed_04_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 6.7-29.0 s, 1 Pausen raus, 20.9 s
+2026-12-30 11:42    2026-12-30_ishowspeed_01.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-30 11:43    2026-12-30_ishowspeed_02_16s0.mp4: Variante 16s, 0s vor Höhepunkt, Schnitt 4.3-14.0 s, 0 Pausen raus, 9.8 s
+2026-12-30 11:43    2026-12-30_ishowspeed_01.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-30 11:43    2026-12-30_ishowspeed_02_16s0.mp4: 9.8 s - passt nicht (12-32 s), wird nicht hochgeladen
+2026-12-30 11:43  Beste Clips: 2026-12-30_ishowspeed_03_20s0.mp4 (67 P.), 2026-12-30_ishowspeed_04_18s0.mp4 (64 P.)
+2026-12-30 11:43  2 Clips fertig. Lade für TikTok hoch ...
+2026-12-30 11:43  Fertig. Claude plant die Clips am Abend ein.
+2026-12-30 11:43  Erst 12 Clips - fülle mit dem nächsten Kanal auf
+2026-12-30 11:43  Kein Top-Clip mit mind. 65 Krass-Punkten (bester: 55) - suche selbst in der Tonspur der neuesten Streams
+2026-12-30 11:43  ishowspeed: 0 neue Stream(s) der letzten 21 Tage für die Tonspur-Suche
+2026-12-30 11:43  jynxzi: 8 neue Stream(s) der letzten 21 Tage für die Tonspur-Suche
+2026-12-30 11:43  Neues Video: https://www.twitch.tv/videos/2972459424
+2026-12-30 12:41  Bearbeite Clips (Facecam, Untertitel) ...
+2026-12-30 12:42    Gesicht bei 0.53/0.38 liegt mitten im Bild -> keine Facecam
+2026-12-30 12:42    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-30 12:43    Gesicht bei 0.51/0.37 liegt mitten im Bild -> keine Facecam
+2026-12-30 12:43    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-30 12:45    Gesicht bei 0.49/0.37 liegt mitten im Bild -> keine Facecam
+2026-12-30 12:45    Clip 3: Kamera-Stream -> Ausschnitt aufs Gesicht
+2026-12-30 12:46    5 feste Gesichter -> Kamera-Szene, keine Facecam
+2026-12-30 12:46    Clip 4: keine Facecam erkannt, Gesicht unten (234 px, Schärfe 116) -> Gesicht als Facecam oben, Spiel unten
+2026-12-30 12:48    Clip 5: keine Facecam erkannt, Gesicht unten (258 px, Schärfe 155) -> Gesicht als Facecam oben, Spiel unten
+2026-12-30 12:49    Clip 6: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 12:50    Clip 7: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 12:52    Clip 8: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 12:53    Clip 9: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 12:54    Clip 10: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 12:55    Clip 11: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 12:57    Clip 12: keine Facecam erkannt, Gesicht unten (266 px, Schärfe 146) -> Gesicht als Facecam oben, Spiel unten
+2026-12-30 12:58    Clip 13: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 12:59    Clip 14: kein Gesicht -> wird aussortiert
+2026-12-30 12:59    Gesicht bei 0.78/0.72 bewegt sich nicht (4.8) -> kein echtes Gesicht
+2026-12-30 12:59    Clip 15: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 13:01    Clip 16: keine Facecam erkannt, Gesicht unten (260 px, Schärfe 116) -> Gesicht als Facecam oben, Spiel unten
+2026-12-30 13:02    Clip 17: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 13:03    Clip 18: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 13:04    3 feste Gesichter -> Kamera-Szene, keine Facecam
+2026-12-30 13:04    Clip 19: keine Facecam erkannt, Gesicht unten (228 px, Schärfe 212) -> Gesicht als Facecam oben, Spiel unten
+2026-12-30 13:06    Clip 20: Facecam erkannt -> Facecam oben, Spiel unten
+2026-12-30 13:07    1 Clip(s) mit heiklem Inhalt aussortiert
+2026-12-30 13:08    2026-12-30_jynxzi_12_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 3.3-23.7 s, 3 Pausen raus, 18.7 s
+2026-12-30 13:09    2026-12-30_jynxzi_22.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-30 13:09    2026-12-30_jynxzi_13.mp4: endete mitten im Satz („muscle“) -> endet 3.8 s früher nach „reference?“
+2026-12-30 13:10    2026-12-30_jynxzi_13_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 4.1-22.2 s, 1 Pausen raus, 17.4 s
+2026-12-30 13:10    2026-12-30_jynxzi_21.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-30 13:11    2026-12-30_jynxzi_15_20s1.mp4: Variante 20s, 1s vor Höhepunkt, Schnitt 2.9-23.6 s, 3 Pausen raus, 18.2 s
+2026-12-30 13:12    2026-12-30_jynxzi_26.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-30 13:13    2026-12-30_jynxzi_10_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 4.3-24.6 s, 5 Pausen raus, 15.5 s
+2026-12-30 13:14    2026-12-30_jynxzi_16.mp4: endete mitten im Satz („No,“) -> endet 0.6 s früher nach „Roblox.“
+2026-12-30 13:14    2026-12-30_jynxzi_16_18s1.mp4: Variante 18s, 1s vor Höhepunkt, Schnitt 4.3-21.4 s, 1 Pausen raus, 16.6 s
+2026-12-30 13:14    2026-12-30_jynxzi_29.mp4: endete mitten im Satz („I“) -> endet 0.1 s früher nach „now?“
+2026-12-30 13:15    2026-12-30_jynxzi_29_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 6.9-25.5 s, 0 Pausen raus, 18.6 s
+2026-12-30 13:15    2026-12-30_jynxzi_18.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-30 13:16    2026-12-30_jynxzi_25.mp4: endete mitten im Satz („It's“) -> endet 0.1 s früher nach „opponents.“
+2026-12-30 13:16    2026-12-30_jynxzi_25_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 6.1-27.5 s, 4 Pausen raus, 14.7 s
+2026-12-30 13:17    2026-12-30_jynxzi_19.mp4: endete mitten im Satz („He's“) -> endet 0.3 s früher nach „one?“
+2026-12-30 13:17    2026-12-30_jynxzi_19_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 6.5-24.2 s, 0 Pausen raus, 17.7 s
+2026-12-30 13:18    2026-12-30_jynxzi_20.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-30 13:18    2026-12-30_jynxzi_17.mp4: endete mitten im Satz („fuck“) -> endet 4.3 s später nach „frame.“
+2026-12-30 13:18    2026-12-30_jynxzi_17_16s0.mp4: Variante 16s, 0s vor Höhepunkt, Schnitt 7.8-27.7 s, 1 Pausen raus, 19.2 s
+2026-12-30 13:20    2026-12-30_jynxzi_11_20s1.mp4: Variante 20s, 1s vor Höhepunkt, Schnitt 1.1-20.8 s, 4 Pausen raus, 12.7 s
+2026-12-30 13:20    2026-12-30_jynxzi_14_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 2.9-21.3 s, 3 Pausen raus, 14.7 s
+2026-12-30 13:21    2026-12-30_jynxzi_27.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-30 13:22    2026-12-30_jynxzi_24.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2026-12-30 13:22    2026-12-30_jynxzi_28.mp4: endete mitten im Satz („Philippines“) -> endet 5.3 s früher nach „more?“
+2026-12-30 13:22    2026-12-30_jynxzi_28_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 5.9-21.9 s, 3 Pausen raus, 12.3 s
+2026-12-30 13:22    2026-12-30_jynxzi_22.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-30 13:22    2026-12-30_jynxzi_21.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-30 13:22    2026-12-30_jynxzi_26.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-30 13:22    2026-12-30_jynxzi_18.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-30 13:22    2026-12-30_jynxzi_20.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-30 13:22    2026-12-30_jynxzi_27.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-30 13:22    2026-12-30_jynxzi_24.mp4: endet mitten im Satz - wird nicht hochgeladen
+2026-12-30 13:22  Beste Clips: 2026-12-30_jynxzi_12_20s0.mp4 (100 P.), 2026-12-30_jynxzi_13_20s0.mp4 (95 P.), 2026-12-30_jynxzi_15_20s1.mp4 (81 P.), 2026-12-30_jynxzi_10_20s0.mp4 (76 P.), 2026-12-30_jynxzi_16_18s1.mp4 (74 P.), 2026-12-30_jynxzi_29_20s0.mp4 (74 P.), 2026-12-30_jynxzi_25_20s0.mp4 (71 P.), 2026-12-30_jynxzi_19_18s0.mp4 (69 P.), 2026-12-30_jynxzi_17_16s0.mp4 (68 P.), 2026-12-30_jynxzi_11_20s1.mp4 (67 P.), 2026-12-30_jynxzi_14_18s0.mp4 (64 P.), 2026-12-30_jynxzi_28_20s0.mp4 (56 P.)
+2026-12-30 13:22  12 Clips fertig. Lade für TikTok hoch ...
+2026-12-30 13:23  Fertig. Claude plant die Clips am Abend ein.
+2026-12-30 13:23  Lauf fertig: 24 Clips von kaicenat, jynxzi, ishowspeed, jynxzi (Tonspur)
