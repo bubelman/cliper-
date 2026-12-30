@@ -2772,7 +2772,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261229-1553/2026-12-29_kaicenat_67_20s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b33fcc3816c717eb73ebd2f"
+  "buffer_id": "6b33fcc3816c717eb73ebd2f",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@fastclips122121233456/video/7724812380265336097"
  },
  {
   "id": "2026-12-29_ishowspeed_09_18s0_ig",
@@ -2800,7 +2802,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261229-1626/2026-12-29_ishowspeed_09_18s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b33fcc3929979eff7616db0"
+  "buffer_id": "6b33fcc3929979eff7616db0",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/Dhi7TbjF7Z-/"
  },
  {
   "id": "2026-12-29_kaicenat_67_20s0_ig",
@@ -2884,7 +2888,7 @@
  },
  {
   "id": "2026-12-29_ishowspeed_11_18s0_yt",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261229-2143/2026-12-29_ishowspeed_11_18s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261230-1217/2026-12-29_ishowspeed_11_18s0.mp4",
   "text": "IShowSpeed gets set on fire during a fire stunt on stream and keeps screaming \"I'm on fire!\".\n#ishowspeed #speed #stunt",
   "title": "IShowSpeed Gets Set on FIRE for Real! 😭🔥",
   "oben": "Speed agreed to be set on fire for this",
@@ -2902,6 +2906,13 @@
    0.0,
    18.25
   ],
-  "veredeln_neu": "2026-12-30"
+  "veredeln_neu": "2026-12-30",
+  "teaser": true,
+  "coldopen_genutzt": [
+   14.3,
+   16.3
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261229-2143/2026-12-29_ishowspeed_11_18s0.mp4",
+  "veredelt": true
  }
 ]
