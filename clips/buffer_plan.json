@@ -2969,7 +2969,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261229-2258/2026-12-29_jynxzi_31_20s1.mp4",
   "veredelt": true,
-  "buffer_id": "6b354dca2d966fc1e3c28786"
+  "buffer_id": "6b354dca2d966fc1e3c28786",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@fastclips122121233456/video/7725503008691309857"
  },
  {
   "id": "2026-12-30_ishowspeed_03_20s0",
@@ -3025,7 +3027,7 @@
  },
  {
   "id": "2026-12-30_jynxzi_39_18s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261230-2034/2026-12-30_jynxzi_39_18s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261231-1829/2026-12-30_jynxzi_39_18s0.mp4",
   "network": "instagram",
   "due": "2026-12-31T21:23:00+01:00",
   "title": "Jynxzi PULLS A Karambit Doppler In CS2! 😭",
@@ -3037,12 +3039,19 @@
    16.87,
    18.35
   ],
-  "status": "offen",
-  "teaser": true
+  "status": "geplant",
+  "teaser": true,
+  "coldopen_genutzt": [
+   16.87,
+   18.35
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261230-2034/2026-12-30_jynxzi_39_18s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b369f825ba8f613239b33d3"
  },
  {
   "id": "2026-12-31_jynxzi_14_20s1_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261231-1256/2026-12-31_jynxzi_14_20s1.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261231-1829/2026-12-31_jynxzi_14_20s1.mp4",
   "network": "instagram",
   "due": "2027-01-01T13:23:00+01:00",
   "title": "Jynxzi Gets An ACE On His First Day Of Valorant! 😭",
@@ -3058,12 +3067,19 @@
    7.8,
    28.7
   ],
-  "status": "offen",
-  "teaser": true
+  "status": "geplant",
+  "teaser": true,
+  "coldopen_genutzt": [
+   16.75,
+   18.5
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261231-1256/2026-12-31_jynxzi_14_20s1.mp4",
+  "veredelt": true,
+  "buffer_id": "6b369f831ce30ac4b79efe69"
  },
  {
   "id": "2026-12-30_jynxzi_43_16s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261230-2034/2026-12-30_jynxzi_43_16s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261231-1829/2026-12-30_jynxzi_43_16s0.mp4",
   "network": "instagram",
   "due": "2027-01-01T18:13:00+01:00",
   "title": "Jynxzi Pulls 3 BLACK ICE In A Row! 😭🔥",
@@ -3075,12 +3091,19 @@
    12.16,
    14.04
   ],
-  "status": "offen",
-  "teaser": true
+  "status": "geplant",
+  "teaser": true,
+  "coldopen_genutzt": [
+   12.16,
+   14.04
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261230-2034/2026-12-30_jynxzi_43_16s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b369f842d966fc1e35619b7"
  },
  {
   "id": "2026-12-31_jynxzi_17_20s0",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261231-1256/2026-12-31_jynxzi_17_20s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261231-1829/2026-12-31_jynxzi_17_20s0.mp4",
   "network": "tiktok",
   "due": "2027-01-01T17:17:00+01:00",
   "title": "Jynxzi's Minecraft World Gets RESET! 😭",
@@ -3092,12 +3115,19 @@
    3.64,
    5.74
   ],
-  "status": "offen",
-  "teaser": true
+  "status": "geplant",
+  "teaser": true,
+  "coldopen_genutzt": [
+   3.64,
+   5.74
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261231-1256/2026-12-31_jynxzi_17_20s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b369f862d966fc1e3561a25"
  },
  {
   "id": "2026-12-30_jynxzi_45_20s0",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261230-2312/2026-12-30_jynxzi_45_20s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261231-1829/2026-12-30_jynxzi_45_20s0.mp4",
   "network": "tiktok",
   "due": "2027-01-01T20:37:00+01:00",
   "title": "Jynxzi BEATS Beaulo In A 1v1 On Controller! 😭🔥",
@@ -3113,7 +3143,14 @@
    0,
    19.75
   ],
-  "status": "offen",
-  "teaser": true
+  "status": "geplant",
+  "teaser": true,
+  "coldopen_genutzt": [
+   9.25,
+   10.9
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261230-2312/2026-12-30_jynxzi_45_20s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b369f86bb0f54f22d055e51"
  }
 ]
