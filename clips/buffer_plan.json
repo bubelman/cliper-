@@ -2888,7 +2888,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261229-1626/2026-12-29_ishowspeed_06_20s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b33fcc6816c717eb73ebf5f"
+  "buffer_id": "6b33fcc6816c717eb73ebf5f",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@fastclips122121233456/video/7725183461429955873"
  },
  {
   "id": "2026-12-29_ishowspeed_11_18s0_yt",
@@ -2941,7 +2943,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261230-1143/2026-12-30_ishowspeed_03_20s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b354dc92d966fc1e3c28778"
+  "buffer_id": "6b354dc92d966fc1e3c28778",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DhlgGMmBxtB/"
  },
  {
   "id": "2026-12-29_jynxzi_31_20s1",
@@ -2993,7 +2997,7 @@
  },
  {
   "id": "2026-12-30_jynxzi_45_20s0_yt",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261230-2312/2026-12-30_jynxzi_45_20s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20261231-1143/2026-12-30_jynxzi_45_20s0.mp4",
   "text": "Jynxzi beats pro Rainbow Six Siege player Beaulo in a 1v1 on controller.\n#jynxzi #beaulo #rainbowsixsiege",
   "title": "Jynxzi BEATS Beaulo In A 1v1 On Controller! 😭🔥",
   "oben": "He just played a Siege pro 1v1",
@@ -3010,6 +3014,13 @@
   "schnitt": [
    0,
    19.75
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   9.25,
+   10.9
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261230-2312/2026-12-30_jynxzi_45_20s0.mp4",
+  "veredelt": true
  }
 ]
