@@ -189,3 +189,15 @@ Grund: Die neuen Clips über die Feiertage hatten nur 700–2.700 Twitch-Aufrufe
 - Der Clipper (auto.py) nimmt jetzt bei JEDEM Lauf zusätzlich die besten noch nicht benutzten Top-Clips der letzten 30 Tage UND die meistgesehenen Clips aller Zeiten (Twitch „all“), je höchstens 10 pro Kanal, mit mindestens 3-mal so vielen Aufrufen wie neue Clips (Feld „alt“: true). Vorher nur 30 Tage und nur, wenn es weniger als 8 neue Clips gab.
 - Reihenfolge: frische Clips (24 h) zuerst, danach alle anderen nach Twitch-Aufrufen.
 - Für den 12-Uhr-Clip zählen alte Clips genauso wie neue; „zeit jünger als 5 Tage“ im Aufgaben-Text gilt nur für den Zeitpunkt, an dem der Clip geschnitten wurde, nicht für das Alter des Streams. Weiter verboten: ein Moment, den FastClips schon gepostet hat, und Themen, die ohne Vorwissen keinen Sinn mehr ergeben.
+
+## Was alle Top-Clips gemeinsam haben (Auswertung 31.12.2026: Twitch-Top-Clips der letzten 30 Tage von Kai, Speed und Jynxzi; dazu YouTube-Shorts mit 5–29 Mio. Views)
+Beispiele: Kai „Robert Downey Jr accidentally ends Kai's stream“ (298K), „Kevin Feige pulls up“, „Kai asked Anthony Mackie his favorite meme“, „kai got scared“. Speed: „speed is traumatized“ (GTA-6-Ende, 49K), „speed mimicks a fan“, „street fight“, „guy cries to speed“, „crashes out on Cole Palmer“. Jynxzi: „Jynxzi's vape got caught“ (57K), „hikaru blundermura“, „PARDON???“, „chess rage clip“, „oops“, „thats my what???“.
+**Die 5 Muster (fast jeder Top-Clip hat mindestens 2 davon):**
+1. **Etwas geht schief:** ein Unfall, er wird erwischt, ein Patzer, ein Fail („accidentally“, „caught“, „blunder“, „oops“, „died“).
+2. **Eine zweite Person macht den Moment:** ein Promi (RDJ, Mackie, Hikaru), ein Stammgast (Agent, Fanum, Jamal) oder ein Fan bzw. Fremder (Speed IRL). Allein vor der Kamera reden läuft selten.
+3. **Eine starke Gefühls-Reaktion:** Schreck, Ausraster, Schock, ungläubiges „PARDON???“ oder „no way“. Man sieht sie im Gesicht.
+4. **Ein großes Ereignis:** Marvel-Stream, GTA-6-Ende, Weihnachten. Dort häufen sich die Top-Clips.
+5. **Ohne Vorwissen in 1 Sekunde verständlich:** Die Twitch-Titel der Zuschauer sind oft nur 1–3 Wörter. Der Moment erklärt sich selbst.
+**Was nicht läuft:** ruhiges Erzählen, Meinungen, „Weisheiten“, Ranglisten, Momente, die man nur mit Hintergrundwissen versteht.
+**Umgesetzt:** auto.py vergibt +12 Krass-Punkte, wenn ein Promi, Stammgast, Fan oder großes Ereignis im Titel oder im Gesagten vorkommt (PROMI_WOERTER). Neue Signalwörter in KRASS_TITEL (scared, died, crash, traumatized, pardon, ???, rage, cries, panic, exposed, roast …).
+**Für die Auswahl des 12-Uhr-Clips:** Kandidaten mit Muster 1 + 2 + 3 zuerst. Ein Clip ohne Muster 1, 2 oder 3 ist kein 12-Uhr-Clip, auch wenn er viele Twitch-Aufrufe hat. Im Titel das Muster nennen: „Kai Cenat ACCIDENTALLY …“, „Jynxzi Gets CAUGHT …“, „Speed PANICS When a Fan …“.

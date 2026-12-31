@@ -213,7 +213,18 @@ KRASS_WOERTER = ("no way", "oh my god", "omg", "what the", "wtf", "bro what", "l
 KRASS_TITEL = ("insane", "crazy", "wtf", "no way", "omg", "!!", "?!", "😂", "😭", "💀", "🤯", "w ", " l ",
                "first", "never", "almost", "lost", "won", "broke", "fight", "scam", "caught",
                "fail", "dumb", "stupid", "bruh", "blunder", "accident", "oops", "forgot", "fell", "throw",
-               "throws", "threw", "idiot", "worst", "mistake", "bad")
+               "throws", "threw", "idiot", "worst", "mistake", "bad",
+               # 31.12. (Top-30-Tage-Clips aller drei Streamer: es läuft, wenn etwas schiefgeht,
+               # jemand erschrickt, ausrastet oder erwischt wird)
+               "scared", "died", "dies", "crash", "traumatized", "pardon", "???", "ends", "ended",
+               "rage", "mimic", "cries", "cried", "panic", "exposed", "roast", "shocked")
+# 31.12.: zweiter bekannter Name oder großes Ereignis -> Plus-Punkte (Top-Clips 30 Tage: 8 von 14 bei Kai
+# mit Promi/Marvel, Jynxzi mit Hikaru, Speed mit Fans/Fremden und GTA-6-Ende)
+PROMI_WOERTER = ("robert downey", "rdj", "downey", "anthony mackie", "mackie", "kevin feige", "marvel", "avengers",
+                 "wolverine", "spider-man", "spiderman", "hikaru", "gotham", "magnus", "ronaldo", "messi",
+                 "cole palmer", "snoop", "drake", "kevin hart", "john cena", "mrbeast", "druski", "lebron",
+                 "agent", "fanum", "rakai", "duke dennis", "jamal", "kevin", "gta 6", "gta vi", "ending",
+                 "santa", "christmas", "fan ", "stranger", "police", "cop")
 
 
 def krass_punkte(eintrag, hoechste, werte_laut, woerter, nur_krass=False):
@@ -234,6 +245,9 @@ def krass_punkte(eintrag, hoechste, werte_laut, woerter, nur_krass=False):
     titel = " " + (eintrag.get("titel") or "").lower() + " "
     tsig = min(1.0, sum(k in titel for k in KRASS_TITEL) / 2 + (0.5 if sum(z.isupper() for z in eintrag.get("titel") or "") >= 6 else 0))
     krass = 100 * (0.55 * ausschlag + 0.30 * reakt + 0.15 * tsig)
+    # 31.12.: Promi, Stammgast, Fan/Fremder oder großes Ereignis im Titel oder Gesagten: +12 (höchstens 100)
+    if any(k in titel or k in text for k in PROMI_WOERTER):
+        krass = min(100.0, krass + 12)
     if nur_krass:
         return round(krass)
     sicht = 100 * eintrag["views"] / max(1, hoechste)
