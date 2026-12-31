@@ -221,7 +221,8 @@ KRASS_TITEL = ("insane", "crazy", "wtf", "no way", "omg", "!!", "?!", "😂", "�
                # 31.12. (meistgesehene Kai-Shorts aller Zeiten, 44-302 Mio.: Streiche, Rache, Challenges,
                # Geschenke von Promis, Überraschungen, ungewöhnliche Situationen)
                "prank", "troll", "payback", "revenge", "challenge", "tries", "gift", "sent him",
-               "surprise", "woke up", "baby", "leak", "banned", "catches", "lacking", "regret", "forced")
+               "surprise", "woke up", "baby", "leak", "banned", "catches", "lacking", "regret", "forced",
+               "cought", "got caught", "vape", "fell", "slipped", "broke", "almost")
 # 31.12.: zweiter bekannter Name oder großes Ereignis -> Plus-Punkte (Top-Clips 30 Tage: 8 von 14 bei Kai
 # mit Promi/Marvel, Jynxzi mit Hikaru, Speed mit Fans/Fremden und GTA-6-Ende)
 PROMI_WOERTER = ("robert downey", "rdj", "downey", "anthony mackie", "mackie", "kevin feige", "marvel", "avengers",
@@ -229,6 +230,16 @@ PROMI_WOERTER = ("robert downey", "rdj", "downey", "anthony mackie", "mackie", "
                  "cole palmer", "snoop", "drake", "kevin hart", "john cena", "mrbeast", "druski", "lebron",
                  "agent", "fanum", "rakai", "duke dennis", "jamal", "kevin", "gta 6", "gta vi", "ending",
                  "santa", "christmas", "fan ", "stranger", "police", "cop")
+
+
+MUSTER_FAKTOR = 2   # 31.12.: so viel mehr zählen Twitch-Aufrufe, wenn der Titel nach einem Top-Muster klingt
+
+
+def muster(eintrag):
+    """31.12.: Klingt der Twitch-Titel nach einem Moment, wie ihn die meistgesehenen Clips haben?"""
+    t = " " + (eintrag.get("titel") or "").lower() + " "
+    signale = [k for k in KRASS_TITEL if len(k.strip()) >= 4] + list(PROMI_WOERTER)
+    return any(k in t for k in signale)
 
 
 def krass_punkte(eintrag, hoechste, werte_laut, woerter, nur_krass=False):
@@ -1329,7 +1340,12 @@ def main(ausser=(), anzahl=None, vod=False):
                     monat += neu_alt
                     log(f"{kanal}: {len(neu_alt)} ältere Top-Clips ({bereich}) dazu")
                 # stärkste zuerst: frische (24 h) bleiben vorne, danach Woche und alte nach Aufrufen
-                kandidaten = frisch + sorted(woche + monat, key=lambda k: k["views"], reverse=True)
+                # 31.12. (Levin: „bau es um, dass wir auch solche Clips bekommen“): Clips, deren Twitch-Titel
+                # nach einem Top-Muster klingt (Streich, Rache, Promi, Fail, Schreck, Challenge …), zählen
+                # beim Sortieren doppelt und werden dadurch zuerst geladen und bewertet.
+                kandidaten = frisch + sorted(woche + monat, key=lambda k: k["views"] * (MUSTER_FAKTOR if muster(k) else 1),
+                                             reverse=True)
+                log(f"{kanal}: {sum(1 for k in kandidaten if muster(k))} Kandidaten mit Top-Muster im Titel")
                 log(f"{kanal}: {len(frisch)} frische Top-Clips (24 h) mit mind. {min_views(kanal)} Aufrufen")
             except Exception as fehler:
                 log(f"{kanal}: Top-Clips nicht abrufbar ({fehler})")
@@ -1347,7 +1363,8 @@ def main(ausser=(), anzahl=None, vod=False):
             # schwache Clips (unter 10 % des besten) gar nicht erst schneiden
             # frische Clips (24 h) bleiben immer drin, ältere nur ab 10 % des besten
             grenze = max(min_views(kanal), max(k["views"] for k in kandidaten) * 0.10)
-            kandidaten = [k for k in kandidaten if k.get("frisch") or k["views"] >= grenze]
+            kandidaten = [k for k in kandidaten if k.get("frisch") or k["views"] >= grenze
+                          or (muster(k) and k["views"] >= grenze / 2)]   # 31.12.: Muster-Clips schon ab 5 %
             if not kandidaten:
                 log(f"{kanal}: keine Top-Clips mit mind. {min_views(kanal)} Aufrufen - nächster Kanal")
                 continue
