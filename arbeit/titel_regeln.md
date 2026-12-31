@@ -201,3 +201,15 @@ Beispiele: Kai „Robert Downey Jr accidentally ends Kai's stream“ (298K), „
 **Was nicht läuft:** ruhiges Erzählen, Meinungen, „Weisheiten“, Ranglisten, Momente, die man nur mit Hintergrundwissen versteht.
 **Umgesetzt:** auto.py vergibt +12 Krass-Punkte, wenn ein Promi, Stammgast, Fan oder großes Ereignis im Titel oder im Gesagten vorkommt (PROMI_WOERTER). Neue Signalwörter in KRASS_TITEL (scared, died, crash, traumatized, pardon, ???, rage, cries, panic, exposed, roast …).
 **Für die Auswahl des 12-Uhr-Clips:** Kandidaten mit Muster 1 + 2 + 3 zuerst. Ein Clip ohne Muster 1, 2 oder 3 ist kein 12-Uhr-Clip, auch wenn er viele Twitch-Aufrufe hat. Im Titel das Muster nennen: „Kai Cenat ACCIDENTALLY …“, „Jynxzi Gets CAUGHT …“, „Speed PANICS When a Fan …“.
+
+## Die meistgesehenen Kai-Shorts aller Zeiten (YouTube, nach Aufrufen sortiert, gesehen 31.12.2026)
+Top 25 haben 44–302 Mio. Views, z. B. „Kai Cenat Got PAYBACK The Helmet Game AGAIN! 😭💀“ (302 Mio., 40 s), „Kai Cenat Controls His Moving Bed With His Voice! 🔥😂“ (132 Mio., 20 s), „Kai Cenat Forgot Tota's From Brazil 😳🔥“ (130 Mio., 25 s), „Speed tried to get KaiCenat permanently banned🤣“ (122 Mio.), „Kai Cenat Leaks iShowSpeed's Number After He Leaked KSI's! 😱😂“ (111 Mio.), „Kai Cenat Gets Forced To Take Care Of A Baby On Stream 😂“ (109 Mio.), „Kai Cenat Put On Nike Tech For Ice Spice😂“ (67 Mio., 15 s), „Kai Cenat WOKE UP to Lil Uzi Vert 😭💀“ (65 Mio.).
+**Was sie gemeinsam haben (zusätzlich zu den 5 Mustern oben):**
+- **Streiche und Rache unter Freunden** sind die größte Gruppe: Speed trollt Kai, Kai rächt sich, Fanum erwischt Kai. Kai + Speed zusammen ist das stärkste Duo.
+- **Überraschung durch einen Promi:** Ein Geschenk (Drake, Marshmello) oder ein Promi steht plötzlich da (Lil Uzi Vert).
+- **Challenge oder etwas zum ersten Mal probieren** mit echter Reaktion (One Chip Challenge, KFC, Sprung wie Speed).
+- **Eine verrückte Lage oder ein verrücktes Ding:** ein Baby auf dem Stream, ein Bett, das auf die Stimme hört, ein Iron-Man-Anzug.
+- **Peinliche Momente:** etwas vergessen oder erwischt werden.
+- Länge meist 15–40 s, Titel immer „Name + was passiert + Emojis“, fast nie Hashtags im Titel.
+**Umgesetzt:** neue Signalwörter in KRASS_TITEL (prank, troll, payback, revenge, challenge, tries, gift, surprise, woke up, baby, leak, banned, catches, lacking, regret, forced).
+**Ehrlich:** TikTok und Instagram zeigen ohne Anmeldung keine Suche nach Aufrufen, dort wurde nichts ausgewertet. Die meisten dieser YouTube-Shorts sind 1–3 Jahre alt; die Muster passen aber zu den Top-Clips der letzten 30 Tage.

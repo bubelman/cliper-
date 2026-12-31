@@ -217,7 +217,11 @@ KRASS_TITEL = ("insane", "crazy", "wtf", "no way", "omg", "!!", "?!", "😂", "�
                # 31.12. (Top-30-Tage-Clips aller drei Streamer: es läuft, wenn etwas schiefgeht,
                # jemand erschrickt, ausrastet oder erwischt wird)
                "scared", "died", "dies", "crash", "traumatized", "pardon", "???", "ends", "ended",
-               "rage", "mimic", "cries", "cried", "panic", "exposed", "roast", "shocked")
+               "rage", "mimic", "cries", "cried", "panic", "exposed", "roast", "shocked",
+               # 31.12. (meistgesehene Kai-Shorts aller Zeiten, 44-302 Mio.: Streiche, Rache, Challenges,
+               # Geschenke von Promis, Überraschungen, ungewöhnliche Situationen)
+               "prank", "troll", "payback", "revenge", "challenge", "tries", "gift", "sent him",
+               "surprise", "woke up", "baby", "leak", "banned", "catches", "lacking", "regret", "forced")
 # 31.12.: zweiter bekannter Name oder großes Ereignis -> Plus-Punkte (Top-Clips 30 Tage: 8 von 14 bei Kai
 # mit Promi/Marvel, Jynxzi mit Hikaru, Speed mit Fans/Fremden und GTA-6-Ende)
 PROMI_WOERTER = ("robert downey", "rdj", "downey", "anthony mackie", "mackie", "kevin feige", "marvel", "avengers",
