@@ -7701,3 +7701,92 @@
 2027-01-01 21:27  Fertig. Claude plant die Clips am Abend ein.
 2027-01-01 21:27  Erst 13 Clips - fülle mit dem nächsten Kanal auf
 2027-01-01 21:27  Lauf fertig: 13 Clips von jynxzi, kaicenat, ishowspeed
+2027-01-01 22:28  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 76)
+2027-01-01 22:28  ishowspeed: 0 Kandidaten mit Top-Muster im Titel
+2027-01-01 22:28  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2027-01-01 22:28  ishowspeed: 2 neue Top-Clips (7d), beste 5 zusammen 401 Aufrufe
+2027-01-01 22:28  jynxzi: früher abgelehnte Top-Clips übersprungen (gemerkt: 76)
+2027-01-01 22:28  jynxzi: 0 Kandidaten mit Top-Muster im Titel
+2027-01-01 22:28  jynxzi: 1 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2027-01-01 22:28  jynxzi: 1 neue Top-Clips (7d), beste 5 zusammen 412 Aufrufe
+2027-01-01 22:28  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 76)
+2027-01-01 22:28  kaicenat: 0 Kandidaten mit Top-Muster im Titel
+2027-01-01 22:28  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2027-01-01 22:28  kaicenat: 1 neue Top-Clips (7d), beste 5 zusammen 325 Aufrufe
+2027-01-01 22:28    Top-Clip 1: 412 Aufrufe, krass 38 – Jynxzi boat trip
+2027-01-01 22:28  Bearbeite Clips (Facecam, Untertitel) ...
+2027-01-01 22:29    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2027-01-01 22:29    2027-01-01_jynxzi_34.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2027-01-01 22:29    2027-01-01_jynxzi_34.mp4: endet mitten im Satz - wird nicht hochgeladen
+2027-01-01 22:29  Kein Clip hat die richtige Länge - heute keine neuen Clips.
+2027-01-01 22:29  Kein Top-Clip mit mind. 65 Krass-Punkten (bester: 0) - suche selbst in der Tonspur der neuesten Streams
+2027-01-01 22:29  ishowspeed: 0 neue Stream(s) der letzten 7 Tage für die Tonspur-Suche
+2027-01-01 22:29  jynxzi: 7 neue Stream(s) der letzten 7 Tage für die Tonspur-Suche
+2027-01-01 22:29  Neues Video: https://www.twitch.tv/videos/2973405040
+2027-01-01 23:17  Bearbeite Clips (Facecam, Untertitel) ...
+2027-01-01 23:17    Clip 1: keine Facecam erkannt, Gesicht unten (279 px, Schärfe 410) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 23:18    Clip 2: keine Facecam erkannt, Gesicht unten (309 px, Schärfe 304) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 23:18    Clip 3: Facecam erkannt -> Facecam oben, Spiel unten
+2027-01-01 23:19    Clip 4: Sprecher-Wechsel bei 47s
+2027-01-01 23:19    Clip 4: Kamera-Stream -> Ausschnitt aufs Gesicht
+2027-01-01 23:20    Gesicht bei 0.57/0.15 bewegt sich nicht (1.2) -> kein echtes Gesicht
+2027-01-01 23:20    Clip 5: keine Facecam erkannt, Gesicht unten (206 px, Schärfe 122) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 23:21    Gesicht bei 0.57/0.15 bewegt sich nicht (1.3) -> kein echtes Gesicht
+2027-01-01 23:21    Clip 6: keine Facecam erkannt, Gesicht unten (194 px, Schärfe 50) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 23:22    Gesicht bei 0.57/0.15 bewegt sich nicht (1.6) -> kein echtes Gesicht
+2027-01-01 23:22    Clip 7: keine Facecam erkannt, Gesicht unten (212 px, Schärfe 36) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 23:22    Clip 8: Facecam erkannt -> Facecam oben, Spiel unten
+2027-01-01 23:23    Clip 9: Facecam erkannt -> Facecam oben, Spiel unten
+2027-01-01 23:24    4 feste Gesichter -> Kamera-Szene, keine Facecam
+2027-01-01 23:24    Clip 10: keine Facecam erkannt, Gesicht unten (207 px, Schärfe 716) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 23:25    3 feste Gesichter -> Kamera-Szene, keine Facecam
+2027-01-01 23:25    Clip 11: keine Facecam erkannt, Gesicht unten (195 px, Schärfe 285) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 23:25    Clip 12: keine Facecam erkannt, Gesicht unten (240 px, Schärfe 88) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 23:26    Clip 13: keine Facecam erkannt, Gesicht unten (252 px, Schärfe 124) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 23:27    Clip 14: keine Facecam erkannt, Gesicht unten (279 px, Schärfe 149) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 23:28    Clip 15: Facecam erkannt -> Facecam oben, Spiel unten
+2027-01-01 23:29    Clip 16: Facecam erkannt -> Facecam oben, Spiel unten
+2027-01-01 23:29    Clip 17: keine Facecam erkannt, Gesicht unten (238 px, Schärfe 110) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 23:30    Clip 18: keine Facecam erkannt, Gesicht unten (230 px, Schärfe 140) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 23:31    Clip 19: keine Facecam erkannt, Gesicht unten (252 px, Schärfe 400) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 23:32    Clip 20: keine Facecam erkannt, Gesicht unten (222 px, Schärfe 160) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 23:33    2027-01-01_jynxzi_40.mp4: endete mitten im Satz („I“) -> endet 0.1 s früher nach „Vegas.“
+2027-01-01 23:33    2027-01-01_jynxzi_40_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 1.5-21.2 s, 1 Pausen raus, 18.5 s
+2027-01-01 23:33    2027-01-01_jynxzi_45.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2027-01-01 23:34    2027-01-01_jynxzi_41_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 7.3-34.1 s, 0 Pausen raus, 26.7 s
+2027-01-01 23:34    2027-01-01_jynxzi_42.mp4: endete mitten im Satz („are“) -> endet 0.6 s früher nach „likes.“
+2027-01-01 23:34    2027-01-01_jynxzi_42_16s0.mp4: Variante 16s, 0s vor Höhepunkt, Schnitt 3.6-19.1 s, 1 Pausen raus, 14.3 s
+2027-01-01 23:35    2027-01-01_jynxzi_48_20s1.mp4: Variante 20s, 1s vor Höhepunkt, Schnitt 1.7-22.3 s, 2 Pausen raus, 18.8 s
+2027-01-01 23:35    2027-01-01_jynxzi_49.mp4: endete mitten im Satz („Get“) -> endet 3.2 s früher nach „like.“
+2027-01-01 23:35    2027-01-01_jynxzi_49_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 3.4-25.4 s, 1 Pausen raus, 20.7 s
+2027-01-01 23:36    2027-01-01_jynxzi_50.mp4: endete mitten im Satz („Hopefully.“) -> endet 0.1 s früher nach „Yeah.“
+2027-01-01 23:36    2027-01-01_jynxzi_50_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 3.2-23.2 s, 3 Pausen raus, 16.8 s
+2027-01-01 23:36    2027-01-01_jynxzi_52.mp4: leiser Anfang -> startet 1.0 s später beim lauten Moment
+2027-01-01 23:36    2027-01-01_jynxzi_52.mp4: endete mitten im Satz („F3.“) -> endet 0.1 s früher nach „H3.“
+2027-01-01 23:37    2027-01-01_jynxzi_52_18s1.mp4: Variante 18s, 1s vor Höhepunkt, Schnitt 3.8-20.9 s, 1 Pausen raus, 16.7 s
+2027-01-01 23:37    2027-01-01_jynxzi_53.mp4: endete mitten im Satz („Basically,“) -> endet 1.1 s früher nach „know.“
+2027-01-01 23:37    2027-01-01_jynxzi_53_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 5.6-25.2 s, 4 Pausen raus, 17.7 s
+2027-01-01 23:38    2027-01-01_jynxzi_37.mp4: endete mitten im Satz („Honestly,“) -> endet 2.7 s später nach „dude.“
+2027-01-01 23:38    2027-01-01_jynxzi_37_16s0.mp4: Variante 16s, 0s vor Höhepunkt, Schnitt 3.0-21.9 s, 1 Pausen raus, 18.5 s
+2027-01-01 23:38    2027-01-01_jynxzi_46_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 1.7-22.3 s, 2 Pausen raus, 19.4 s
+2027-01-01 23:38    2027-01-01_jynxzi_43.mp4: leiser Anfang -> startet 0.7 s später beim lauten Moment
+2027-01-01 23:39    2027-01-01_jynxzi_43.mp4: endete mitten im Satz („Oh,“) -> endet 0.7 s früher nach „get.“
+2027-01-01 23:39    2027-01-01_jynxzi_43_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 3.8-21.0 s, 1 Pausen raus, 16.3 s
+2027-01-01 23:39    2027-01-01_jynxzi_38.mp4: leiser Anfang -> startet 0.5 s später beim lauten Moment
+2027-01-01 23:39    2027-01-01_jynxzi_38_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 5.7-25.6 s, 1 Pausen raus, 19.3 s
+2027-01-01 23:40    2027-01-01_jynxzi_44.mp4: endete mitten im Satz („So“) -> endet 0.1 s früher nach „1100.“
+2027-01-01 23:40    2027-01-01_jynxzi_44_16s0.mp4: Variante 16s, 0s vor Höhepunkt, Schnitt 3.2-19.6 s, 1 Pausen raus, 15.5 s
+2027-01-01 23:40    2027-01-01_jynxzi_39.mp4: endete mitten im Satz („And“) -> endet 0.1 s früher nach „alien.“
+2027-01-01 23:40    2027-01-01_jynxzi_39_20s1.mp4: Variante 20s, 1s vor Höhepunkt, Schnitt 3.0-22.6 s, 0 Pausen raus, 19.6 s
+2027-01-01 23:41    2027-01-01_jynxzi_51_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 2.3-20.7 s, 0 Pausen raus, 18.4 s
+2027-01-01 23:41    2027-01-01_jynxzi_47.mp4: endete mitten im Satz („The“) -> endet 0.1 s früher nach „the.“
+2027-01-01 23:42    2027-01-01_jynxzi_47_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 4.9-25.0 s, 3 Pausen raus, 18.2 s
+2027-01-01 23:42    2027-01-01_jynxzi_36.mp4: endete mitten im Satz („squares,“) -> endet 4.4 s früher nach „out.“
+2027-01-01 23:42    2027-01-01_jynxzi_36_18s1.mp4: Variante 18s, 1s vor Höhepunkt, Schnitt 2.8-17.6 s, 1 Pausen raus, 14.4 s
+2027-01-01 23:42    2027-01-01_jynxzi_35.mp4: endete mitten im Satz („Okay,“) -> endet 0.1 s früher nach „one.“
+2027-01-01 23:43    2027-01-01_jynxzi_35_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 1.9-22.2 s, 3 Pausen raus, 17.2 s
+2027-01-01 23:43    2027-01-01_jynxzi_34_16s0.mp4: Variante 16s, 0s vor Höhepunkt, Schnitt 5.0-19.9 s, 0 Pausen raus, 14.9 s
+2027-01-01 23:43    2027-01-01_jynxzi_45.mp4: endet mitten im Satz - wird nicht hochgeladen
+2027-01-01 23:43  Beste Clips: 2027-01-01_jynxzi_40_20s0.mp4 (100 P.), 2027-01-01_jynxzi_41_20s0.mp4 (97 P.), 2027-01-01_jynxzi_42_16s0.mp4 (93 P.), 2027-01-01_jynxzi_48_20s1.mp4 (91 P.), 2027-01-01_jynxzi_49_18s0.mp4 (89 P.), 2027-01-01_jynxzi_50_20s0.mp4 (78 P.), 2027-01-01_jynxzi_52_18s1.mp4 (76 P.), 2027-01-01_jynxzi_53_20s0.mp4 (76 P.), 2027-01-01_jynxzi_37_16s0.mp4 (68 P.), 2027-01-01_jynxzi_46_20s0.mp4 (68 P.), 2027-01-01_jynxzi_43_18s0.mp4 (65 P.), 2027-01-01_jynxzi_38_20s0.mp4 (64 P.), 2027-01-01_jynxzi_44_16s0.mp4 (59 P.), 2027-01-01_jynxzi_39_20s1.mp4 (56 P.), 2027-01-01_jynxzi_51_18s0.mp4 (56 P.), 2027-01-01_jynxzi_47_20s0.mp4 (51 P.), 2027-01-01_jynxzi_36_18s1.mp4 (50 P.), 2027-01-01_jynxzi_35_20s0.mp4 (49 P.), 2027-01-01_jynxzi_34_16s0.mp4 (47 P.)
+2027-01-01 23:43  19 Clips fertig. Lade für TikTok hoch ...
+2027-01-01 23:44  Fertig. Claude plant die Clips am Abend ein.
