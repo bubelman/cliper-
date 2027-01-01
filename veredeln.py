@@ -138,7 +138,7 @@ def text_ueber_gesicht(quelle, y, text):
     try:
         import cv2
         ARBEIT.mkdir(exist_ok=True)
-        tmp = ARBEIT / "_gesicht.jpg"
+        tmp = ARBEIT / f"_gesicht_{Path(str(quelle)).stem}.jpg"   # 01.01.: eigener Name je Clip
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", "1.0", "-i", str(quelle), "-frames:v", "1",
                         "-vf", "scale=1080:1920", str(tmp)], check=True)
         bild = cv2.imread(str(tmp))
@@ -148,14 +148,16 @@ def text_ueber_gesicht(quelle, y, text):
         if treffer is None:
             return y
         x, fy, w, h = [int(v) for v in max(treffer, key=lambda t: t[2] * t[3])[:4]]
-        zeilen = 1 + len(text) // 26
-        block = zeilen * 78 + 20
-        if fy - 30 - block >= 70:
+        try:
+            block = len(zeilen(sauber(text).upper())) * 94 + 20   # 01.01.: echte Zeilenzahl, Box-Stil 94 px/Zeile
+        except Exception:
+            block = 3 * 94 + 20
+        if fy - 30 - block >= 150:                       # 01.01.: nicht in die obere App-Leiste (vorher 70)
             return min(y, fy - 30 - block)
         unten = fy + h + 40
         if unten + block <= 940:
             return unten
-        return 70
+        return 150
     except Exception:
         return y
 
@@ -172,7 +174,7 @@ def brenne(quelle, ziel, oben, ende, teaser=True, coldopen=None, mitte="", schlu
             a, b = max(0.0, float(coldopen[0])), min(d, float(coldopen[1]))
             if 0.8 <= b - a <= 4.5 and a >= 1.5:
                 t_von, t_bis = a, min(b, a + COLD_MAX)   # 28.12.: auch geplante Cold Opens höchstens COLD_MAX
-        if t_von is None and spitze is not None and spitze >= 3.5:
+        if t_von is None and spitze is not None and 3.5 <= spitze <= d * 0.8:   # 01.01.: nicht das Ende vorwegnehmen
             satz = satz_um(quelle, spitze, d)
             if satz and satz[0] >= 2.0:
                 t_von, t_bis = satz
