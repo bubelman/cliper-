@@ -1,3 +1,4 @@
+import re
 """
 Automatik: Holt das neueste Video (VOD) eines Kanals aus kanaele.txt,
 lässt den Clipper daraus Clips schneiden und lädt sie für TikTok hoch.
@@ -248,6 +249,8 @@ def krass_punkte(eintrag, hoechste, werte_laut, woerter, nur_krass=False):
     Nur zum Sortieren, kein Ausschluss: ruhige, aber überraschende Momente können stark sein
     (Ketchup-Clip 16.12., bester Short) - darum nie allein wegen „zu ruhig“ aussortieren."""
     try:
+        if len(werte_laut or []) < 10:
+            raise ValueError("kein Ton")   # 01.01.: ohne Tonspur gab es sonst 55 Krass-Punkte (Code-Prüfung)
         dbs = sorted(db for _, db in werte_laut if db > -90)
         spitze = max((sum(db for _, db in werte_laut[i:i + 5]) / 5 for i in range(max(1, len(werte_laut) - 4))),
                      default=-90)
@@ -286,10 +289,14 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
         master = wc.master_pfad(nr)
         if master.exists():
             master.unlink()
-        r = subprocess.run([sys.executable, "-m", "yt_dlp", "-q", "--no-warnings",
-                            "-f", "best[aspect_ratio>1][height<=1080]/best[height<=1080]/best",
-                            "--merge-output-format", "mp4",
-                            "-o", str(master), eintrag["url"]], timeout=300)
+        try:
+            r = subprocess.run([sys.executable, "-m", "yt_dlp", "-q", "--no-warnings",
+                                "-f", "best[aspect_ratio>1][height<=1080]/best[height<=1080]/best",
+                                "--merge-output-format", "mp4",
+                                "-o", str(master), eintrag["url"]], timeout=300)
+        except subprocess.TimeoutExpired:   # 01.01.: hing sonst den ganzen Kanal auf
+            log(f"  Top-Clip-Download hängt: {eintrag['url']}")
+            continue
         if r.returncode != 0 or not master.exists() or master.stat().st_size < 100000:
             log(f"  Top-Clip nicht ladbar: {eintrag['url']}")
             continue
@@ -387,6 +394,8 @@ def clips_aus_top_clips(wc, kanal, liste, anzahl):
 UNTEN_WEG = 0.84      # 21.12.: Anteil der Bildhöhe, der bleibt, wenn unten Live-Untertitel sind
 UNTEN_WEG2 = 0.74     # 22.12.: neu (vorher nur ein Versuch mit 0,84), zweiter Versuch, wenn die Untertitel
                       # höher sitzen - seit 21.12. flogen trotz 0,84 noch 24 Top-Clips raus, Levin ja
+SATZ_EGAL_AB = 5000        # 01.01.: ab so vielen Twitch-Aufrufen nie wegen „endet mitten im Satz“ aussortieren
+GESICHT_EGAL_AB = 20000    # 01.01.: ab so vielen Aufrufen nicht wegen „Gesicht unter 60 %“ aussortieren (Prüfer sehen es)
 KAMERA_GESICHT_MIN = 0.6   # 22.12.: neu (vorher 0,3 = gleiche Grenze wie Gesicht gefunden), Levin ja
 KAMERA_HELL_MAX = 0.25     # 22.12.: neu (vorher keine Prüfung), Anteil fast weißer Pixel im Bild, Levin ja
 # 26.12.: neu (vorher: Gaming, Gesicht unten, keine Facecam -> immer aussortiert, 30 Clips am 24.+25.12.).
@@ -809,7 +818,7 @@ def bearbeite_clips(wc, irl=False):
             log(f"  Clip {nr}: Gesicht unten, keine Facecam erkannt -> wird aussortiert")
             clip["ohne_gesicht"] = True
             continue
-        elif bild["gesicht_x"] is not None and (bild.get("gesicht_anteil", 1.0) < KAMERA_GESICHT_MIN
+        elif bild["gesicht_x"] is not None and (clip.get("views_twitch") or 0) < GESICHT_EGAL_AB and (bild.get("gesicht_anteil", 1.0) < KAMERA_GESICHT_MIN
                                                 or bild.get("hell_anteil", 0.0) > KAMERA_HELL_MAX):
             # 22.12. (Levin ja zu Vorschlag 1): 13 von 13 Kai-IRL-Clips (21.+22.12.) haben die
             # Prüfer aussortiert - Kai kaum/nicht zu sehen, von hinten, überbelichtet. Vorher
@@ -1002,8 +1011,9 @@ HEIKEL = ("nigga", "nigger", "faggot", "retard", "pussy", "dick", "cock", "porn"
 
 def heikel(text):
     """Grobe Prüfung auf Inhalte, für die TikTok Videos sperrt oder den Account bremst."""
+    # 01.01.: nur ganze Wörter (vorher traf „rape“ auch „grape“, „cock“ auch „peacock“, „dick“ „Dickinson“)
     t = " " + text.lower().replace("-", "").replace(" '", "'") + " "
-    return any(w in t for w in HEIKEL)
+    return any(re.search(r"(?<![a-z])" + re.escape(w.strip()) + r"(?![a-z])", t) for w in HEIKEL)
 
 
 def woerter_im_clip(c, teile):
@@ -1011,8 +1021,8 @@ def woerter_im_clip(c, teile):
     aus, versatz = [], 0.0
     for a, b in teile:
         for s_, e_, w in (x for x in (c.get("woerter") or []) if len(x) == 3):
-            if a - 0.05 <= s_ < b:
-                aus.append([round(versatz + s_ - a, 2), round(versatz + min(e_, b) - a, 2), w])
+            if e_ > a and s_ < b:   # 01.01.: Wörter über den Schnitt mitnehmen, keine negativen Zeiten
+                aus.append([round(versatz + max(s_, a) - a, 2), round(versatz + min(e_, b) - a, 2), w])
         versatz += b - a
     return aus
 
@@ -1189,6 +1199,11 @@ def teste_varianten(wc):
         except Exception as fehler:
             log(f"  Satzende-Prüfung übersprungen ({fehler})")
             gekuerzt = teile
+        if gekuerzt is None and (c.get("views_twitch") or 0) >= SATZ_EGAL_AB:
+            # 01.01.: Bei Top-Clips mit vielen Aufrufen hat ein Mensch das Ende gesetzt; Whisper setzt
+            # bei Geschrei oft keine Satzzeichen. 14 Clips mit 10.000+ Aufrufen flogen so raus.
+            log(f"  {c['datei']}: Satzende unklar, aber {c.get('views_twitch')} Aufrufe -> Original-Ende bleibt")
+            gekuerzt = teile
         if gekuerzt is None:
             log(f"  {c['datei']}: endet mitten im Satz, kürzen geht nicht -> wird aussortiert")
             c["satz_offen"] = True
@@ -1235,7 +1250,7 @@ def teste_varianten(wc):
                 hook = hook_filter(c["hook"])
             except Exception as fehler:
                 log(f"  Hook-Text übersprungen ({fehler})")
-        kette.append(f"[vc]{zoom}{hook}null[v];[ac]loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        kette.append(f"[vc]{zoom}{hook}null[v];[ac]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")   # 01.01.: sonst 96 kHz
         befehl = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(quelle),
                   "-filter_complex", "".join(kette), "-map", "[v]", "-map", "[a]",
                   "-c:v", "libx264", "-preset", "veryfast",
@@ -1362,8 +1377,11 @@ def main(ausser=(), anzahl=None, vod=False):
                 continue
             # schwache Clips (unter 10 % des besten) gar nicht erst schneiden
             # frische Clips (24 h) bleiben immer drin, ältere nur ab 10 % des besten
-            grenze = max(min_views(kanal), max(k["views"] for k in kandidaten) * 0.10)
-            kandidaten = [k for k in kandidaten if k.get("frisch") or k["views"] >= grenze
+            # 01.01.: Grenze nur aus den neuen Clips (vorher setzte ein Allzeit-Clip mit 400.000 Aufrufen die
+            # Grenze auf 40.000 und alle Clips der Woche flogen raus); ältere haben ihre eigene Grenze (ALT_FAKTOR)
+            neue = [k["views"] for k in kandidaten if not k.get("alt")] or [min_views(kanal)]
+            grenze = max(min_views(kanal), max(neue) * 0.10)
+            kandidaten = [k for k in kandidaten if k.get("frisch") or k.get("alt") or k["views"] >= grenze
                           or (muster(k) and k["views"] >= grenze / 2)]   # 31.12.: Muster-Clips schon ab 5 %
             if not kandidaten:
                 log(f"{kanal}: keine Top-Clips mit mind. {min_views(kanal)} Aufrufen - nächster Kanal")
