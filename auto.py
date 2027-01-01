@@ -1,9 +1,9 @@
-import re
 """
 Automatik: Holt das neueste Video (VOD) eines Kanals aus kanaele.txt,
 lässt den Clipper daraus Clips schneiden und lädt sie für TikTok hoch.
 Läuft einmal am Tag über die Windows-Aufgabenplanung.
 """
+import re
 import json, os, shutil, subprocess, sys, time
 from pathlib import Path
 
@@ -1013,7 +1013,7 @@ def heikel(text):
     """Grobe Prüfung auf Inhalte, für die TikTok Videos sperrt oder den Account bremst."""
     # 01.01.: nur ganze Wörter (vorher traf „rape“ auch „grape“, „cock“ auch „peacock“, „dick“ „Dickinson“)
     t = " " + text.lower().replace("-", "").replace(" '", "'") + " "
-    return any(re.search(r"(?<![a-z])" + re.escape(w.strip()) + r"(?![a-z])", t) for w in HEIKEL)
+    return any(re.search(r"(?<![a-z])" + re.escape(w.strip()) + r"(?:s|es|z|ed|ing|o)?(?![a-z])", t) for w in HEIKEL)
 
 
 def woerter_im_clip(c, teile):

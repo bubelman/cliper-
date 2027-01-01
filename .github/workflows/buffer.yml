@@ -27,6 +27,7 @@ jobs:
         run: |
           if grep -q '"oben"\|"ende"' clips/buffer_plan.json; then
             sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+            pip install -q opencv-python-headless   # 01.01.: für Text-über-Gesicht in veredeln.py
             python veredeln.py
           fi
       - name: Bei Buffer einplanen

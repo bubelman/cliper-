@@ -219,7 +219,7 @@ def brenne(quelle, ziel, oben, ende, teaser=True, coldopen=None, mitte="", schlu
     text = ("," + ",".join(filter_)) if filter_ else ""
     if t_von is None:
         fc = (f"[0:v]null[vz]{zoom};[vt]null{text}[v];"
-              f"[0:a]afade=t=out:st={max(0, d - 0.25):.2f}:d=0.25,aresample=48000[a]")   # 01.01.: weiches Ende
+              f"[0:a]afade=t=out:st={max(0, d - 0.08):.2f}:d=0.08,aresample=48000[a]")   # 01.01.: weiches Ende
         befehl = ["-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:a", "aac", "-b:a", "160k"]
     else:
         fc = (f"[0:v]trim={t_von:.2f}:{t_bis:.2f},setpts=PTS-STARTPTS[tv];"
@@ -227,7 +227,7 @@ def brenne(quelle, ziel, oben, ende, teaser=True, coldopen=None, mitte="", schlu
               f"afade=t=in:d=0.04,afade=t=out:st={max(0, t_len - 0.06):.2f}:d=0.06[ta];"
               "[0:v]setpts=PTS-STARTPTS[gv];[0:a]asetpts=PTS-STARTPTS[ga];"
               f"[tv][ta][gv][ga]concat=n=2:v=1:a=1[vz][ca]{zoom};[vt]null{text}[v];"
-              f"[ca]afade=t=out:st={max(0, d - 0.25):.2f}:d=0.25,aresample=48000[a]")   # 01.01.: weiches Ende
+              f"[ca]afade=t=out:st={max(0, d - 0.08):.2f}:d=0.08,aresample=48000[a]")   # 01.01.: weiches Ende
         befehl = ["-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:a", "aac", "-b:a", "160k"]
     r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(quelle), *befehl,
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
