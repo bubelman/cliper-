@@ -3079,7 +3079,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261231-1256/2026-12-31_jynxzi_14_20s1.mp4",
   "veredelt": true,
-  "buffer_id": "6b369f831ce30ac4b79efe69"
+  "buffer_id": "6b369f831ce30ac4b79efe69",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DhpywtgHMYi/"
  },
  {
   "id": "2026-12-30_jynxzi_43_16s0_ig",
@@ -3103,7 +3105,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261230-2034/2026-12-30_jynxzi_43_16s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b369f842d966fc1e35619b7"
+  "buffer_id": "6b369f842d966fc1e35619b7",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DhqVFvFhb1b/"
  },
  {
   "id": "2026-12-31_jynxzi_17_20s0",
@@ -3127,7 +3131,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261231-1256/2026-12-31_jynxzi_17_20s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b369f862d966fc1e3561a25"
+  "buffer_id": "6b369f862d966fc1e3561a25",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@fastclips122121233456/video/7725874105722883361"
  },
  {
   "id": "2026-12-30_jynxzi_45_20s0",
@@ -3187,7 +3193,7 @@
  },
  {
   "id": "2026-12-31_ishowspeed_19_20s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261231-2251/2026-12-31_ishowspeed_19_20s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20270101-1830/2026-12-31_ishowspeed_19_20s0.mp4",
   "text": "IShowSpeed and his crew get stuck inside an elevator on stream.\nWould you panic or stay calm?\n#ishowspeed #speed #twitchclips #twitch #reels",
   "title": "IShowSpeed Gets STUCK In An Elevator With His Crew! 😳",
   "oben": "Speed's elevator just stopped moving...",
@@ -3195,7 +3201,7 @@
   "ende": "Would you panic or stay calm?",
   "network": "instagram",
   "due": "2027-01-01T21:23:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "schnitt": [
    1.8,
    20.75
@@ -3203,11 +3209,19 @@
   "coldopen": [
    14.65,
    15.45
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   8.65,
+   10.05
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261231-2251/2026-12-31_ishowspeed_19_20s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b37f14d57624d7ef7e4e729"
  },
  {
   "id": "2027-01-01_kaicenat_09_18s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20270101-1314/2027-01-01_kaicenat_09_18s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20270101-1830/2027-01-01_kaicenat_09_18s0.mp4",
   "text": "Kai Cenat opens a seven page love letter with a kiss on it during his stream.\nSweet or creepy?\n#kaicenat #loveletter #twitchclips #twitch #reels",
   "title": "Kai Cenat Gets A 7-PAGE Love Letter With A Kiss On It! 😂",
   "oben": "Kai just opened this letter...",
@@ -3215,7 +3229,7 @@
   "ende": "Sweet or creepy?",
   "network": "instagram",
   "due": "2027-01-02T13:23:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "schnitt": [
    0.9,
    13.1
@@ -3223,11 +3237,19 @@
   "coldopen": [
    2.45,
    3.7
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   1.55,
+   2.8
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20270101-1314/2027-01-01_kaicenat_09_18s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b37f14e7dc5efb27360306d"
  },
  {
   "id": "2026-12-30_ishowspeed_07_18s0_ig",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261230-1403/2026-12-30_ishowspeed_07_18s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20270101-1830/2026-12-30_ishowspeed_07_18s0.mp4",
   "text": "IShowSpeed and Kai Cenat play Minecraft hardcore and Speed swears he didn't hit the zombie piglin.\nSpeed's fault or the piglin's?\n#ishowspeed #kaicenat #minecraft #twitchclips #reels",
   "title": "IShowSpeed PANICS In Minecraft Hardcore Next To Kai Cenat! 💀",
   "oben": "Did Speed really hit that piglin?",
@@ -3235,7 +3257,7 @@
   "ende": "Speed's fault or the piglin's?",
   "network": "instagram",
   "due": "2027-01-02T18:13:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "schnitt": [
    0.0,
    15.9
@@ -3243,11 +3265,19 @@
   "coldopen": [
    6.75,
    7.9
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   6.75,
+   7.9
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261230-1403/2026-12-30_ishowspeed_07_18s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b37f14f392b2fb2d3d8124b"
  },
  {
   "id": "2026-12-31_ishowspeed_16_16s0",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261231-2251/2026-12-31_ishowspeed_16_16s0.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20270101-1830/2026-12-31_ishowspeed_16_16s0.mp4",
   "text": "IShowSpeed GTA 6 - Speed robs a store for the first time on stream.\nSmooth robbery or total mess?\n#ishowspeed #gta6 #twitchclips #twitch",
   "title": "IShowSpeed Robs A Store For The FIRST Time In GTA 6! 🔥",
   "oben": "Speed's first GTA 6 robbery...",
@@ -3255,15 +3285,23 @@
   "ende": "Smooth robbery or total mess?",
   "network": "tiktok",
   "due": "2027-01-02T17:17:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "coldopen": [
    7.45,
    8.25
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   4.85,
+   6.25
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261231-2251/2026-12-31_ishowspeed_16_16s0.mp4",
+  "veredelt": true,
+  "buffer_id": "6b37f150bb0f54f22d952d06"
  },
  {
   "id": "2026-12-31_kaicenat_20_20s1",
-  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261231-2045/2026-12-31_kaicenat_20_20s1.mp4",
+  "url": "https://github.com/bubelman/cliper-/releases/download/veredelt-20270101-1830/2026-12-31_kaicenat_20_20s1.mp4",
   "text": "Kai Cenat shows Kevin Hart OBS and how streaming works on stream.\nKevin Hart streaming: hit or flop?\n#kaicenat #kevinhart #twitchclips #twitch",
   "title": "Kai Cenat Shows Kevin Hart How Streaming Works! 👀",
   "oben": "Kevin Hart never watches streams...",
@@ -3271,7 +3309,7 @@
   "ende": "Kevin Hart streaming: hit or flop?",
   "network": "tiktok",
   "due": "2027-01-02T20:37:00+01:00",
-  "status": "offen",
+  "status": "geplant",
   "schnitt": [
    2.4,
    19.0
@@ -3279,6 +3317,14 @@
   "coldopen": [
    12.6,
    13.4
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   10.2,
+   11.0
+  ],
+  "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261231-2045/2026-12-31_kaicenat_20_20s1.mp4",
+  "veredelt": true,
+  "buffer_id": "6b37f1514ded4d9c91176768"
  }
 ]
