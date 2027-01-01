@@ -249,3 +249,11 @@ Das Bild zusammen mit dem Clip per SendUserFile schicken (caption „Anzeigebild
 ## Nur frische Clips (Levin 01.01.2027: „mach das, was am besten ist“; ersetzt „Ältere Clips erlaubt“ vom 28./29.12.)
 Agenten-Check: Bei 5 von 9 unserer Shorts hatten große Kanäle den Moment Wochen früher gepostet (Niko Bellic 205K vier Wochen vor uns, Dele Alli 60K, Roulette 36K). Bei frischen Momenten (Ghostface, KI-Weihnachtsbilder) waren wir unter den Ersten und lagen teils vorne. Große Kanäle posten innerhalb von 24 h.
 Ab jetzt: nur Twitch-Top-Clips der letzten 24 h und 7 Tage (keine 30-Tage- oder Allzeit-Clips mehr); Tonspur-Suche nur in Streams der letzten 7 Tage. Für den 12-Uhr-Clip: Der Moment soll höchstens 1–3 Tage alt sein (Stream-Datum, nicht Download-Datum); frische Clips gehen vor, auch wenn ein älterer ein paar Punkte mehr hat.
+
+## Für die Abend-Routine „Clips einplanen“ (19:24) und „Clipper-Verbesserungen“ (12:30) – Stand 01.01.2027, gilt vor dem Aufgaben-Text
+- Länge: 15–19 s anstreben, nie über 22 s, außer die Pointe braucht es wirklich (der Aufgaben-Text sagt noch „15–30 s“ – veraltet).
+- Jeder Eintrag bekommt auch „mitte“ (siehe Abschnitt „10-Agenten-Prüfung“: Info, die man nicht im Bild sieht, nie „Watch/Look/Listen“).
+- Ein Clip = eine Geschichte: Titel-Idee und ende-Frage auf TikTok, Instagram und YouTube gleich; nur Emojis/Hashtags dürfen sich unterscheiden.
+- ende-Fragen mit zwei benannten Seiten (die Beispiele im Aufgaben-Text wie „Would you have stopped for the cops?“ sind veraltet).
+- Frische: Moment höchstens 1–3 Tage alt (Stream-Datum); ältere Clips nur, wenn sonst nichts Gutes da ist.
+- 12:30: „nur neue Twitch-Top-Clips, kein VOD“ ist durch „Nur frische Clips“ (24 h / 7 Tage, Tonspur-Suche in Streams der letzten 7 Tage erlaubt) ersetzt. Beim Vergleich Prüfer-Note gegen Views auch „pruefer_teil“ (ab 02.01.) auswerten.
