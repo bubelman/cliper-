@@ -19,6 +19,8 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # 01.01.: immer neuester Stand, sonst doppelt eingeplante Posts
       - name: Eigenen Kontext-Text einbrennen (Levin 11.12.)
         env:
           GH_TOKEN: ${{ github.token }}

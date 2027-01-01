@@ -98,6 +98,8 @@ def main():
             k = (p["network"], p["due"][:10])
             tage[k] = tage.get(k, 0) + 1
     for p in sorted([p for p in plan if p.get("status", "offen") == "offen"], key=lambda p: p["due"]):
+        if (p.get("oben") or p.get("ende")) and not p.get("veredelt"):
+            continue   # 01.01.: nicht veredelte zählen nicht für den Tages-Platz (werden unten zurückgestellt)
         k = (p["network"], p["due"][:10])
         grenze = PRO_TAG.get(p["network"], 99)
         if tage.get(k, 0) >= grenze and not p.get("extra"):   # "extra": Levin will ausnahmsweise mehr
@@ -120,7 +122,7 @@ def main():
                 faellig = dt.datetime.fromisoformat(p["due"]) <= jetzt
             except ValueError:
                 faellig = False
-            if not faellig or p.get("buffer_status") == "sent":
+            if not faellig or p.get("buffer_status") == "sent" or str(p.get("buffer_status", "")).startswith("unbekannt"):
                 continue
             r = gql("query($i:PostInput!){ post(input:$i){ id status error { message } externalLink } }",
                     {"i": {"id": p["buffer_id"]}})
@@ -175,6 +177,11 @@ def main():
         eingabe = {"text": p.get("text", ""), "channelId": cid, "schedulingType": art,
                    "mode": "customScheduled", "dueAt": p["due"], "needsApproval": False,
                    "assets": [{"video": {"url": p["url"]}}]}
+        # 01.01.: Titelbild nicht mitten im Cold Open, sondern kurz danach (oberer Text steht schon)
+        if p["network"] in ("tiktok", "instagram"):
+            co = p.get("coldopen_genutzt")
+            versatz = (float(co[1]) - float(co[0]) if co else 0.0) + 0.6
+            eingabe["assets"][0]["video"]["metadata"] = {"thumbnailOffset": int(versatz * 1000)}
         if p.get("sofort"):
             # 11.12. (Levin: „probier mal nicht geplant hochzuladen“): sofort posten statt Termin
             eingabe["mode"] = "shareNow"
@@ -185,9 +192,11 @@ def main():
                                                "categoryId": "24", "type": "short"}}
         if p["network"] == "instagram":
             eingabe["metadata"] = {"instagram": {"type": "reel", "shouldShareToFeed": True}}
-        if p["network"] == "tiktok" and p.get("title"):
-            eingabe["metadata"] = {"tiktok": {"title": p["title"]}}
+        # 01.01.: tiktok.title gilt laut Buffer-Doku nur für Foto-Posts -> bei Videos weglassen
         r = gql(m, {"in": eingabe})
+        if not ((r.get("data") or {}).get("createPost") or {}).get("post") and "thumbnail" in json.dumps(r).lower():
+            eingabe["assets"][0]["video"].pop("metadata", None)   # Buffer nimmt den Versatz nicht -> ohne
+            r = gql(m, {"in": eingabe})
         erg = ((r.get("data") or {}).get("createPost") or {})
         if erg.get("post"):
             p["status"], p["buffer_id"] = "geplant", erg["post"]["id"]
