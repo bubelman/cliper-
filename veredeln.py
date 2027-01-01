@@ -52,7 +52,7 @@ STILE = [
     {"farbe": "white", "rand": "box=1:boxcolor=0xE0245E@0.85:boxborderw=16"},
 ]
 OBEN_Y = [210, 250, 300, 340]          # Höhe des oberen Texts (1920 hoch), wechselt mit
-MITTE_Y = 1380                         # zweiter Text im unteren Drittel
+MITTE_Y = 1200                         # zweiter Text im unteren Drittel
 MITTE_SEK = 2.8
 
 
@@ -127,6 +127,39 @@ def satz_um(datei, spitze, d):
 COLD_MAX = 2.2   # 28.12.: 3,5 → 2,2 (Kurven aller Shorts: Neustart nach dem Cold Open ist der erste große Abfall; Recherche: Teaser max. ~2 s)
 
 
+PUNCH_IN = False   # 01.01.: Zoom 1,12x aufs ganze Bild ließ die Trennlinie Facecam/Spiel springen (7 von 9 Clips)
+
+
+def text_ueber_gesicht(quelle, y, text):
+    """01.01.: Oberen Text über die Stirn setzen statt auf die Augen. Kein Platz über dem Gesicht ->
+    direkt unter das Gesicht, aber über der Trennlinie (y < 900). Ohne Gesicht: y bleibt."""
+    if not text:
+        return y
+    try:
+        import cv2
+        ARBEIT.mkdir(exist_ok=True)
+        tmp = ARBEIT / "_gesicht.jpg"
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", "1.0", "-i", str(quelle), "-frames:v", "1",
+                        "-vf", "scale=1080:1920", str(tmp)], check=True)
+        bild = cv2.imread(str(tmp))
+        modell = Path(__file__).parent / "modelle" / "face_detection_yunet_2023mar.onnx"
+        det = cv2.FaceDetectorYN.create(str(modell), "", (bild.shape[1], bild.shape[0]), 0.6, 0.3, 50)
+        _, treffer = det.detect(bild)
+        if treffer is None:
+            return y
+        x, fy, w, h = [int(v) for v in max(treffer, key=lambda t: t[2] * t[3])[:4]]
+        zeilen = 1 + len(text) // 26
+        block = zeilen * 78 + 20
+        if fy - 30 - block >= 70:
+            return min(y, fy - 30 - block)
+        unten = fy + h + 40
+        if unten + block <= 940:
+            return unten
+        return 70
+    except Exception:
+        return y
+
+
 def brenne(quelle, ziel, oben, ende, teaser=True, coldopen=None, mitte="", schluessel=""):
     d = dauer(quelle)
     filter_ = []
@@ -147,8 +180,17 @@ def brenne(quelle, ziel, oben, ende, teaser=True, coldopen=None, mitte="", schlu
                 t_von = max(0.0, min(spitze - 0.9, d - TEASER_SEK))
                 t_bis = t_von + TEASER_SEK
     t_len = (t_bis - t_von) if t_von is not None else 0.0
+    if t_von is not None and d + t_len > 32.0:
+        # 01.01.: sonst über 32 s (Levins Grenze 12–32 s) -> Cold Open kürzen oder weglassen
+        t_len = max(0.0, 32.0 - d)
+        if t_len < 0.8:
+            t_von = t_bis = None
+            t_len = 0.0
+        else:
+            t_bis = t_von + t_len
     d += t_len
     stil, oben_y = stil_fuer(schluessel or Path(str(quelle)).name)
+    oben_y = text_ueber_gesicht(quelle, oben_y, oben)   # 01.01.: Text lag bei 9 von 9 Clips auf Augen/Stirn
     if oben:
         filter_ += text_filter(oben, 0, min(OBEN_SEK, d), oben_y, stil)
     # 23.12. (Levin, A): zweiter kurzer Text in der Mitte, der die Geschichte weitererzählt
@@ -168,20 +210,24 @@ def brenne(quelle, ziel, oben, ende, teaser=True, coldopen=None, mitte="", schlu
     if t_von is not None:
         zooms.append((0.0, t_len))
     zoom = ""
-    if zooms:
+    if zooms and PUNCH_IN:
         an = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in zooms)
         zoom = (";[vz]split[za][zb];[zb]crop=iw/1.12:ih/1.12,scale=1080:1920,setsar=1[zc];"
                 f"[za]scale=1080:1920,setsar=1[zd];[zd][zc]overlay=0:0:enable='{an}'[vt]")
+    if not zoom:
+        zoom = ";[vz]null[vt]"
     text = ("," + ",".join(filter_)) if filter_ else ""
     if t_von is None:
-        fc = f"[0:v]null[vz]{zoom if zoom else ';[vz]null[vt]'};[vt]null{text}[v]"
-        befehl = ["-filter_complex", fc, "-map", "[v]", "-map", "0:a", "-c:a", "copy"]
+        fc = (f"[0:v]null[vz]{zoom};[vt]null{text}[v];"
+              f"[0:a]afade=t=out:st={max(0, d - 0.25):.2f}:d=0.25,aresample=48000[a]")   # 01.01.: weiches Ende
+        befehl = ["-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:a", "aac", "-b:a", "160k"]
     else:
         fc = (f"[0:v]trim={t_von:.2f}:{t_bis:.2f},setpts=PTS-STARTPTS[tv];"
               f"[0:a]atrim={t_von:.2f}:{t_bis:.2f},asetpts=PTS-STARTPTS,"
               f"afade=t=in:d=0.04,afade=t=out:st={max(0, t_len - 0.06):.2f}:d=0.06[ta];"
               "[0:v]setpts=PTS-STARTPTS[gv];[0:a]asetpts=PTS-STARTPTS[ga];"
-              f"[tv][ta][gv][ga]concat=n=2:v=1:a=1[vz][a]{zoom};[vt]null{text}[v]")
+              f"[tv][ta][gv][ga]concat=n=2:v=1:a=1[vz][ca]{zoom};[vt]null{text}[v];"
+              f"[ca]afade=t=out:st={max(0, d - 0.25):.2f}:d=0.25,aresample=48000[a]")   # 01.01.: weiches Ende
         befehl = ["-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:a", "aac", "-b:a", "160k"]
     r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(quelle), *befehl,
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
@@ -221,14 +267,14 @@ def main():
             # optionales Feld "schnitt": [start, ende] in Sekunden -> Clip vorher neu zuschneiden
             schnitt = p.get("schnitt")
             cold = p.get("coldopen")       # Sekunden im Original-Clip wie "schnitt"
-            if schnitt and cold and len(cold) == 2:
-                cold = [float(cold[0]) - float(schnitt[0]), float(cold[1]) - float(schnitt[0])]
             if schnitt and len(schnitt) == 2 and float(schnitt[1]) - float(schnitt[0]) >= 12:
+                if cold and len(cold) == 2:   # 01.01.: nur verschieben, wenn wirklich geschnitten wird
+                    cold = [float(cold[0]) - float(schnitt[0]), float(cold[1]) - float(schnitt[0])]
                 kurz = ARBEIT / ("s_" + name)
                 r0 = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{float(schnitt[0]):.2f}",
                                      "-to", f"{float(schnitt[1]):.2f}", "-i", str(quelle),
                                      "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
-                                     "-c:a", "aac", "-b:a", "160k", str(kurz)])
+                                     "-af", "afade=t=in:d=0.03", "-c:a", "aac", "-b:a", "160k", str(kurz)])
                 if r0.returncode != 0 or not kurz.exists():
                     raise RuntimeError("Zuschneiden fehlgeschlagen")
                 quelle = kurz
