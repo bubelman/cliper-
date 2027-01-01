@@ -43,7 +43,7 @@ TOPCLIPS_ZEITRAUM = "7d"     # 24hr, 7d, 30d
 ALT_AUFFUELLEN_BIS = 8       # 28.12.: unter so vielen neuen Top-Clips mit 30-Tage-Clips auffüllen (Levin)
 ALT_FAKTOR = 3               # ältere Clips brauchen 3x so viele Aufrufe wie neue (nur die wirklich starken)
 ALT_MAX = 10                 # höchstens so viele ältere Clips pro Kanal, Zeitraum und Lauf
-ALT_ZEITRAEUME = ["30d", "all"]   # 29.12. (Levin: „dann nimm alte Streams“): immer dazu, auch Allzeit-Top-Clips
+ALT_ZEITRAEUME = []   # 01.01.2027 (Levin: „mach das, was am besten ist“): nur noch 24 h + 7 Tage. Agenten-Check: bei 5 von 9 Shorts hatten große Kanäle den Moment Wochen früher (z. B. Niko 205K). Vorher ["30d", "all"] (29.12.)
 TOPCLIPS_MIN = 1             # 16.12.: kein VOD mehr als Ersatz; 24.12.: Tonspur-Suche in neuen Streams nur, wenn kein Top-Clip mind. 65 Krass-Punkte hat (KRASS_VOD_GRENZE, Levin)
 TOPCLIPS_MAX_SEK = 70        # längere Clips überspringen
 # 17.12.: Speeds Twitch-Clips hatten meist nur 30-185 Aufrufe und waren Werbespots, Reuploads
@@ -1544,7 +1544,7 @@ ZIEL_PRO_LAUF = 15
 KRASS_VOD_GRENZE = 65     # 24.12. (Levin): darunter selbst in der Tonspur neuer Streams suchen
 VOD_ANZAHL = 8            # Clips aus der Tonspur-Suche (ein VOD-Lauf dauert lange)
 VOD_VERSUCHE = 2          # höchstens 2 Streams pro Lauf
-VOD_MAX_ALTER_TAGE = 21   # 28.12. (Levin: „aus alten Streams“): 3 → 21 Tage   # 21.12. (Levin: „mehr als ein Streamer pro Lauf, auf jeden Fall“)
+VOD_MAX_ALTER_TAGE = 7    # 01.01.2027: 21 → 7 Tage (frische Momente; 28.12. war 3 → 21)
 
 
 def mehrere_kanaele():
