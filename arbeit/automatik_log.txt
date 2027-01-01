@@ -7580,3 +7580,124 @@
 2027-01-01 14:38  19 Clips fertig. Lade für TikTok hoch ...
 2027-01-01 14:38  Fertig. Claude plant die Clips am Abend ein.
 2027-01-01 14:38  Lauf fertig: 28 Clips von jynxzi, ishowspeed, kaicenat, jynxzi (Tonspur)
+2027-01-01 20:52  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 76)
+2027-01-01 20:52  ishowspeed: 2 Kandidaten mit Top-Muster im Titel
+2027-01-01 20:52  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2027-01-01 20:52  ishowspeed: 10 neue Top-Clips (7d), beste 5 zusammen 3220 Aufrufe
+2027-01-01 20:52  jynxzi: früher abgelehnte Top-Clips übersprungen (gemerkt: 76)
+2027-01-01 20:52  jynxzi: 0 Kandidaten mit Top-Muster im Titel
+2027-01-01 20:52  jynxzi: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2027-01-01 20:52  jynxzi: 6 neue Top-Clips (7d), beste 5 zusammen 4190 Aufrufe
+2027-01-01 20:52  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 76)
+2027-01-01 20:52  kaicenat: 2 Kandidaten mit Top-Muster im Titel
+2027-01-01 20:52  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2027-01-01 20:52  kaicenat: 6 neue Top-Clips (7d), beste 5 zusammen 3371 Aufrufe
+2027-01-01 20:53    Top-Clip 1: 1024 Aufrufe, krass 55 – Jynxzi loses on time and loses it
+2027-01-01 20:53    Untertitel unten weggeschnitten (0.84, 75% -> 0%): what do we got
+2027-01-01 20:53    Top-Clip 2: 970 Aufrufe, krass 28 – what do we got
+2027-01-01 20:53    Untertitel unten weggeschnitten (0.84, 38% -> 6%): edit
+2027-01-01 20:54    Top-Clip 3: 887 Aufrufe, krass 20 – edit
+2027-01-01 20:54    Untertitel unten weggeschnitten (0.84, 38% -> 0%): fat orge thinks he is witty alien
+2027-01-01 20:54    Top-Clip 4: 667 Aufrufe, krass 11 – fat orge thinks he is witty alien
+2027-01-01 20:54    Untertitel unten weggeschnitten (0.84, 81% -> 0%): job
+2027-01-01 20:55    Top-Clip 5: 642 Aufrufe, krass 0 – job
+2027-01-01 20:55    Untertitel unten weggeschnitten (0.84, 50% -> 6%): lol
+2027-01-01 20:55    Top-Clip 6: 582 Aufrufe, krass 54 – lol
+2027-01-01 20:55  Bearbeite Clips (Facecam, Untertitel) ...
+2027-01-01 20:55    Clip 1: Facecam erkannt -> Facecam oben, Spiel unten
+2027-01-01 20:56    Clip 2: keine Facecam erkannt, Gesicht unten (259 px, Schärfe 175) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 20:57    Clip 3: keine Facecam erkannt, Gesicht unten (241 px, Schärfe 319) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 20:57    Clip 4: Gesicht unten, keine Facecam erkannt, Gesicht zu klein/unscharf (46 px, Schärfe 3) -> wird aussortiert
+2027-01-01 20:57    Clip 5: Kamera-Stream -> Ausschnitt aufs Gesicht
+2027-01-01 20:58    Clip 6: keine Facecam erkannt, Gesicht unten (211 px, Schärfe 191) -> Gesicht als Facecam oben, Spiel unten
+2027-01-01 20:58    1 Clip(s) mit heiklem Inhalt aussortiert
+2027-01-01 20:59    2027-01-01_jynxzi_28_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 42.5-59.0 s, 2 Pausen raus, 14.4 s
+2027-01-01 20:59    2027-01-01_jynxzi_29_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 15.6-30.9 s, 4 Pausen raus, 12.2 s
+2027-01-01 20:59    2027-01-01_jynxzi_33_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 4.1-30.0 s, 4 Pausen raus, 13.7 s
+2027-01-01 20:59    2027-01-01_jynxzi_30.mp4: leiser Anfang -> startet 1.4 s später beim lauten Moment
+2027-01-01 21:00    2027-01-01_jynxzi_30.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2027-01-01 21:00    2027-01-01_jynxzi_32_20s1.mp4: Variante 20s, 1s vor Höhepunkt, Schnitt 2.6-31.0 s, 5 Pausen raus, 24.6 s
+2027-01-01 21:00    2027-01-01_jynxzi_30.mp4: endet mitten im Satz - wird nicht hochgeladen
+2027-01-01 21:00  Beste Clips: 2027-01-01_jynxzi_28_20s0.mp4 (78 P.), 2027-01-01_jynxzi_29_18s0.mp4 (61 P.), 2027-01-01_jynxzi_33_20s0.mp4 (55 P.), 2027-01-01_jynxzi_32_20s1.mp4 (31 P.)
+2027-01-01 21:00  4 Clips fertig. Lade für TikTok hoch ...
+2027-01-01 21:00  Fertig. Claude plant die Clips am Abend ein.
+2027-01-01 21:00  Erst 4 Clips - fülle mit dem nächsten Kanal auf
+2027-01-01 21:00  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 76)
+2027-01-01 21:00  ishowspeed: 2 Kandidaten mit Top-Muster im Titel
+2027-01-01 21:00  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2027-01-01 21:00  ishowspeed: 10 neue Top-Clips (7d), beste 5 zusammen 3241 Aufrufe
+2027-01-01 21:01  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 76)
+2027-01-01 21:01  kaicenat: 2 Kandidaten mit Top-Muster im Titel
+2027-01-01 21:01  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2027-01-01 21:01  kaicenat: 6 neue Top-Clips (7d), beste 5 zusammen 3383 Aufrufe
+2027-01-01 21:01    Untertitel unten weggeschnitten (0.84, 94% -> 0%): freaky ass note😭
+2027-01-01 21:02    Top-Clip 1: 1088 Aufrufe, krass 65 – freaky ass note😭
+2027-01-01 21:02    Untertitel unten weggeschnitten (0.84, 100% -> 0%): Kai's been playing too much GTA 😭
+2027-01-01 21:03    Top-Clip 2: 1035 Aufrufe, krass 38 – Kai's been playing too much GTA 😭
+2027-01-01 21:03    Untertitel unten weggeschnitten (0.84, 38% -> 0%): kai’s gift exploded
+2027-01-01 21:05    Top-Clip 3: 390 Aufrufe, krass 92 – kai’s gift exploded
+2027-01-01 21:05    Top-Clip 4: 303 Aufrufe, krass 15 – kai cenat buying his viewer gift 🎁🧧
+2027-01-01 21:05    Untertitel unten weggeschnitten (0.84, 31% -> 0%): wooden figurine
+2027-01-01 21:06    Top-Clip 5: 567 Aufrufe, krass 70 – wooden figurine
+2027-01-01 21:06    Top-Clip 6: 438 Aufrufe, krass 2 – 🤣
+2027-01-01 21:06  Bearbeite Clips (Facecam, Untertitel) ...
+2027-01-01 21:06    Gesicht bei 0.46/0.58 liegt mitten im Bild -> keine Facecam
+2027-01-01 21:06    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2027-01-01 21:07    Clip 2: Kamera-Stream -> Ausschnitt aufs Gesicht
+2027-01-01 21:08    Clip 3: kein Gesicht -> wird aussortiert
+2027-01-01 21:08    Clip 4: Kamera-Stream -> Ausschnitt aufs Gesicht
+2027-01-01 21:08    Clip 5: Kamera-Stream -> Ausschnitt aufs Gesicht
+2027-01-01 21:09    Clip 6: Kamera-Stream, Gesicht nur in 43% der Bilder, 5% überbelichtet -> wird aussortiert
+2027-01-01 21:09    3 Clip(s) mit heiklem Inhalt aussortiert
+2027-01-01 21:09    2027-01-01_kaicenat_14.mp4: leiser Anfang -> startet 0.8 s später beim lauten Moment
+2027-01-01 21:10    2027-01-01_kaicenat_14_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 5.8-30.0 s, 0 Pausen raus, 24.2 s
+2027-01-01 21:10    2027-01-01_kaicenat_17_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 4.9-30.0 s, 6 Pausen raus, 16.0 s
+2027-01-01 21:11    2027-01-01_kaicenat_16_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 14.9-30.0 s, 0 Pausen raus, 15.1 s
+2027-01-01 21:11  Beste Clips: 2027-01-01_kaicenat_14_20s0.mp4 (66 P.), 2027-01-01_kaicenat_17_18s0.mp4 (61 P.), 2027-01-01_kaicenat_16_20s0.mp4 (21 P.)
+2027-01-01 21:11  3 Clips fertig. Lade für TikTok hoch ...
+2027-01-01 21:11  Fertig. Claude plant die Clips am Abend ein.
+2027-01-01 21:11  Erst 7 Clips - fülle mit dem nächsten Kanal auf
+2027-01-01 21:11  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 76)
+2027-01-01 21:11  ishowspeed: 2 Kandidaten mit Top-Muster im Titel
+2027-01-01 21:11  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2027-01-01 21:11  ishowspeed: 10 neue Top-Clips (7d), beste 5 zusammen 3257 Aufrufe
+2027-01-01 21:11    Untertitel unten weggeschnitten (0.84, 94% -> 0%): speeeeeeeddddddddddd
+2027-01-01 21:11    Top-Clip 1: 987 Aufrufe, krass 0 – speeeeeeeddddddddddd
+2027-01-01 21:12    Untertitel unten weggeschnitten (0.84, 44% -> 6%): speed sings a wierd song after he murdered a guard
+2027-01-01 21:13    Top-Clip 2: 882 Aufrufe, krass 51 – speed sings a wierd song after he murdered a guard in GTA6
+2027-01-01 21:13    Untertitel unten weggeschnitten (0.84, 88% -> 0%): first pair of shoes
+2027-01-01 21:13    Top-Clip 3: 363 Aufrufe, krass 15 – first pair of shoes
+2027-01-01 21:14    Untertitel unten weggeschnitten (0.84, 31% -> 0%): GTA6 with i show speed
+2027-01-01 21:14    Top-Clip 4: 531 Aufrufe, krass 8 – GTA6 with i show speed
+2027-01-01 21:15    Untertitel unten weggeschnitten (0.84, 94% -> 0%): soeed
+2027-01-01 21:15    Top-Clip 5: 494 Aufrufe, krass 14 – soeed
+2027-01-01 21:17    Top-Clip 6: 172 Aufrufe, krass 49 – SPEED MET SPIDER-MAN FROM IRAQ 🤣
+2027-01-01 21:17    Untertitel unten weggeschnitten (0.84, 56% -> 6%): sppell
+2027-01-01 21:17    Top-Clip 7: 271 Aufrufe, krass 20 – sppell
+2027-01-01 21:18    Untertitel unten weggeschnitten (0.84, 100% -> 0%): Speed vs Dele Alli final whistle
+2027-01-01 21:18    Top-Clip 8: 233 Aufrufe, krass 55 – Speed vs Dele Alli final whistle
+2027-01-01 21:18  Bearbeite Clips (Facecam, Untertitel) ...
+2027-01-01 21:18    Clip 1: Kamera-Stream -> Ausschnitt aufs Gesicht
+2027-01-01 21:19    Clip 2: Facecam erkannt -> Facecam oben, Spiel unten
+2027-01-01 21:19    Clip 3: Kamera-Stream, Gesicht nur in 57% der Bilder, 0% überbelichtet -> wird aussortiert
+2027-01-01 21:19    Clip 4: Facecam erkannt -> Facecam oben, Spiel unten
+2027-01-01 21:20    Clip 5: Kamera-Stream -> Ausschnitt aufs Gesicht
+2027-01-01 21:20    Clip 6: Kamera-Stream -> Ausschnitt aufs Gesicht
+2027-01-01 21:22    Clip 7: Kamera-Stream -> Ausschnitt aufs Gesicht
+2027-01-01 21:22    Clip 8: zwei Facecams -> beide oben nebeneinander, Spiel unten
+2027-01-01 21:23    1 Clip(s) mit heiklem Inhalt aussortiert
+2027-01-01 21:23    2027-01-01_ishowspeed_16.mp4: leiser Anfang -> startet 0.9 s später beim lauten Moment
+2027-01-01 21:23    2027-01-01_ishowspeed_16.mp4: endet mitten im Satz, kürzen geht nicht -> wird aussortiert
+2027-01-01 21:23    2027-01-01_ishowspeed_23_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 14.9-30.0 s, 0 Pausen raus, 15.1 s
+2027-01-01 21:24    2027-01-01_ishowspeed_17_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 5.0-19.6 s, 2 Pausen raus, 12.1 s
+2027-01-01 21:25    2027-01-01_ishowspeed_21_16s0.mp4: Variante 16s, 0s vor Höhepunkt, Schnitt 19.1-36.2 s, 0 Pausen raus, 17.1 s
+2027-01-01 21:25    2027-01-01_ishowspeed_20.mp4: leiser Anfang -> startet 0.5 s später beim lauten Moment
+2027-01-01 21:25    2027-01-01_ishowspeed_20_20s1.mp4: Variante 20s, 1s vor Höhepunkt, Schnitt 14.9-30.0 s, 3 Pausen raus, 12.6 s
+2027-01-01 21:26    2027-01-01_ishowspeed_19_18s0.mp4: Variante 18s, 0s vor Höhepunkt, Schnitt 1.8-30.0 s, 0 Pausen raus, 28.2 s
+2027-01-01 21:26    2027-01-01_ishowspeed_22_20s0.mp4: Variante 20s, 0s vor Höhepunkt, Schnitt 14.5-30.0 s, 0 Pausen raus, 15.5 s
+2027-01-01 21:26    2027-01-01_ishowspeed_16.mp4: endet mitten im Satz - wird nicht hochgeladen
+2027-01-01 21:26  Beste Clips: 2027-01-01_ishowspeed_23_18s0.mp4 (39 P.), 2027-01-01_ishowspeed_17_20s0.mp4 (70 P.), 2027-01-01_ishowspeed_21_16s0.mp4 (33 P.), 2027-01-01_ishowspeed_20_20s1.mp4 (32 P.), 2027-01-01_ishowspeed_19_18s0.mp4 (31 P.), 2027-01-01_ishowspeed_22_20s0.mp4 (24 P.)
+2027-01-01 21:26  6 Clips fertig. Lade für TikTok hoch ...
+2027-01-01 21:27  Fertig. Claude plant die Clips am Abend ein.
+2027-01-01 21:27  Erst 13 Clips - fülle mit dem nächsten Kanal auf
+2027-01-01 21:27  Lauf fertig: 13 Clips von jynxzi, kaicenat, ishowspeed
