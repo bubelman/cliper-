@@ -3326,5 +3326,35 @@
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261231-2045/2026-12-31_kaicenat_20_20s1.mp4",
   "veredelt": true,
   "buffer_id": "6b37f1514ded4d9c91176768"
+ },
+ {
+  "id": "2026-12-30_kaicenat_23_18s0_yt",
+  "url": "https://github.com/bubelman/cliper-/releases/download/clips-20261230-2251/2026-12-30_kaicenat_23_18s0.mp4",
+  "text": "Kai Cenat Kevin Hart – Kevin Hart roasts T-Pain's 50 gifted subs on Kai Cenat's stream.\n#kaicenat #kevinhart #tpain #twitchclips",
+  "title": "Kevin Hart ROASTS T-Pain's Gift On Kai Cenat's Stream! 😂",
+  "oben": "Kevin Hart can't believe this gift…",
+  "mitte": "Someone gave 100 subs. T-Pain gave 50",
+  "ende": "Was T-Pain cheap or generous?",
+  "network": "youtube",
+  "due": "2027-01-02T12:00:00+01:00",
+  "status": "manuell",
+  "pruefer_note": 7.1,
+  "pruefer_teil": {
+   "anfang": 7.7,
+   "reaktion": 7.7,
+   "ende": 7.3,
+   "wiederholung": 6.3,
+   "bild": 8.0,
+   "verstaendlich": 5.7,
+   "teilen": 7.3
+  },
+  "coldopen": [
+   12.35,
+   13.45
+  ],
+  "schnitt": [
+   0.0,
+   14.36
+  ]
  }
 ]
