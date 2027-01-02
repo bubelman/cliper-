@@ -7950,3 +7950,22 @@
 2027-01-02 12:52  15 Clips fertig. Lade für TikTok hoch ...
 2027-01-02 12:52  Fertig. Claude plant die Clips am Abend ein.
 2027-01-02 12:52  Lauf fertig: 22 Clips von jynxzi, kaicenat, ishowspeed, jynxzi (Tonspur)
+2027-01-02 12:54  jynxzi: früher abgelehnte Top-Clips übersprungen (gemerkt: 81)
+2027-01-02 12:54  jynxzi: 0 Kandidaten mit Top-Muster im Titel
+2027-01-02 12:54  jynxzi: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2027-01-02 12:54  jynxzi: 0 neue Top-Clips (7d), beste 5 zusammen 0 Aufrufe
+2027-01-02 12:54  kaicenat: früher abgelehnte Top-Clips übersprungen (gemerkt: 81)
+2027-01-02 12:54  kaicenat: 0 Kandidaten mit Top-Muster im Titel
+2027-01-02 12:54  kaicenat: 0 frische Top-Clips (24 h) mit mind. 300 Aufrufen
+2027-01-02 12:54  kaicenat: 0 neue Top-Clips (7d), beste 5 zusammen 0 Aufrufe
+2027-01-02 12:54  ishowspeed: früher abgelehnte Top-Clips übersprungen (gemerkt: 81)
+2027-01-02 12:54  ishowspeed: 0 Kandidaten mit Top-Muster im Titel
+2027-01-02 12:54  ishowspeed: 0 frische Top-Clips (24 h) mit mind. 150 Aufrufen
+2027-01-02 12:54  ishowspeed: 0 neue Top-Clips (7d), beste 5 zusammen 0 Aufrufe
+2027-01-02 12:54  Keine neuen Top-Clips - kein VOD-Ersatz, Lauf endet
+2027-01-02 12:54  Kein Video hat geklappt – heute keine neuen Clips.
+2027-01-02 12:54  Kein Top-Clip mit mind. 65 Krass-Punkten (bester: 0) - suche selbst in der Tonspur der neuesten Streams
+2027-01-02 12:54  jynxzi: 0 neue Stream(s) der letzten 7 Tage für die Tonspur-Suche
+2027-01-02 12:54  kaicenat: 0 neue Stream(s) der letzten 7 Tage für die Tonspur-Suche
+2027-01-02 12:54  ishowspeed: 0 neue Stream(s) der letzten 7 Tage für die Tonspur-Suche
+2027-01-02 12:54  Kein Video hat geklappt – heute keine neuen Clips.
