@@ -3161,7 +3161,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261230-2312/2026-12-30_jynxzi_45_20s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b369f86bb0f54f22d055e51"
+  "buffer_id": "6b369f86bb0f54f22d055e51",
+  "buffer_status": "sent",
+  "link": "https://tiktok.com/@fastclips122121233456/video/7725925639974391079"
  },
  {
   "id": "2026-12-31_jynxzi_14_20s1_yt",
@@ -3217,7 +3219,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20261231-2251/2026-12-31_ishowspeed_19_20s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b37f14d57624d7ef7e4e729"
+  "buffer_id": "6b37f14d57624d7ef7e4e729",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DhqpsB3B1zS/"
  },
  {
   "id": "2027-01-01_kaicenat_09_18s0_ig",
@@ -3245,7 +3249,9 @@
   ],
   "url_original": "https://github.com/bubelman/cliper-/releases/download/clips-20270101-1314/2027-01-01_kaicenat_09_18s0.mp4",
   "veredelt": true,
-  "buffer_id": "6b37f14e7dc5efb27360306d"
+  "buffer_id": "6b37f14e7dc5efb27360306d",
+  "buffer_status": "sent",
+  "link": "https://www.instagram.com/reel/DhsXjSMMf1p/"
  },
  {
   "id": "2026-12-30_ishowspeed_07_18s0_ig",
@@ -3355,6 +3361,12 @@
   "schnitt": [
    0.0,
    14.36
-  ]
+  ],
+  "teaser": true,
+  "coldopen_genutzt": [
+   12.35,
+   13.45
+  ],
+  "veredelt_fehler": "release not found\n"
  }
 ]
